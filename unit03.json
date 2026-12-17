@@ -1,0 +1,197 @@
+{
+ "n": 3,
+ "title": {
+  "ar": "الوحدة الثالثة",
+  "fr": "Unité 3",
+  "en": "Unit 3"
+ },
+ "words": [
+  {
+   "id": "alien",
+   "word": "alien",
+   "pos": "noun",
+   "meaning": "a creature from another planet",
+   "example": "In the film, an alien lands in a quiet field.",
+   "cloze": "In the film, an ____ lands in a quiet field.",
+   "image": "alien.jpg"
+  },
+  {
+   "id": "among",
+   "word": "among",
+   "pos": "preposition",
+   "meaning": "in the middle of a group of things or people",
+   "example": "Our house is among tall green trees.",
+   "cloze": "Our house is ____ tall green trees.",
+   "image": "among.jpg"
+  },
+  {
+   "id": "chart",
+   "word": "chart",
+   "pos": "noun",
+   "meaning": "a drawing that shows facts or numbers",
+   "example": "The teacher put a chart of the weather on the wall.",
+   "cloze": "The teacher put a ____ of the weather on the wall.",
+   "image": "chart.jpg"
+  },
+  {
+   "id": "cloud",
+   "word": "cloud",
+   "pos": "noun",
+   "meaning": "white or grey water that floats in the sky",
+   "example": "A big grey cloud covered the sun.",
+   "cloze": "A big grey ____ covered the sun.",
+   "image": "cloud.jpg"
+  },
+  {
+   "id": "describe",
+   "word": "describe",
+   "pos": "verb",
+   "meaning": "to say what someone or something is like",
+   "example": "Please describe your best friend to me.",
+   "cloze": "Please ____ your best friend to me.",
+   "image": "describe.jpg"
+  },
+  {
+   "id": "ever",
+   "word": "ever",
+   "pos": "adverb",
+   "meaning": "at any time",
+   "example": "Have you ever seen a real whale?",
+   "cloze": "Have you ____ seen a real whale?",
+   "image": "ever.jpg"
+  },
+  {
+   "id": "fail",
+   "word": "fail",
+   "pos": "verb",
+   "meaning": "to not do something well; to not succeed",
+   "example": "If you do not study, you may fail the test.",
+   "cloze": "If you do not study, you may ____ the test.",
+   "image": "fail.jpg"
+  },
+  {
+   "id": "grade",
+   "word": "grade",
+   "pos": "noun",
+   "meaning": "a mark that shows how good your school work is",
+   "example": "She got a good grade in English.",
+   "cloze": "She got a good ____ in English.",
+   "image": "grade.jpg"
+  },
+  {
+   "id": "instead",
+   "word": "instead",
+   "pos": "adverb",
+   "meaning": "in the place of something else",
+   "example": "We did not go out; we stayed home instead.",
+   "cloze": "We did not go out; we stayed home ____.",
+   "image": "instead.jpg"
+  },
+  {
+   "id": "library",
+   "word": "library",
+   "pos": "noun",
+   "meaning": "a place with many books that you can read or borrow",
+   "example": "I take two books from the library every week.",
+   "cloze": "I take two books from the ____ every week.",
+   "image": "library.jpg"
+  },
+  {
+   "id": "photograph",
+   "word": "photograph",
+   "pos": "noun",
+   "meaning": "a picture that you take with a camera",
+   "example": "This photograph shows my grandfather's old house.",
+   "cloze": "This ____ shows my grandfather's old house.",
+   "image": "photograph.jpg"
+  },
+  {
+   "id": "planet",
+   "word": "planet",
+   "pos": "noun",
+   "meaning": "a large round thing in space that moves around a star",
+   "example": "Earth is the planet where we live.",
+   "cloze": "Earth is the ____ where we live.",
+   "image": "planet.jpg"
+  },
+  {
+   "id": "report",
+   "word": "report",
+   "pos": "noun",
+   "meaning": "a piece of writing that tells about a subject",
+   "example": "My report about the moon is five pages long.",
+   "cloze": "My ____ about the moon is five pages long.",
+   "image": "report.jpg"
+  },
+  {
+   "id": "several",
+   "word": "several",
+   "pos": "adjective",
+   "meaning": "more than two but not many",
+   "example": "Several birds sat on the wall.",
+   "cloze": "____ birds sat on the wall.",
+   "image": "several.jpg"
+  },
+  {
+   "id": "shape",
+   "word": "shape",
+   "pos": "noun",
+   "meaning": "the form of something, like a circle or a square",
+   "example": "The moon has the shape of a round ball.",
+   "cloze": "The moon has the ____ of a round ball.",
+   "image": "shape.jpg"
+  },
+  {
+   "id": "solve",
+   "word": "solve",
+   "pos": "verb",
+   "meaning": "to find the answer to a problem",
+   "example": "I can solve this puzzle in one minute.",
+   "cloze": "I can ____ this puzzle in one minute.",
+   "image": "solve.jpg"
+  },
+  {
+   "id": "suddenly",
+   "word": "suddenly",
+   "pos": "adverb",
+   "meaning": "quickly and without any warning",
+   "example": "The rain started suddenly and we ran home.",
+   "cloze": "The rain started ____ and we ran home.",
+   "image": "suddenly.jpg"
+  },
+  {
+   "id": "suppose",
+   "word": "suppose",
+   "pos": "verb",
+   "meaning": "to think that something is probably true",
+   "example": "I suppose it will be cold tonight.",
+   "cloze": "I ____ it will be cold tonight.",
+   "image": "suppose.jpg"
+  },
+  {
+   "id": "understand",
+   "word": "understand",
+   "pos": "verb",
+   "meaning": "to know what something means",
+   "example": "I understand the question now.",
+   "cloze": "I ____ the question now.",
+   "image": "understand.jpg"
+  },
+  {
+   "id": "view",
+   "word": "view",
+   "pos": "noun",
+   "meaning": "what you can see from a place",
+   "example": "From the hill we had a fine view of the town.",
+   "cloze": "From the hill we had a fine ____ of the town.",
+   "image": "view.jpg"
+  }
+ ],
+ "story": {
+  "text": "My class went to the {library} to learn about the sky. We found {several} big books with pictures of every {planet}. Our teacher put a {chart} on the wall and asked us to {solve} a hard question about the moon. We did not know the answer, but then the idea came to us {suddenly}, and everyone smiled.",
+  "extra": [
+   "alien",
+   "cloud"
+  ]
+ }
+}

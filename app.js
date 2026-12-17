@@ -3,7 +3,7 @@
 /* ---------- text ---------- */
 const STR = {
   ar: {
-    app: 'أربع آلاف كلمة', tagline: 'كتاب 4000 كلمة أساسية · الوحدة الأولى', units: 'الوحدات',
+    app: 'أربع آلاف كلمة', tagline: 'كتاب 4000 كلمة أساسية', units: 'الوحدات',
     unit: 'الوحدة', comingSoon: 'قريباً', wordsCount: 'كلمة',
     reviewTitle: 'كلمات ما زلت أحتاجها', reviewEmpty: 'لا توجد كلمات للمراجعة. أحسنت.',
     reviewDesc: 'الأسئلة هنا تعيد فقط الكلمات التي أخطأت فيها.', reviewStart: 'راجع الآن',
@@ -32,7 +32,7 @@ const STR = {
     marks: 'حالة الكلمة', unitWords: 'كلمات الوحدة', about: 'عن التطبيق'
   },
   fr: {
-    app: '4000 mots', tagline: '4000 Essential English Words 1 · Unité 1', units: 'Unités',
+    app: '4000 mots', tagline: '4000 Essential English Words 1', units: 'Unités',
     unit: 'Unité', comingSoon: 'Bientôt', wordsCount: 'mots',
     reviewTitle: 'Mots à revoir', reviewEmpty: 'Rien à revoir. Bravo.',
     reviewDesc: 'Ces questions ne reprennent que les mots ratés.', reviewStart: 'Réviser',
@@ -61,7 +61,7 @@ const STR = {
     marks: 'État du mot', unitWords: 'Mots de l’unité', about: 'À propos'
   },
   en: {
-    app: '4000 Words', tagline: '4000 Essential English Words 1 · Unit 1', units: 'Units',
+    app: '4000 Words', tagline: '4000 Essential English Words 1', units: 'Units',
     unit: 'Unit', comingSoon: 'Coming soon', wordsCount: 'words',
     reviewTitle: 'Words I still need', reviewEmpty: 'Nothing to review. Well done.',
     reviewDesc: 'These questions only re-ask the words you got wrong.', reviewStart: 'Review now',
