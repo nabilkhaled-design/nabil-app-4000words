@@ -609,7 +609,6 @@ function screenSettings() {
   html += '</div></div>';
   html += '<div class="card"><h2>' + esc(t('reset')) + '</h2><p>' + esc(t('resetAsk')) + '</p>' +
     '<button class="btn" data-act="reset"><span>' + esc(t('resetYes')) + '</span></button></div>';
-  html += '<div class="footer" dir="ltr">4000 Essential English Words 1</div>';
   html += '<p class="credit">' + esc(t('credit')) + '</p>';
   return html;
 }
