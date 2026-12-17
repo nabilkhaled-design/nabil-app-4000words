@@ -185,6 +185,7 @@ h1,h2,h3,p{margin:0}
 .lang button{flex:1;min-height:56px;border-radius:14px;border:2px solid var(--line);background:#fff;font-weight:800;font-size:1rem;cursor:pointer}
 .lang button.on{background:var(--teal);border-color:var(--teal);color:#fff}
 .footer{text-align:center;color:var(--muted);font-size:.85rem;font-weight:600;margin-top:24px}
+.credit{text-align:center;color:var(--muted);font-size:.78rem;font-weight:500;line-height:1.65;margin:8px 18px 28px;opacity:.85}
 .toast{
   position:fixed;inset-inline:16px;bottom:24px;max-width:488px;margin:0 auto;
   background:var(--ink);color:#fff;border-radius:14px;padding:14px 18px;font-weight:700;

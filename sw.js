@@ -1,4 +1,4 @@
-const CACHE = 'w4k-v4';
+const CACHE = 'w4k-v5';
 const CORE = [
   './',
   './index.html',

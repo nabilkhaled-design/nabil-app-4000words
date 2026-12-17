@@ -29,7 +29,8 @@ const STR = {
     startReview: 'مراجعة', streakToday: 'سجّل اليوم', streakNone: 'لا يوجد بعد',
     settingsDesc: 'لغة الواجهة فقط. المحتوى يبقى بالإنجليزية.',
     backHome: 'العودة إلى الرئيسية', nextWord: 'الكلمة التالية', prevWord: 'السابقة',
-    marks: 'حالة الكلمة', unitWords: 'كلمات الوحدة', about: 'عن التطبيق'
+    marks: 'حالة الكلمة', unitWords: 'كلمات الوحدة', about: 'عن التطبيق',
+    credit: 'قائمة الكلمات من كتاب \u20664000 Essential English Words 1\u2069. التعريفات والأمثلة والقصص والصور كُتبت لهذا التطبيق.'
   },
   fr: {
     app: '4000 mots', tagline: '4000 Essential English Words 1', units: 'Unités',
@@ -58,7 +59,8 @@ const STR = {
     startReview: 'Réviser', streakToday: 'Aujourd’hui', streakNone: 'Pas encore',
     settingsDesc: 'Langue de l’interface seulement. Le contenu reste en anglais.',
     backHome: 'Retour à l’accueil', nextWord: 'Mot suivant', prevWord: 'Précédent',
-    marks: 'État du mot', unitWords: 'Mots de l’unité', about: 'À propos'
+    marks: 'État du mot', unitWords: 'Mots de l’unité', about: 'À propos',
+    credit: 'La liste des mots vient du livre 4000 Essential English Words 1. Les définitions, les exemples, les histoires et les images ont été écrits pour cette application.'
   },
   en: {
     app: '4000 Words', tagline: '4000 Essential English Words 1', units: 'Units',
@@ -87,7 +89,8 @@ const STR = {
     startReview: 'Review', streakToday: 'Today', streakNone: 'Not yet',
     settingsDesc: 'Interface language only. The learning content stays English.',
     backHome: 'Back to home', nextWord: 'Next word', prevWord: 'Previous',
-    marks: 'Word state', unitWords: 'Unit words', about: 'About'
+    marks: 'Word state', unitWords: 'Unit words', about: 'About',
+    credit: 'The word list comes from the book 4000 Essential English Words 1. The definitions, examples, stories and pictures were written for this app.'
   }
 };
 
@@ -607,6 +610,7 @@ function screenSettings() {
   html += '<div class="card"><h2>' + esc(t('reset')) + '</h2><p>' + esc(t('resetAsk')) + '</p>' +
     '<button class="btn" data-act="reset"><span>' + esc(t('resetYes')) + '</span></button></div>';
   html += '<div class="footer" dir="ltr">4000 Essential English Words 1</div>';
+  html += '<p class="credit">' + esc(t('credit')) + '</p>';
   return html;
 }
 
