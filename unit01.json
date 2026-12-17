@@ -1,0 +1,197 @@
+{
+  "n": 1,
+  "title": {
+    "ar": "الوحدة الأولى",
+    "fr": "Unité 1",
+    "en": "Unit 1"
+  },
+  "words": [
+    {
+      "id": "agree",
+      "word": "agree",
+      "pos": "verb",
+      "meaning": "to have the same idea as someone else",
+      "example": "I agree with you: this film is very good.",
+      "cloze": "I ____ with you: this film is very good.",
+      "image": "agree.jpg"
+    },
+    {
+      "id": "alcohol",
+      "word": "alcohol",
+      "pos": "noun",
+      "meaning": "a strong drink made from fruit or grain; not for children",
+      "example": "There is no alcohol in our house.",
+      "cloze": "There is no ____ in our house.",
+      "image": "alcohol.jpg"
+    },
+    {
+      "id": "arrive",
+      "word": "arrive",
+      "pos": "verb",
+      "meaning": "to reach a place at the end of a journey",
+      "example": "We arrive at the station at eight o'clock.",
+      "cloze": "We ____ at the station at eight o'clock.",
+      "image": "arrive.jpg"
+    },
+    {
+      "id": "august",
+      "word": "August",
+      "pos": "noun",
+      "meaning": "the eighth month of the year",
+      "example": "In August we go to the sea.",
+      "cloze": "In ____ we go to the sea.",
+      "image": "august.jpg"
+    },
+    {
+      "id": "boat",
+      "word": "boat",
+      "pos": "noun",
+      "meaning": "a small thing that carries people on water",
+      "example": "My uncle has a blue boat on the river.",
+      "cloze": "My uncle has a blue ____ on the river.",
+      "image": "boat.jpg"
+    },
+    {
+      "id": "breakfast",
+      "word": "breakfast",
+      "pos": "noun",
+      "meaning": "the first meal of the day, in the morning",
+      "example": "I eat bread and olives for breakfast.",
+      "cloze": "I eat bread and olives for ____.",
+      "image": "breakfast.jpg"
+    },
+    {
+      "id": "camera",
+      "word": "camera",
+      "pos": "noun",
+      "meaning": "a small machine that takes photos",
+      "example": "She took a photo of the sea with her camera.",
+      "cloze": "She took a photo of the sea with her ____.",
+      "image": "camera.jpg"
+    },
+    {
+      "id": "capital",
+      "word": "capital",
+      "pos": "noun",
+      "meaning": "the main city of a country",
+      "example": "Rabat is the capital of Morocco.",
+      "cloze": "Rabat is the ____ of Morocco.",
+      "image": "capital.jpg"
+    },
+    {
+      "id": "catch",
+      "word": "catch",
+      "pos": "verb",
+      "meaning": "to take hold of something that is moving",
+      "example": "Catch the ball before it falls.",
+      "cloze": "____ the ball before it falls.",
+      "image": "catch.jpg"
+    },
+    {
+      "id": "duck",
+      "word": "duck",
+      "pos": "noun",
+      "meaning": "a bird that swims on water",
+      "example": "A yellow duck is swimming on the lake.",
+      "cloze": "A yellow ____ is swimming on the lake.",
+      "image": "duck.jpg"
+    },
+    {
+      "id": "enjoy",
+      "word": "enjoy",
+      "pos": "verb",
+      "meaning": "to feel happy doing something",
+      "example": "We enjoy the game very much.",
+      "cloze": "We ____ the game very much.",
+      "image": "enjoy.jpg"
+    },
+    {
+      "id": "invite",
+      "word": "invite",
+      "pos": "verb",
+      "meaning": "to ask someone to come to your house or party",
+      "example": "I invite my friends to my birthday.",
+      "cloze": "I ____ my friends to my birthday.",
+      "image": "invite.jpg"
+    },
+    {
+      "id": "love",
+      "word": "love",
+      "pos": "verb",
+      "meaning": "to like someone very, very much",
+      "example": "I love my family.",
+      "cloze": "I ____ my family.",
+      "image": "love.jpg"
+    },
+    {
+      "id": "month",
+      "word": "month",
+      "pos": "noun",
+      "meaning": "one of the twelve parts of a year",
+      "example": "There are twelve months in a year.",
+      "cloze": "January is the first ____ of the year.",
+      "image": "month.jpg"
+    },
+    {
+      "id": "travel",
+      "word": "travel",
+      "pos": "verb",
+      "meaning": "to go from one place to another, often far",
+      "example": "We travel to Marrakech by bus.",
+      "cloze": "We ____ to Marrakech by bus.",
+      "image": "travel.jpg"
+    },
+    {
+      "id": "typical",
+      "word": "typical",
+      "pos": "adjective",
+      "meaning": "normal; what usually happens",
+      "example": "A typical day: school, lunch, homework.",
+      "cloze": "A ____ day: school, lunch, homework.",
+      "image": "typical.jpg"
+    },
+    {
+      "id": "visit",
+      "word": "visit",
+      "pos": "verb",
+      "meaning": "to go and see a person or a place",
+      "example": "On Sunday we visit my grandmother.",
+      "cloze": "On Sunday we ____ my grandmother.",
+      "image": "visit.jpg"
+    },
+    {
+      "id": "weather",
+      "word": "weather",
+      "pos": "noun",
+      "meaning": "the sun, rain, wind and heat outside",
+      "example": "The weather is hot today.",
+      "cloze": "The ____ is hot today.",
+      "image": "weather.jpg"
+    },
+    {
+      "id": "week",
+      "word": "week",
+      "pos": "noun",
+      "meaning": "seven days together",
+      "example": "There are seven days in a week.",
+      "cloze": "There are seven days in a ____.",
+      "image": "week.jpg"
+    },
+    {
+      "id": "wine",
+      "word": "wine",
+      "pos": "noun",
+      "meaning": "a drink made from grapes",
+      "example": "Some people drink wine with dinner; my father drinks tea.",
+      "cloze": "Grapes are used to make ____.",
+      "image": "wine.jpg"
+    }
+  ],
+  "story": {
+    "text": "Last {August} my family and I decided to {travel} to the sea. We ate a {typical} breakfast at six o'clock and then drove to the port. A small {boat} carried us across the water. My sister had a {camera}, so she took many photos of the sea. In the evening we decided to {visit} my grandmother, and she was very happy to see us.",
+    "extra": [
+      "weather",
+      "week"
+    ]
+  }
+}
