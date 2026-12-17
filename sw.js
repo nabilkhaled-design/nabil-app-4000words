@@ -1,10 +1,31 @@
-const CACHE = 'w4k-v2';
+const CACHE = 'w4k-v3';
 const CORE = [
-  './', './index.html', './app.css', './app.js', './manifest.webmanifest', './units.json', './unit01.json',
+  './', './index.html', './app.css', './app.js', './manifest.webmanifest', './units.json', './unit01.json', './unit02.json',
   './agree.jpg', './alcohol.jpg', './arrive.jpg', './august.jpg', './boat.jpg', './breakfast.jpg',
   './camera.jpg', './capital.jpg', './catch.jpg', './duck.jpg', './enjoy.jpg', './invite.jpg',
   './love.jpg', './month.jpg', './travel.jpg', './typical.jpg', './visit.jpg', './weather.jpg',
-  './week.jpg', './wine.jpg', './icon-192.png', './icon-512.png'
+  './week.jpg', './wine.jpg',
+  './adventure.jpg',
+  './approach.jpg',
+  './carefully.jpg',
+  './chemical.jpg',
+  './create.jpg',
+  './evil.jpg',
+  './experiment.jpg',
+  './kill.jpg',
+  './laboratory.jpg',
+  './laugh.jpg',
+  './loud.jpg',
+  './nervous.jpg',
+  './noise.jpg',
+  './project.jpg',
+  './scare.jpg',
+  './secret.jpg',
+  './shout.jpg',
+  './smell.jpg',
+  './terrible.jpg',
+  './worse.jpg',
+  './icon-192.png', './icon-512.png'
 ];
 
 self.addEventListener('install', (e) => {

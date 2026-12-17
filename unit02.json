@@ -1,0 +1,197 @@
+{
+ "n": 2,
+ "title": {
+  "ar": "الوحدة الثانية",
+  "fr": "Unité 2",
+  "en": "Unit 2"
+ },
+ "words": [
+  {
+   "id": "adventure",
+   "word": "adventure",
+   "pos": "noun",
+   "meaning": "an exciting trip with danger or surprise",
+   "example": "Our walk in the mountains was a real adventure.",
+   "cloze": "Our walk in the mountains was a real ____.",
+   "image": "adventure.jpg"
+  },
+  {
+   "id": "approach",
+   "word": "approach",
+   "pos": "verb",
+   "meaning": "to move nearer to someone or something",
+   "example": "The little cat did not approach the big dog.",
+   "cloze": "The little cat did not ____ the big dog.",
+   "image": "approach.jpg"
+  },
+  {
+   "id": "carefully",
+   "word": "carefully",
+   "pos": "adverb",
+   "meaning": "in a way that takes care and attention",
+   "example": "She carried the eggs carefully to the table.",
+   "cloze": "She carried the eggs ____ to the table.",
+   "image": "carefully.jpg"
+  },
+  {
+   "id": "chemical",
+   "word": "chemical",
+   "pos": "noun",
+   "meaning": "a substance that scientists use and study",
+   "example": "The man in the white coat mixed a blue chemical.",
+   "cloze": "The man in the white coat mixed a blue ____.",
+   "image": "chemical.jpg"
+  },
+  {
+   "id": "create",
+   "word": "create",
+   "pos": "verb",
+   "meaning": "to make something new",
+   "example": "We create a small garden behind the house.",
+   "cloze": "We ____ a small garden behind the house.",
+   "image": "create.jpg"
+  },
+  {
+   "id": "evil",
+   "word": "evil",
+   "pos": "adjective",
+   "meaning": "very bad; wanting to hurt other people",
+   "example": "In the story, an evil king took all the gold.",
+   "cloze": "In the story, an ____ king took all the gold.",
+   "image": "evil.jpg"
+  },
+  {
+   "id": "experiment",
+   "word": "experiment",
+   "pos": "noun",
+   "meaning": "a test in science that helps us learn something",
+   "example": "Our class did an experiment with water and salt.",
+   "cloze": "Our class did an ____ with water and salt.",
+   "image": "experiment.jpg"
+  },
+  {
+   "id": "kill",
+   "word": "kill",
+   "pos": "verb",
+   "meaning": "to make a living thing die",
+   "example": "Very cold weather can kill small plants.",
+   "cloze": "Very cold weather can ____ small plants.",
+   "image": "kill.jpg"
+  },
+  {
+   "id": "laboratory",
+   "word": "laboratory",
+   "pos": "noun",
+   "meaning": "a room where scientists work",
+   "example": "The students wear white coats in the laboratory.",
+   "cloze": "The students wear white coats in the ____.",
+   "image": "laboratory.jpg"
+  },
+  {
+   "id": "laugh",
+   "word": "laugh",
+   "pos": "verb",
+   "meaning": "to make sounds with your mouth because something is funny",
+   "example": "My friends laugh at my funny drawings.",
+   "cloze": "My friends ____ at my funny drawings.",
+   "image": "laugh.jpg"
+  },
+  {
+   "id": "loud",
+   "word": "loud",
+   "pos": "adjective",
+   "meaning": "making a lot of noise",
+   "example": "The music was too loud, so I closed the door.",
+   "cloze": "The music was too ____, so I closed the door.",
+   "image": "loud.jpg"
+  },
+  {
+   "id": "nervous",
+   "word": "nervous",
+   "pos": "adjective",
+   "meaning": "feeling worried or a little afraid",
+   "example": "I feel nervous before a big exam.",
+   "cloze": "I feel ____ before a big exam.",
+   "image": "nervous.jpg"
+  },
+  {
+   "id": "noise",
+   "word": "noise",
+   "pos": "noun",
+   "meaning": "a sound, often a loud or bad sound",
+   "example": "There was a strange noise under the car.",
+   "cloze": "There was a strange ____ under the car.",
+   "image": "noise.jpg"
+  },
+  {
+   "id": "project",
+   "word": "project",
+   "pos": "noun",
+   "meaning": "a piece of work that you plan and finish",
+   "example": "Our project about the sea is on the wall.",
+   "cloze": "Our ____ about the sea is on the wall.",
+   "image": "project.jpg"
+  },
+  {
+   "id": "scare",
+   "word": "scare",
+   "pos": "verb",
+   "meaning": "to make someone feel afraid",
+   "example": "The big dog did not scare my little brother.",
+   "cloze": "The big dog did not ____ my little brother.",
+   "image": "scare.jpg"
+  },
+  {
+   "id": "secret",
+   "word": "secret",
+   "pos": "noun",
+   "meaning": "something you do not tell other people",
+   "example": "I told my sister a secret about the cake.",
+   "cloze": "I told my sister a ____ about the cake.",
+   "image": "secret.jpg"
+  },
+  {
+   "id": "shout",
+   "word": "shout",
+   "pos": "verb",
+   "meaning": "to speak very loudly",
+   "example": "Please do not shout in the library.",
+   "cloze": "Please do not ____ in the library.",
+   "image": "shout.jpg"
+  },
+  {
+   "id": "smell",
+   "word": "smell",
+   "pos": "verb",
+   "meaning": "to use your nose to notice something",
+   "example": "I can smell fresh bread from the kitchen.",
+   "cloze": "I can ____ fresh bread from the kitchen.",
+   "image": "smell.jpg"
+  },
+  {
+   "id": "terrible",
+   "word": "terrible",
+   "pos": "adjective",
+   "meaning": "very bad",
+   "example": "The weather was terrible, so we stayed home.",
+   "cloze": "The weather was ____, so we stayed home.",
+   "image": "terrible.jpg"
+  },
+  {
+   "id": "worse",
+   "word": "worse",
+   "pos": "adjective",
+   "meaning": "more bad than another thing",
+   "example": "Today the rain is worse than it was yesterday.",
+   "cloze": "Today the rain is ____ than it was yesterday.",
+   "image": "worse.jpg"
+  }
+ ],
+ "story": {
+  "text": "My uncle works in a small {laboratory} near the river. Last week he asked me to help him with an {experiment}. We had to {create} a safe blue liquid and write down everything we saw. It was fun, but we worked {carefully} because the old machine made a very {loud} noise. Then my uncle told me a {secret}: the liquid was only water and salt!",
+  "extra": [
+   "nervous",
+   "terrible"
+  ]
+ }
+}
