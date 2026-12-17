@@ -1,34 +1,10 @@
-const CACHE = 'w4k-v1';
+const CACHE = 'w4k-v2';
 const CORE = [
-  './',
-  './index.html',
-  './app.css',
-  './app.js',
-  './manifest.webmanifest',
-  './units.json',
-  './unit01.json',
-  './agree.jpg',
-  './alcohol.jpg',
-  './arrive.jpg',
-  './august.jpg',
-  './boat.jpg',
-  './breakfast.jpg',
-  './camera.jpg',
-  './capital.jpg',
-  './catch.jpg',
-  './duck.jpg',
-  './enjoy.jpg',
-  './invite.jpg',
-  './love.jpg',
-  './month.jpg',
-  './travel.jpg',
-  './typical.jpg',
-  './visit.jpg',
-  './weather.jpg',
-  './week.jpg',
-  './wine.jpg',
-  './icon-192.png',
-  './icon-512.png'
+  './', './index.html', './app.css', './app.js', './manifest.webmanifest', './units.json', './unit01.json',
+  './agree.jpg', './alcohol.jpg', './arrive.jpg', './august.jpg', './boat.jpg', './breakfast.jpg',
+  './camera.jpg', './capital.jpg', './catch.jpg', './duck.jpg', './enjoy.jpg', './invite.jpg',
+  './love.jpg', './month.jpg', './travel.jpg', './typical.jpg', './visit.jpg', './weather.jpg',
+  './week.jpg', './wine.jpg', './icon-192.png', './icon-512.png'
 ];
 
 self.addEventListener('install', (e) => {
@@ -37,27 +13,43 @@ self.addEventListener('install', (e) => {
 
 self.addEventListener('activate', (e) => {
   e.waitUntil(
-    caches.keys().then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k))))
+    caches.keys()
+      .then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });
 
+function isShell(url) {
+  return /\.(?:html|css|js|json|webmanifest)$/.test(url.pathname) || url.pathname.endsWith('/');
+}
+
 self.addEventListener('fetch', (e) => {
   const req = e.request;
-  if (req.method !== 'GET' || new URL(req.url).origin !== self.location.origin) return;
-  e.respondWith(
-    caches.match(req, { ignoreSearch: false }).then((hit) => {
-      if (hit) return hit;
-      return fetch(req).then((res) => {
-        if (res && res.ok && res.type === 'basic') {
+  const url = new URL(req.url);
+  if (req.method !== 'GET' || url.origin !== self.location.origin) return;
+
+  // Code and data: network first, so an update lands on the next open. Cache keeps it working offline.
+  if (isShell(url) || req.mode === 'navigate') {
+    e.respondWith(
+      fetch(req).then((res) => {
+        if (res && res.ok) {
           const copy = res.clone();
           caches.open(CACHE).then((c) => c.put(req, copy)).catch(() => {});
         }
         return res;
-      }).catch(() => {
-        if (req.mode === 'navigate') return caches.match('./index.html');
-        return new Response('', { status: 504 });
-      });
-    })
+      }).catch(() => caches.match(req).then((hit) => hit || caches.match('./index.html')))
+    );
+    return;
+  }
+
+  // Pictures and icons: cache first.
+  e.respondWith(
+    caches.match(req).then((hit) => hit || fetch(req).then((res) => {
+      if (res && res.ok) {
+        const copy = res.clone();
+        caches.open(CACHE).then((c) => c.put(req, copy)).catch(() => {});
+      }
+      return res;
+    }).catch(() => new Response('', { status: 504 })))
   );
 });

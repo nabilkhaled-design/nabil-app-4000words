@@ -366,7 +366,7 @@ async function screenHome() {
     }
   }
   html += '</div>';
-  html += '<div class="footer">4000 Essential English Words 1 · ' + esc(t('unit')) + ' 1</div>';
+  html += '<div class="footer" dir="ltr">4000 Essential English Words 1</div>';
   return html;
 }
 
@@ -510,7 +510,7 @@ function doneHTML(n, title) {
   html += '<div class="card" style="text-align:center;padding:32px 20px">' +
     '<div style="font-size:1.4rem;font-weight:900">' + esc(title) + '</div>' +
     '<p style="margin-top:8px">' + esc(t('finished')) + '</p></div>';
-  html += '<button class="btn primary" data-act="go" data-href="#/quiz/' + n + '"><span>' + esc(t('goQuiz')) + '</span><span class="k">/10</span></button>';
+  html += '<button class="btn primary" data-act="go" data-href="#/quiz/' + n + '"><span>' + esc(t('goQuiz')) + '</span><span class="k">10</span></button>';
   html += '<button class="btn" data-act="go" data-href="#/practice/' + n + '"><span>' + esc(t('retry')) + '</span></button>';
   html += '<button class="btn ghost" data-act="go" data-href="#/"><span>' + esc(t('home')) + '</span></button>';
   return html;
@@ -606,7 +606,7 @@ function screenSettings() {
   html += '</div></div>';
   html += '<div class="card"><h2>' + esc(t('reset')) + '</h2><p>' + esc(t('resetAsk')) + '</p>' +
     '<button class="btn" data-act="reset"><span>' + esc(t('resetYes')) + '</span></button></div>';
-  html += '<div class="footer">4000 Essential English Words 1 · ' + esc(t('app')) + '</div>';
+  html += '<div class="footer" dir="ltr">4000 Essential English Words 1</div>';
   return html;
 }
 
