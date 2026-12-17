@@ -3,7 +3,7 @@
 /* ---------- text ---------- */
 const STR = {
   ar: {
-    app: 'أربع آلاف كلمة', tagline: 'كتاب 4000 كلمة أساسية', units: 'الوحدات',
+    app: 'أربع آلاف كلمة', tagline: 'مفردات إنجليزية أساسية', units: 'الوحدات',
     unit: 'الوحدة', comingSoon: 'قريباً', wordsCount: 'كلمة',
     reviewTitle: 'كلمات ما زلت أحتاجها', reviewEmpty: 'لا توجد كلمات للمراجعة. أحسنت.',
     reviewDesc: 'الأسئلة هنا تعيد فقط الكلمات التي أخطأت فيها.', reviewStart: 'راجع الآن',
@@ -30,10 +30,10 @@ const STR = {
     settingsDesc: 'لغة الواجهة فقط. المحتوى يبقى بالإنجليزية.',
     backHome: 'العودة إلى الرئيسية', nextWord: 'الكلمة التالية', prevWord: 'السابقة',
     marks: 'حالة الكلمة', unitWords: 'كلمات الوحدة', about: 'عن التطبيق',
-    credit: 'قائمة الكلمات من كتاب \u20664000 Essential English Words 1\u2069. التعريفات والأمثلة والقصص والصور كُتبت لهذا التطبيق.'
+    credit: 'قائمة الكلمات مأخوذة من كتاب مفردات منشور. التعريفات والأمثلة والقصص والصور كُتبت لهذا التطبيق.'
   },
   fr: {
-    app: '4000 mots', tagline: '4000 Essential English Words 1', units: 'Unités',
+    app: '4000 mots', tagline: 'Cours de vocabulaire', units: 'Unités',
     unit: 'Unité', comingSoon: 'Bientôt', wordsCount: 'mots',
     reviewTitle: 'Mots à revoir', reviewEmpty: 'Rien à revoir. Bravo.',
     reviewDesc: 'Ces questions ne reprennent que les mots ratés.', reviewStart: 'Réviser',
@@ -60,10 +60,10 @@ const STR = {
     settingsDesc: 'Langue de l’interface seulement. Le contenu reste en anglais.',
     backHome: 'Retour à l’accueil', nextWord: 'Mot suivant', prevWord: 'Précédent',
     marks: 'État du mot', unitWords: 'Mots de l’unité', about: 'À propos',
-    credit: 'La liste des mots vient du livre 4000 Essential English Words 1. Les définitions, les exemples, les histoires et les images ont été écrits pour cette application.'
+    credit: 'La liste des mots suit un cours de vocabulaire publié. Les définitions, les exemples, les histoires et les images ont été écrits pour cette application.'
   },
   en: {
-    app: '4000 Words', tagline: '4000 Essential English Words 1', units: 'Units',
+    app: '4000 Words', tagline: 'Vocabulary course', units: 'Units',
     unit: 'Unit', comingSoon: 'Coming soon', wordsCount: 'words',
     reviewTitle: 'Words I still need', reviewEmpty: 'Nothing to review. Well done.',
     reviewDesc: 'These questions only re-ask the words you got wrong.', reviewStart: 'Review now',
@@ -90,7 +90,7 @@ const STR = {
     settingsDesc: 'Interface language only. The learning content stays English.',
     backHome: 'Back to home', nextWord: 'Next word', prevWord: 'Previous',
     marks: 'Word state', unitWords: 'Unit words', about: 'About',
-    credit: 'The word list comes from the book 4000 Essential English Words 1. The definitions, examples, stories and pictures were written for this app.'
+    credit: 'The word list follows a published vocabulary course. The definitions, examples, stories and pictures were written for this app.'
   }
 };
 
@@ -369,7 +369,7 @@ async function screenHome() {
     }
   }
   html += '</div>';
-  html += '<div class="footer" dir="ltr">4000 Essential English Words 1</div>';
+  html += '<div class="footer" dir="ltr">4000 Words</div>';
   return html;
 }
 

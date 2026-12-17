@@ -1,6 +1,6 @@
-# 4000 Words — Unit 1
+# 4000 Words
 
-A phone-first course app built on *4000 Essential English Words 1*. Arabic interface by default (with French and English), right to left, one thing per screen. It installs like an app and works offline after the first load.
+A phone-first vocabulary course app. Arabic interface by default (with French and English), right to left, one thing per screen. It installs like an app and works offline after the first load.
 
 Live: https://nabilkhaled-design.github.io/nabil-app-4000words/
 
