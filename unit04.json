@@ -1,0 +1,197 @@
+{
+ "n": 4,
+ "title": {
+  "ar": "الوحدة الرابعة",
+  "fr": "Unité 4",
+  "en": "Unit 4"
+ },
+ "words": [
+  {
+   "id": "appropriate",
+   "word": "appropriate",
+   "pos": "adjective",
+   "meaning": "right for a particular place, time, or purpose",
+   "example": "Warm boots are appropriate for a walk in the snow.",
+   "cloze": "Warm boots are ____ for a walk in the snow.",
+   "image": "u04-appropriate.jpg"
+  },
+  {
+   "id": "avoid",
+   "word": "avoid",
+   "pos": "verb",
+   "meaning": "to stay away from someone or something",
+   "example": "We took another path to avoid the mud.",
+   "cloze": "We took another path to ____ the mud.",
+   "image": "u04-avoid.jpg"
+  },
+  {
+   "id": "behave",
+   "word": "behave",
+   "pos": "verb",
+   "meaning": "to act in a certain way",
+   "example": "The children know how to behave in the library.",
+   "cloze": "The children know how to ____ in the library.",
+   "image": "u04-behave.jpg"
+  },
+  {
+   "id": "calm",
+   "word": "calm",
+   "pos": "adjective",
+   "meaning": "quiet and not worried or upset",
+   "example": "My uncle stayed calm when the lights went out.",
+   "cloze": "My uncle stayed ____ when the lights went out.",
+   "image": "u04-calm.jpg"
+  },
+  {
+   "id": "concern",
+   "word": "concern",
+   "pos": "noun",
+   "meaning": "a feeling of worry about something",
+   "example": "His main concern was getting home safely in the snow.",
+   "cloze": "His main ____ was getting home safely in the snow.",
+   "image": "u04-concern.jpg"
+  },
+  {
+   "id": "content",
+   "word": "content",
+   "pos": "adjective",
+   "meaning": "happy with what you have",
+   "example": "With a warm meal and a good book, I felt content.",
+   "cloze": "With a warm meal and a good book, I felt ____.",
+   "image": "u04-content.jpg"
+  },
+  {
+   "id": "expect",
+   "word": "expect",
+   "pos": "verb",
+   "meaning": "to think something will happen",
+   "example": "We expect the bus to arrive soon.",
+   "cloze": "We ____ the bus to arrive soon.",
+   "image": "u04-expect.jpg"
+  },
+  {
+   "id": "frequently",
+   "word": "frequently",
+   "pos": "adverb",
+   "meaning": "many times or very often",
+   "example": "My grandparents frequently go for walks together.",
+   "cloze": "My grandparents ____ go for walks together.",
+   "image": "u04-frequently.jpg"
+  },
+  {
+   "id": "habit",
+   "word": "habit",
+   "pos": "noun",
+   "meaning": "something you do often without thinking about it",
+   "example": "My morning habit is to drink a glass of water.",
+   "cloze": "My morning ____ is to drink a glass of water.",
+   "image": "u04-habit.jpg"
+  },
+  {
+   "id": "instruct",
+   "word": "instruct",
+   "pos": "verb",
+   "meaning": "to tell someone how to do something",
+   "example": "The teacher will instruct us on how to fold the paper.",
+   "cloze": "The teacher will ____ us on how to fold the paper.",
+   "image": "u04-instruct.jpg"
+  },
+  {
+   "id": "issue",
+   "word": "issue",
+   "pos": "noun",
+   "meaning": "a problem or topic people talk about",
+   "example": "The school discussed the issue of litter in the playground.",
+   "cloze": "The school discussed the ____ of litter in the playground.",
+   "image": "u04-issue.jpg"
+  },
+  {
+   "id": "none",
+   "word": "none",
+   "pos": "pronoun",
+   "meaning": "not one and not any",
+   "example": "I looked for clean cups, but there were none.",
+   "cloze": "I looked for clean cups, but there were ____.",
+   "image": "u04-none.jpg"
+  },
+  {
+   "id": "patient",
+   "word": "patient",
+   "pos": "adjective",
+   "meaning": "able to wait without getting upset",
+   "example": "Please be patient while I help the next customer.",
+   "cloze": "Please be ____ while I help the next customer.",
+   "image": "u04-patient.jpg"
+  },
+  {
+   "id": "positive",
+   "word": "positive",
+   "pos": "adjective",
+   "meaning": "hopeful and ready to see the good in things",
+   "example": "Sami stayed positive even after her team lost the game.",
+   "cloze": "Sami stayed ____ even after her team lost the game.",
+   "image": "u04-positive.jpg"
+  },
+  {
+   "id": "punish",
+   "word": "punish",
+   "pos": "verb",
+   "meaning": "to make someone face a penalty for doing something wrong",
+   "example": "The coach did not punish us for losing the game.",
+   "cloze": "The coach did not ____ us for losing the game.",
+   "image": "u04-punish.jpg"
+  },
+  {
+   "id": "represent",
+   "word": "represent",
+   "pos": "verb",
+   "meaning": "to stand for a person, a group, or an idea",
+   "example": "On this map, blue lines represent rivers.",
+   "cloze": "On this map, blue lines ____ rivers.",
+   "image": "u04-represent.jpg"
+  },
+  {
+   "id": "shake",
+   "word": "shake",
+   "pos": "verb",
+   "meaning": "to move quickly back and forth",
+   "example": "Shake the bottle before you pour the juice.",
+   "cloze": "____ the bottle before you pour the juice.",
+   "image": "u04-shake.jpg"
+  },
+  {
+   "id": "spread",
+   "word": "spread",
+   "pos": "verb",
+   "meaning": "to put something over a wider area",
+   "example": "I like to spread jam on my toast.",
+   "cloze": "I like to ____ jam on my toast.",
+   "image": "u04-spread.jpg"
+  },
+  {
+   "id": "stroll",
+   "word": "stroll",
+   "pos": "verb",
+   "meaning": "to walk slowly for pleasure",
+   "example": "On Sunday we like to stroll through the park.",
+   "cloze": "On Sunday we like to ____ through the park.",
+   "image": "u04-stroll.jpg"
+  },
+  {
+   "id": "village",
+   "word": "village",
+   "pos": "noun",
+   "meaning": "a small place where people live, smaller than a town",
+   "example": "My grandparents live in a village near the mountains.",
+   "cloze": "My grandparents live in a ____ near the mountains.",
+   "image": "u04-village.jpg"
+  }
+ ],
+ "story": {
+  "text": "Our teacher took us to a small {village}. She told us to {stroll} through the market and draw what we saw. I wanted to finish first, but I had to be {patient} while my partner chose a spot. We sat under a tree to {avoid} the hot sun. The wind began to {shake} the branches, but we stayed {calm} and kept drawing.",
+  "extra": [
+   "habit",
+   "issue"
+  ]
+ }
+}
