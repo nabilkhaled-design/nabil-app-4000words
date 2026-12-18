@@ -1,0 +1,197 @@
+{
+ "n": 8,
+ "title": {
+  "ar": "الوحدة الثامنة",
+  "fr": "Unité 8",
+  "en": "Unit 8"
+ },
+ "words": [
+  {
+   "id": "accept",
+   "word": "accept",
+   "pos": "verb",
+   "meaning": "to say yes to something that is offered",
+   "example": "I accept your invitation to dinner.",
+   "cloze": "I ____ your invitation to dinner.",
+   "image": "u08-accept.jpg"
+  },
+  {
+   "id": "arrange",
+   "word": "arrange",
+   "pos": "verb",
+   "meaning": "to plan or put things in order",
+   "example": "We arrange the chairs in a circle.",
+   "cloze": "We ____ the chairs in a circle.",
+   "image": "u08-arrange.jpg"
+  },
+  {
+   "id": "attend",
+   "word": "attend",
+   "pos": "verb",
+   "meaning": "to be at an event or a place",
+   "example": "All the students attend the morning meeting.",
+   "cloze": "All the students ____ the morning meeting.",
+   "image": "u08-attend.jpg"
+  },
+  {
+   "id": "chase",
+   "word": "chase",
+   "pos": "verb",
+   "meaning": "to run after someone or something",
+   "example": "My dog likes to chase the ball in the garden.",
+   "cloze": "My dog likes to ____ the ball in the garden.",
+   "image": "u08-chase.jpg"
+  },
+  {
+   "id": "contrast",
+   "word": "contrast",
+   "pos": "noun",
+   "meaning": "a clear difference between two things",
+   "example": "The contrast between the two pictures is easy to see.",
+   "cloze": "The ____ between the two pictures is easy to see.",
+   "image": "u08-contrast.jpg"
+  },
+  {
+   "id": "encourage",
+   "word": "encourage",
+   "pos": "verb",
+   "meaning": "to give someone hope or confidence",
+   "example": "My teacher will encourage me to read every day.",
+   "cloze": "My teacher will ____ me to read every day.",
+   "image": "u08-encourage.jpg"
+  },
+  {
+   "id": "familiar",
+   "word": "familiar",
+   "pos": "adjective",
+   "meaning": "known to you from before",
+   "example": "Her face looked familiar, but I forgot her name.",
+   "cloze": "Her face looked ____, but I forgot her name.",
+   "image": "u08-familiar.jpg"
+  },
+  {
+   "id": "grab",
+   "word": "grab",
+   "pos": "verb",
+   "meaning": "to take hold of something quickly",
+   "example": "Grab your coat before we leave.",
+   "cloze": "____ your coat before we leave.",
+   "image": "u08-grab.jpg"
+  },
+  {
+   "id": "hang",
+   "word": "hang",
+   "pos": "verb",
+   "meaning": "to attach something so it hangs down",
+   "example": "We hang our coats on the hook by the door.",
+   "cloze": "We ____ our coats on the hook by the door.",
+   "image": "u08-hang.jpg"
+  },
+  {
+   "id": "huge",
+   "word": "huge",
+   "pos": "adjective",
+   "meaning": "very big",
+   "example": "A huge tree grows in front of the school.",
+   "cloze": "A ____ tree grows in front of the school.",
+   "image": "u08-huge.jpg"
+  },
+  {
+   "id": "necessary",
+   "word": "necessary",
+   "pos": "adjective",
+   "meaning": "needed; not optional",
+   "example": "It is necessary to drink water when it is hot.",
+   "cloze": "It is ____ to drink water when it is hot.",
+   "image": "u08-necessary.jpg"
+  },
+  {
+   "id": "pattern",
+   "word": "pattern",
+   "pos": "noun",
+   "meaning": "a repeated design of shapes or lines",
+   "example": "The carpet has a pattern of small squares.",
+   "cloze": "The carpet has a ____ of small squares.",
+   "image": "u08-pattern.jpg"
+  },
+  {
+   "id": "propose",
+   "word": "propose",
+   "pos": "verb",
+   "meaning": "to suggest an idea or a plan",
+   "example": "I propose that we meet at the library.",
+   "cloze": "I ____ that we meet at the library.",
+   "image": "u08-propose.jpg"
+  },
+  {
+   "id": "purpose",
+   "word": "purpose",
+   "pos": "noun",
+   "meaning": "the reason for doing something",
+   "example": "The purpose of this box is to hold our pencils.",
+   "cloze": "The ____ of this box is to hold our pencils.",
+   "image": "u08-purpose.jpg"
+  },
+  {
+   "id": "release",
+   "word": "release",
+   "pos": "verb",
+   "meaning": "to let someone or something go free",
+   "example": "We release the bird after it heals.",
+   "cloze": "We ____ the bird after it heals.",
+   "image": "u08-release.jpg"
+  },
+  {
+   "id": "require",
+   "word": "require",
+   "pos": "verb",
+   "meaning": "to need something",
+   "example": "Plants require water and light.",
+   "cloze": "Plants ____ water and light.",
+   "image": "u08-require.jpg"
+  },
+  {
+   "id": "satisfied",
+   "word": "satisfied",
+   "pos": "adjective",
+   "meaning": "pleased because something is good enough",
+   "example": "She felt satisfied after finishing her drawing.",
+   "cloze": "She felt ____ after finishing her drawing.",
+   "image": "u08-satisfied.jpg"
+  },
+  {
+   "id": "single",
+   "word": "single",
+   "pos": "adjective",
+   "meaning": "only one",
+   "example": "He ate a single biscuit and saved the rest.",
+   "cloze": "He ate a ____ biscuit and saved the rest.",
+   "image": "u08-single.jpg"
+  },
+  {
+   "id": "tear",
+   "word": "tear",
+   "pos": "verb",
+   "meaning": "to pull something into pieces",
+   "example": "Do not tear the page.",
+   "cloze": "Do not ____ the page.",
+   "image": "u08-tear.jpg"
+  },
+  {
+   "id": "theory",
+   "word": "theory",
+   "pos": "noun",
+   "meaning": "an idea that explains something",
+   "example": "His theory is that the cat sleeps in the shed.",
+   "cloze": "His ____ is that the cat sleeps in the shed.",
+   "image": "u08-theory.jpg"
+  }
+ ],
+ "story": {
+  "text": "Our class will {arrange} a small show for the last day of school. Each of us had to {propose} an idea, and we had to {accept} the one that everyone liked. The {purpose} was to make the parents laugh. We needed a {huge} box for the stage, and we had to {grab} it before the caretaker took it away.",
+  "extra": [
+   "tear",
+   "theory"
+  ]
+ }
+}
