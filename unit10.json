@@ -1,0 +1,197 @@
+{
+ "n": 10,
+ "title": {
+  "ar": "الوحدة العاشرة",
+  "fr": "Unité 10",
+  "en": "Unit 10"
+ },
+ "words": [
+  {
+   "id": "benefit",
+   "word": "benefit",
+   "pos": "noun",
+   "meaning": "something good that helps you",
+   "example": "One benefit of walking is better health.",
+   "cloze": "One ____ of walking is better health.",
+   "image": "u10-benefit.jpg"
+  },
+  {
+   "id": "certain",
+   "word": "certain",
+   "pos": "adjective",
+   "meaning": "sure about something",
+   "example": "I am certain that I locked the door.",
+   "cloze": "I am ____ that I locked the door.",
+   "image": "u10-certain.jpg"
+  },
+  {
+   "id": "chance",
+   "word": "chance",
+   "pos": "noun",
+   "meaning": "a possibility that something will happen",
+   "example": "There is a chance of rain today.",
+   "cloze": "There is a ____ of rain today.",
+   "image": "u10-chance.jpg"
+  },
+  {
+   "id": "effect",
+   "word": "effect",
+   "pos": "noun",
+   "meaning": "a change that happens because of something else",
+   "example": "The medicine had a quick effect.",
+   "cloze": "The medicine had a quick ____.",
+   "image": "u10-effect.jpg"
+  },
+  {
+   "id": "essential",
+   "word": "essential",
+   "pos": "adjective",
+   "meaning": "very important and needed",
+   "example": "Water is essential for life.",
+   "cloze": "Water is ____ for life.",
+   "image": "u10-essential.jpg"
+  },
+  {
+   "id": "far",
+   "word": "far",
+   "pos": "adverb",
+   "meaning": "a long way away",
+   "example": "The airport is far from our house.",
+   "cloze": "The airport is ____ from our house.",
+   "image": "u10-far.jpg"
+  },
+  {
+   "id": "focus",
+   "word": "focus",
+   "pos": "verb",
+   "meaning": "to give all your attention to one thing",
+   "example": "Please focus on your homework.",
+   "cloze": "Please ____ on your homework.",
+   "image": "u10-focus.jpg"
+  },
+  {
+   "id": "function",
+   "word": "function",
+   "pos": "noun",
+   "meaning": "the job that something does",
+   "example": "The function of a key is to open a lock.",
+   "cloze": "The ____ of a key is to open a lock.",
+   "image": "u10-function.jpg"
+  },
+  {
+   "id": "grass",
+   "word": "grass",
+   "pos": "noun",
+   "meaning": "the green plants that cover the ground",
+   "example": "The children played on the grass.",
+   "cloze": "The children played on the ____.",
+   "image": "u10-grass.jpg"
+  },
+  {
+   "id": "guard",
+   "word": "guard",
+   "pos": "verb",
+   "meaning": "to watch and protect a place",
+   "example": "Two men will guard the gate at night.",
+   "cloze": "Two men will ____ the gate at night.",
+   "image": "u10-guard.jpg"
+  },
+  {
+   "id": "image",
+   "word": "image",
+   "pos": "noun",
+   "meaning": "a picture of someone or something",
+   "example": "The image on the screen was not clear.",
+   "cloze": "The ____ on the screen was not clear.",
+   "image": "u10-image.jpg"
+  },
+  {
+   "id": "immediate",
+   "word": "immediate",
+   "pos": "adjective",
+   "meaning": "happening right away",
+   "example": "The answer was immediate.",
+   "cloze": "The answer was ____.",
+   "image": "u10-immediate.jpg"
+  },
+  {
+   "id": "primary",
+   "word": "primary",
+   "pos": "adjective",
+   "meaning": "most important; first",
+   "example": "Our primary goal is to finish the work.",
+   "cloze": "Our ____ goal is to finish the work.",
+   "image": "u10-primary.jpg"
+  },
+  {
+   "id": "proud",
+   "word": "proud",
+   "pos": "adjective",
+   "meaning": "happy about something good that was done",
+   "example": "My parents were proud of my drawing.",
+   "cloze": "My parents were ____ of my drawing.",
+   "image": "u10-proud.jpg"
+  },
+  {
+   "id": "remain",
+   "word": "remain",
+   "pos": "verb",
+   "meaning": "to stay in the same place",
+   "example": "Please remain in your seats.",
+   "cloze": "Please ____ in your seats.",
+   "image": "u10-remain.jpg"
+  },
+  {
+   "id": "rest",
+   "word": "rest",
+   "pos": "verb",
+   "meaning": "to stop working and relax",
+   "example": "We rest after a long walk.",
+   "cloze": "We ____ after a long walk.",
+   "image": "u10-rest.jpg"
+  },
+  {
+   "id": "separate",
+   "word": "separate",
+   "pos": "verb",
+   "meaning": "to keep things apart from each other",
+   "example": "Separate the white clothes from the coloured ones.",
+   "cloze": "____ the white clothes from the coloured ones.",
+   "image": "u10-separate.jpg"
+  },
+  {
+   "id": "site",
+   "word": "site",
+   "pos": "noun",
+   "meaning": "a place where something is or happens",
+   "example": "The workers arrived at the building site.",
+   "cloze": "The workers arrived at the building ____.",
+   "image": "u10-site.jpg"
+  },
+  {
+   "id": "tail",
+   "word": "tail",
+   "pos": "noun",
+   "meaning": "the part at the back of an animal",
+   "example": "The dog wagged its tail when it saw me.",
+   "cloze": "The dog wagged its ____ when it saw me.",
+   "image": "u10-tail.jpg"
+  },
+  {
+   "id": "trouble",
+   "word": "trouble",
+   "pos": "noun",
+   "meaning": "a problem or difficulty",
+   "example": "We had trouble finding the way.",
+   "cloze": "We had ____ finding the way.",
+   "image": "u10-trouble.jpg"
+  }
+ ],
+ "story": {
+  "text": "Before the exam, our teacher said one thing was {essential}: we had to {focus} on our own paper. I was not {certain} that I knew every answer, but there was a good {chance} that I would pass. When the bell rang, we had to {remain} in our seats until the papers were collected. I had no {trouble} with the first page at all.",
+  "extra": [
+   "far",
+   "rest"
+  ]
+ }
+}
