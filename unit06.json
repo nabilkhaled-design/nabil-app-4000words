@@ -1,0 +1,197 @@
+{
+ "n": 6,
+ "title": {
+  "ar": "الوحدة السادسة",
+  "fr": "Unité 6",
+  "en": "Unit 6"
+ },
+ "words": [
+  {
+   "id": "apart",
+   "word": "apart",
+   "pos": "adverb",
+   "meaning": "away from each other in space or time",
+   "example": "The two houses stand a little apart.",
+   "cloze": "The two houses stand a little ____.",
+   "image": "u06-apart.jpg"
+  },
+  {
+   "id": "attribute",
+   "word": "attribute",
+   "pos": "verb",
+   "meaning": "to say that one thing is the cause of another",
+   "example": "We attribute the broken window to the strong wind.",
+   "cloze": "We ____ the broken window to the strong wind.",
+   "image": "u06-attribute.jpg"
+  },
+  {
+   "id": "bilingual",
+   "word": "bilingual",
+   "pos": "adjective",
+   "meaning": "able to speak two languages well",
+   "example": "My cousin is bilingual and talks to us in Arabic and French.",
+   "cloze": "My cousin is ____ and talks to us in Arabic and French.",
+   "image": "u06-bilingual.jpg"
+  },
+  {
+   "id": "completely",
+   "word": "completely",
+   "pos": "adverb",
+   "meaning": "in every way; with nothing left",
+   "example": "The glass was completely empty.",
+   "cloze": "The glass was ____ empty.",
+   "image": "u06-completely.jpg"
+  },
+  {
+   "id": "dash",
+   "word": "dash",
+   "pos": "verb",
+   "meaning": "to run somewhere very quickly",
+   "example": "I had to dash to the shop before it closed.",
+   "cloze": "I had to ____ to the shop before it closed.",
+   "image": "u06-dash.jpg"
+  },
+  {
+   "id": "disgust",
+   "word": "disgust",
+   "pos": "noun",
+   "meaning": "a strong feeling that something is bad or nasty",
+   "example": "He looked at the dirty plate with disgust.",
+   "cloze": "He looked at the dirty plate with ____.",
+   "image": "u06-disgust.jpg"
+  },
+  {
+   "id": "fashionable",
+   "word": "fashionable",
+   "pos": "adjective",
+   "meaning": "popular in the way people dress now",
+   "example": "She wears fashionable clothes to school.",
+   "cloze": "She wears ____ clothes to school.",
+   "image": "u06-fashionable.jpg"
+  },
+  {
+   "id": "foreign",
+   "word": "foreign",
+   "pos": "adjective",
+   "meaning": "from another country",
+   "example": "My uncle brought a foreign coin home from his trip.",
+   "cloze": "My uncle brought a ____ coin home from his trip.",
+   "image": "u06-foreign.jpg"
+  },
+  {
+   "id": "gulf",
+   "word": "gulf",
+   "pos": "noun",
+   "meaning": "a large area of sea partly surrounded by land",
+   "example": "Big ships pass through the gulf every day.",
+   "cloze": "Big ships pass through the ____ every day.",
+   "image": "u06-gulf.jpg"
+  },
+  {
+   "id": "mirror",
+   "word": "mirror",
+   "pos": "noun",
+   "meaning": "a piece of glass in which you can see yourself",
+   "example": "She checked her scarf in the mirror.",
+   "cloze": "She checked her scarf in the ____.",
+   "image": "u06-mirror.jpg"
+  },
+  {
+   "id": "natural",
+   "word": "natural",
+   "pos": "adjective",
+   "meaning": "made by nature, not by people",
+   "example": "This bridge is made of natural stone.",
+   "cloze": "This bridge is made of ____ stone.",
+   "image": "u06-natural.jpg"
+  },
+  {
+   "id": "nowadays",
+   "word": "nowadays",
+   "pos": "adverb",
+   "meaning": "at the present time; these days",
+   "example": "Nowadays most people carry a phone.",
+   "cloze": "____ most people carry a phone.",
+   "image": "u06-nowadays.jpg"
+  },
+  {
+   "id": "participant",
+   "word": "participant",
+   "pos": "noun",
+   "meaning": "a person who takes part in something",
+   "example": "Every participant in the race gets a ribbon.",
+   "cloze": "Every ____ in the race gets a ribbon.",
+   "image": "u06-participant.jpg"
+  },
+  {
+   "id": "ritual",
+   "word": "ritual",
+   "pos": "noun",
+   "meaning": "a set of actions that people do the same way each time",
+   "example": "Our family has a ritual of tea together on Friday.",
+   "cloze": "Our family has a ____ of tea together on Friday.",
+   "image": "u06-ritual.jpg"
+  },
+  {
+   "id": "spoken",
+   "word": "spoken",
+   "pos": "adjective",
+   "meaning": "said with the mouth, not written",
+   "example": "Her spoken English is better than her writing.",
+   "cloze": "Her ____ English is better than her writing.",
+   "image": "u06-spoken.jpg"
+  },
+  {
+   "id": "sport",
+   "word": "sport",
+   "pos": "noun",
+   "meaning": "a game with physical activity and rules",
+   "example": "Football is my favourite sport.",
+   "cloze": "Football is my favourite ____.",
+   "image": "u06-sport.jpg"
+  },
+  {
+   "id": "surprised",
+   "word": "surprised",
+   "pos": "adjective",
+   "meaning": "feeling that something unexpected has happened",
+   "example": "I was surprised to see snow in the morning.",
+   "cloze": "I was ____ to see snow in the morning.",
+   "image": "u06-surprised.jpg"
+  },
+  {
+   "id": "tense",
+   "word": "tense",
+   "pos": "adjective",
+   "meaning": "nervous and unable to relax",
+   "example": "She felt tense before her speech.",
+   "cloze": "She felt ____ before her speech.",
+   "image": "u06-tense.jpg"
+  },
+  {
+   "id": "totally",
+   "word": "totally",
+   "pos": "adverb",
+   "meaning": "completely",
+   "example": "I totally forgot my keys.",
+   "cloze": "I ____ forgot my keys.",
+   "image": "u06-totally.jpg"
+  },
+  {
+   "id": "vague",
+   "word": "vague",
+   "pos": "adjective",
+   "meaning": "not clear or exact",
+   "example": "He gave a vague answer about where he was.",
+   "cloze": "He gave a ____ answer about where he was.",
+   "image": "u06-vague.jpg"
+  }
+ ],
+ "story": {
+  "text": "At home we are {bilingual}: my father speaks Arabic and my mother speaks French. Every Friday we keep a small {ritual} of tea together on the balcony. My uncle often visits from a {foreign} country across the {gulf}, and he tells us long stories. Last month I was a {participant} in the school reading contest. I was so nervous that I {totally} forgot my first line!",
+  "extra": [
+   "vague",
+   "mirror"
+  ]
+ }
+}
