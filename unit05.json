@@ -1,0 +1,197 @@
+{
+ "n": 5,
+ "title": {
+  "ar": "الوحدة الخامسة",
+  "fr": "Unité 5",
+  "en": "Unit 5"
+ },
+ "words": [
+  {
+   "id": "active",
+   "word": "active",
+   "pos": "adjective",
+   "meaning": "moving around and doing things often",
+   "example": "My grandfather stays active by walking every day.",
+   "cloze": "My grandfather stays ____ by walking every day.",
+   "image": "u05-active.jpg"
+  },
+  {
+   "id": "adult",
+   "word": "adult",
+   "pos": "noun",
+   "meaning": "a person who is fully grown",
+   "example": "Each child needs an adult to cross this busy road.",
+   "cloze": "Each child needs an ____ to cross this busy road.",
+   "image": "u05-adult.jpg"
+  },
+  {
+   "id": "age",
+   "word": "age",
+   "pos": "noun",
+   "meaning": "how old someone or something is",
+   "example": "What age were you when you learned to swim?",
+   "cloze": "What ____ were you when you learned to swim?",
+   "image": "u05-age.jpg"
+  },
+  {
+   "id": "bad",
+   "word": "bad",
+   "pos": "adjective",
+   "meaning": "not good",
+   "example": "The milk had a bad smell, so we threw it away.",
+   "cloze": "The milk had a ____ smell, so we threw it away.",
+   "image": "u05-bad.jpg"
+  },
+  {
+   "id": "balance",
+   "word": "balance",
+   "pos": "noun",
+   "meaning": "the ability to stay steady and not fall",
+   "example": "I lost my balance when I stood on one foot.",
+   "cloze": "I lost my ____ when I stood on one foot.",
+   "image": "u05-balance.jpg"
+  },
+  {
+   "id": "bike",
+   "word": "bike",
+   "pos": "noun",
+   "meaning": "a vehicle with two wheels that you move by pushing pedals",
+   "example": "I ride my bike to school every morning.",
+   "cloze": "I ride my ____ to school every morning.",
+   "image": "u05-bike.jpg"
+  },
+  {
+   "id": "choose",
+   "word": "choose",
+   "pos": "verb",
+   "meaning": "to pick one thing from two or more things",
+   "example": "You can choose any book from this shelf.",
+   "cloze": "You can ____ any book from this shelf.",
+   "image": "u05-choose.jpg"
+  },
+  {
+   "id": "doctor",
+   "word": "doctor",
+   "pos": "noun",
+   "meaning": "a person who treats people who are sick or hurt",
+   "example": "The doctor looked at my sore throat.",
+   "cloze": "The ____ looked at my sore throat.",
+   "image": "u05-doctor.jpg"
+  },
+  {
+   "id": "during",
+   "word": "during",
+   "pos": "preposition",
+   "meaning": "at some time within a period or event",
+   "example": "We ate popcorn during the film.",
+   "cloze": "We ate popcorn ____ the film.",
+   "image": "u05-during.jpg"
+  },
+  {
+   "id": "football",
+   "word": "football",
+   "pos": "noun",
+   "meaning": "a game in which teams kick a ball to score goals",
+   "example": "We play football behind the school on Fridays.",
+   "cloze": "We play ____ behind the school on Fridays.",
+   "image": "u05-football.jpg"
+  },
+  {
+   "id": "fun",
+   "word": "fun",
+   "pos": "noun",
+   "meaning": "enjoyment or pleasure",
+   "example": "We had fun at the park yesterday.",
+   "cloze": "We had ____ at the park yesterday.",
+   "image": "u05-fun.jpg"
+  },
+  {
+   "id": "game",
+   "word": "game",
+   "pos": "noun",
+   "meaning": "an activity with rules that people play",
+   "example": "We played a game of chess before dinner.",
+   "cloze": "We played a ____ of chess before dinner.",
+   "image": "u05-game.jpg"
+  },
+  {
+   "id": "heart",
+   "word": "heart",
+   "pos": "noun",
+   "meaning": "the part of your body that pumps blood",
+   "example": "Running makes my heart beat faster.",
+   "cloze": "Running makes my ____ beat faster.",
+   "image": "u05-heart.jpg"
+  },
+  {
+   "id": "golf",
+   "word": "golf",
+   "pos": "noun",
+   "meaning": "a game in which players hit a small ball into holes with clubs",
+   "example": "My uncle plays golf on Saturday mornings.",
+   "cloze": "My uncle plays ____ on Saturday mornings.",
+   "image": "u05-golf.jpg"
+  },
+  {
+   "id": "increase",
+   "word": "increase",
+   "pos": "verb",
+   "meaning": "to become greater in number, size, or amount",
+   "example": "Ticket prices usually increase in the summer.",
+   "cloze": "Ticket prices usually ____ in the summer.",
+   "image": "u05-increase.jpg"
+  },
+  {
+   "id": "life",
+   "word": "life",
+   "pos": "noun",
+   "meaning": "the time from birth to death",
+   "example": "My grandfather lived most of his life in this town.",
+   "cloze": "My grandfather lived most of his ____ in this town.",
+   "image": "u05-life.jpg"
+  },
+  {
+   "id": "kilometer",
+   "word": "kilometer",
+   "pos": "noun",
+   "meaning": "a unit of distance equal to 1,000 meters",
+   "example": "The shop is about one kilometer from my home.",
+   "cloze": "The shop is about one ____ from my home.",
+   "image": "u05-kilometer.jpg"
+  },
+  {
+   "id": "often",
+   "word": "often",
+   "pos": "adverb",
+   "meaning": "many times",
+   "example": "I often read before bed.",
+   "cloze": "I ____ read before bed.",
+   "image": "u05-often.jpg"
+  },
+  {
+   "id": "plenty",
+   "word": "plenty",
+   "pos": "pronoun",
+   "meaning": "as much as you need or more",
+   "example": "Take another apple. We have plenty.",
+   "cloze": "Take another apple. We have ____.",
+   "image": "u05-plenty.jpg"
+  },
+  {
+   "id": "weight",
+   "word": "weight",
+   "pos": "noun",
+   "meaning": "how heavy someone or something is",
+   "example": "The label shows the weight of the bag of rice.",
+   "cloze": "The label shows the ____ of the bag of rice.",
+   "image": "u05-weight.jpg"
+  }
+ ],
+ "story": {
+  "text": "Musa wanted to be more {active}, so he took his old {bike} to the park. He had not been on it in years, and at first he could not keep his {balance}. His friend reminded him that he had {plenty} of time to practise. By the end of the afternoon, Musa had ridden a whole {kilometer}. He had so much {fun} that he decided to come back the next day.",
+  "extra": [
+   "weight",
+   "adult"
+  ]
+ }
+}
