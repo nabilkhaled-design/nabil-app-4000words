@@ -1,0 +1,197 @@
+{
+ "n": 9,
+ "title": {
+  "ar": "الوحدة التاسعة",
+  "fr": "Unité 9",
+  "en": "Unit 9"
+ },
+ "words": [
+  {
+   "id": "animal",
+   "word": "animal",
+   "pos": "noun",
+   "meaning": "a living thing that is not a plant or a person",
+   "example": "A horse is a large animal.",
+   "cloze": "A horse is a large ____.",
+   "image": "u09-animal.jpg"
+  },
+  {
+   "id": "bus",
+   "word": "bus",
+   "pos": "noun",
+   "meaning": "a large vehicle that carries many people",
+   "example": "I take the bus to school every morning.",
+   "cloze": "I take the ____ to school every morning.",
+   "image": "u09-bus.jpg"
+  },
+  {
+   "id": "cat",
+   "word": "cat",
+   "pos": "noun",
+   "meaning": "a small animal with soft fur that people keep as a pet",
+   "example": "The cat sleeps on my bed every night.",
+   "cloze": "The ____ sleeps on my bed every night.",
+   "image": "u09-cat.jpg"
+  },
+  {
+   "id": "command",
+   "word": "command",
+   "pos": "noun",
+   "meaning": "an order that someone must obey",
+   "example": "The dog sat down at his owner's command.",
+   "cloze": "The dog sat down at his owner's ____.",
+   "image": "u09-command.jpg"
+  },
+  {
+   "id": "depend",
+   "word": "depend",
+   "pos": "verb",
+   "meaning": "to need someone or something for help",
+   "example": "Plants depend on water and light.",
+   "cloze": "Plants ____ on water and light.",
+   "image": "u09-depend.jpg"
+  },
+  {
+   "id": "dog",
+   "word": "dog",
+   "pos": "noun",
+   "meaning": "an animal that people keep as a pet and that barks",
+   "example": "Our dog runs to the gate when we come home.",
+   "cloze": "Our ____ runs to the gate when we come home.",
+   "image": "u09-dog.jpg"
+  },
+  {
+   "id": "door",
+   "word": "door",
+   "pos": "noun",
+   "meaning": "the part you open and close to go into a room",
+   "example": "Please close the door quietly.",
+   "cloze": "Please close the ____ quietly.",
+   "image": "u09-door.jpg"
+  },
+  {
+   "id": "friend",
+   "word": "friend",
+   "pos": "noun",
+   "meaning": "a person you like and know well",
+   "example": "My friend lives next door.",
+   "cloze": "My ____ lives next door.",
+   "image": "u09-friend.jpg"
+  },
+  {
+   "id": "hear",
+   "word": "hear",
+   "pos": "verb",
+   "meaning": "to notice a sound with your ears",
+   "example": "I can hear the birds in the morning.",
+   "cloze": "I can ____ the birds in the morning.",
+   "image": "u09-hear.jpg"
+  },
+  {
+   "id": "help",
+   "word": "help",
+   "pos": "verb",
+   "meaning": "to do something that makes things easier for someone",
+   "example": "I help my mother carry the bags.",
+   "cloze": "I ____ my mother carry the bags.",
+   "image": "u09-help.jpg"
+  },
+  {
+   "id": "horse",
+   "word": "horse",
+   "pos": "noun",
+   "meaning": "a large animal that people ride",
+   "example": "The horse ran across the field.",
+   "cloze": "The ____ ran across the field.",
+   "image": "u09-horse.jpg"
+  },
+  {
+   "id": "hospital",
+   "word": "hospital",
+   "pos": "noun",
+   "meaning": "a place where sick or hurt people are treated",
+   "example": "My sister stayed in the hospital for two nights.",
+   "cloze": "My sister stayed in the ____ for two nights.",
+   "image": "u09-hospital.jpg"
+  },
+  {
+   "id": "leg",
+   "word": "leg",
+   "pos": "noun",
+   "meaning": "the part of the body that you stand on",
+   "example": "He hurt his leg while running.",
+   "cloze": "He hurt his ____ while running.",
+   "image": "u09-leg.jpg"
+  },
+  {
+   "id": "medical",
+   "word": "medical",
+   "pos": "adjective",
+   "meaning": "to do with doctors and treating sick people",
+   "example": "She keeps medical supplies in a box.",
+   "cloze": "She keeps ____ supplies in a box.",
+   "image": "u09-medical.jpg"
+  },
+  {
+   "id": "open",
+   "word": "open",
+   "pos": "verb",
+   "meaning": "to move something so that it is not closed",
+   "example": "Open the window, please.",
+   "cloze": "____ the window, please.",
+   "image": "u09-open.jpg"
+  },
+  {
+   "id": "pull",
+   "word": "pull",
+   "pos": "verb",
+   "meaning": "to move something toward you",
+   "example": "Pull the rope hard.",
+   "cloze": "____ the rope hard.",
+   "image": "u09-pull.jpg"
+  },
+  {
+   "id": "rabbit",
+   "word": "rabbit",
+   "pos": "noun",
+   "meaning": "a small animal with long ears",
+   "example": "A rabbit ate the carrots in the garden.",
+   "cloze": "A ____ ate the carrots in the garden.",
+   "image": "u09-rabbit.jpg"
+  },
+  {
+   "id": "school",
+   "word": "school",
+   "pos": "noun",
+   "meaning": "a place where children go to learn",
+   "example": "Our school has a big yard.",
+   "cloze": "Our ____ has a big yard.",
+   "image": "u09-school.jpg"
+  },
+  {
+   "id": "see",
+   "word": "see",
+   "pos": "verb",
+   "meaning": "to notice something with your eyes",
+   "example": "I can see the sea from my window.",
+   "cloze": "I can ____ the sea from my window.",
+   "image": "u09-see.jpg"
+  },
+  {
+   "id": "service",
+   "word": "service",
+   "pos": "noun",
+   "meaning": "work that helps people",
+   "example": "The bus service starts at six in the morning.",
+   "cloze": "The bus ____ starts at six in the morning.",
+   "image": "u09-service.jpg"
+  }
+ ],
+ "story": {
+  "text": "My {friend} Sami hurt his leg while we were playing. We had to {pull} him up the hill slowly. Our teacher said we should {help} him walk to the {hospital}. On the way we could {hear} the ambulance far away. Sami said he did not want to {depend} on us for long, so he tried to walk alone.",
+  "extra": [
+   "cat",
+   "door"
+  ]
+ }
+}
