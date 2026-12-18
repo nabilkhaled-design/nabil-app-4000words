@@ -1,0 +1,197 @@
+{
+ "n": 11,
+ "title": {
+  "ar": "الوحدة الحادية عشرة",
+  "fr": "Unité 11",
+  "en": "Unit 11"
+ },
+ "words": [
+  {
+   "id": "advertise",
+   "word": "advertise",
+   "pos": "verb",
+   "meaning": "to tell people about something so they will buy it",
+   "example": "The shop will advertise its new bread on the radio.",
+   "cloze": "The shop will ____ its new bread on the radio.",
+   "image": "u11-advertise.jpg"
+  },
+  {
+   "id": "aware",
+   "word": "aware",
+   "pos": "adjective",
+   "meaning": "knowing that something exists or is happening",
+   "example": "I am aware that the shop closes early.",
+   "cloze": "I am ____ that the shop closes early.",
+   "image": "u11-aware.jpg"
+  },
+  {
+   "id": "battery",
+   "word": "battery",
+   "pos": "noun",
+   "meaning": "a small object that gives power to a machine",
+   "example": "The torch needs a new battery.",
+   "cloze": "The torch needs a new ____.",
+   "image": "u11-battery.jpg"
+  },
+  {
+   "id": "black",
+   "word": "black",
+   "pos": "adjective",
+   "meaning": "the colour of the night sky with no moon",
+   "example": "He wore a black coat to the market.",
+   "cloze": "He wore a ____ coat to the market.",
+   "image": "u11-black.jpg"
+  },
+  {
+   "id": "city",
+   "word": "city",
+   "pos": "noun",
+   "meaning": "a large town with many people and buildings",
+   "example": "Casablanca is a big city.",
+   "cloze": "Casablanca is a big ____.",
+   "image": "u11-city.jpg"
+  },
+  {
+   "id": "clean",
+   "word": "clean",
+   "pos": "verb",
+   "meaning": "to make something free of dirt",
+   "example": "I clean my shoes after a walk in the mud.",
+   "cloze": "I ____ my shoes after a walk in the mud.",
+   "image": "u11-clean.jpg"
+  },
+  {
+   "id": "country",
+   "word": "country",
+   "pos": "noun",
+   "meaning": "an area of land with its own government",
+   "example": "Morocco is a country in North Africa.",
+   "cloze": "Morocco is a ____ in North Africa.",
+   "image": "u11-country.jpg"
+  },
+  {
+   "id": "develop",
+   "word": "develop",
+   "pos": "verb",
+   "meaning": "to grow or become bigger and better",
+   "example": "Children develop quickly in their first years.",
+   "cloze": "Children ____ quickly in their first years.",
+   "image": "u11-develop.jpg"
+  },
+  {
+   "id": "electric",
+   "word": "electric",
+   "pos": "adjective",
+   "meaning": "working with electricity",
+   "example": "We bought an electric kettle for the kitchen.",
+   "cloze": "We bought an ____ kettle for the kitchen.",
+   "image": "u11-electric.jpg"
+  },
+  {
+   "id": "eventually",
+   "word": "eventually",
+   "pos": "adverb",
+   "meaning": "in the end, after a long time",
+   "example": "The bus was late, but it eventually came.",
+   "cloze": "The bus was late, but it ____ came.",
+   "image": "u11-eventually.jpg"
+  },
+  {
+   "id": "fact",
+   "word": "fact",
+   "pos": "noun",
+   "meaning": "something that is true",
+   "example": "It is a fact that water freezes in the cold.",
+   "cloze": "It is a ____ that water freezes in the cold.",
+   "image": "u11-fact.jpg"
+  },
+  {
+   "id": "glass",
+   "word": "glass",
+   "pos": "noun",
+   "meaning": "a hard clear material used for windows",
+   "example": "The window is made of glass.",
+   "cloze": "The window is made of ____.",
+   "image": "u11-glass.jpg"
+  },
+  {
+   "id": "history",
+   "word": "history",
+   "pos": "noun",
+   "meaning": "the study of things that happened in the past",
+   "example": "In history we learn about old cities.",
+   "cloze": "In ____ we learn about old cities.",
+   "image": "u11-history.jpg"
+  },
+  {
+   "id": "nature",
+   "word": "nature",
+   "pos": "noun",
+   "meaning": "plants, animals and everything not made by people",
+   "example": "We walked in nature and saw many birds.",
+   "cloze": "We walked in ____ and saw many birds.",
+   "image": "u11-nature.jpg"
+  },
+  {
+   "id": "never",
+   "word": "never",
+   "pos": "adverb",
+   "meaning": "not at any time",
+   "example": "I never eat breakfast in bed.",
+   "cloze": "I ____ eat breakfast in bed.",
+   "image": "u11-never.jpg"
+  },
+  {
+   "id": "people",
+   "word": "people",
+   "pos": "noun",
+   "meaning": "more than one person",
+   "example": "Many people wait for the bus here.",
+   "cloze": "Many ____ wait for the bus here.",
+   "image": "u11-people.jpg"
+  },
+  {
+   "id": "plastic",
+   "word": "plastic",
+   "pos": "noun",
+   "meaning": "a light material made by people, used for bottles and bags",
+   "example": "This bottle is made of plastic.",
+   "cloze": "This bottle is made of ____.",
+   "image": "u11-plastic.jpg"
+  },
+  {
+   "id": "problem",
+   "word": "problem",
+   "pos": "noun",
+   "meaning": "something difficult that needs an answer",
+   "example": "We have a problem with the broken tap.",
+   "cloze": "We have a ____ with the broken tap.",
+   "image": "u11-problem.jpg"
+  },
+  {
+   "id": "street",
+   "word": "street",
+   "pos": "noun",
+   "meaning": "a road in a town with houses or shops",
+   "example": "Our street is quiet in the evening.",
+   "cloze": "Our ____ is quiet in the evening.",
+   "image": "u11-street.jpg"
+  },
+  {
+   "id": "think",
+   "word": "think",
+   "pos": "verb",
+   "meaning": "to use your mind to decide or understand",
+   "example": "I think it will rain later.",
+   "cloze": "I ____ it will rain later.",
+   "image": "u11-think.jpg"
+  }
+ ],
+ "story": {
+  "text": "Last Saturday we helped {clean} our street. Many people left bottles and bags of {plastic} near the trees. We had a small {problem}: there were not enough bags for all the rubbish. We worked all morning and {eventually} filled twelve bags. Now everyone is {aware} of how much we collected, and our street is {never} dirty for long.",
+  "extra": [
+   "fact",
+   "nature"
+  ]
+ }
+}
