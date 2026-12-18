@@ -1,0 +1,197 @@
+{
+ "n": 7,
+ "title": {
+  "ar": "الوحدة السابعة",
+  "fr": "Unité 7",
+  "en": "Unit 7"
+ },
+ "words": [
+  {
+   "id": "allow",
+   "word": "allow",
+   "pos": "verb",
+   "meaning": "to let someone do something",
+   "example": "My parents allow me to play outside after homework.",
+   "cloze": "My parents ____ me to play outside after homework.",
+   "image": "u07-allow.jpg"
+  },
+  {
+   "id": "announce",
+   "word": "announce",
+   "pos": "verb",
+   "meaning": "to tell people about something in an official way",
+   "example": "The school will announce the winner on Friday.",
+   "cloze": "The school will ____ the winner on Friday.",
+   "image": "u07-announce.jpg"
+  },
+  {
+   "id": "beside",
+   "word": "beside",
+   "pos": "preposition",
+   "meaning": "next to someone or something",
+   "example": "Sit beside me on the bus.",
+   "cloze": "Sit ____ me on the bus.",
+   "image": "u07-beside.jpg"
+  },
+  {
+   "id": "challenge",
+   "word": "challenge",
+   "pos": "noun",
+   "meaning": "something difficult that tests what you can do",
+   "example": "Climbing the hill was a real challenge.",
+   "cloze": "Climbing the hill was a real ____.",
+   "image": "u07-challenge.jpg"
+  },
+  {
+   "id": "claim",
+   "word": "claim",
+   "pos": "verb",
+   "meaning": "to say that something is true",
+   "example": "They claim the wolf lives near the river.",
+   "cloze": "They ____ the wolf lives near the river.",
+   "image": "u07-claim.jpg"
+  },
+  {
+   "id": "condition",
+   "word": "condition",
+   "pos": "noun",
+   "meaning": "the state that something or someone is in",
+   "example": "The old bike is still in good condition.",
+   "cloze": "The old bike is still in good ____.",
+   "image": "u07-condition.jpg"
+  },
+  {
+   "id": "contribute",
+   "word": "contribute",
+   "pos": "verb",
+   "meaning": "to give something to help a group or a plan",
+   "example": "Each child will contribute a book to the class shelf.",
+   "cloze": "Each child will ____ a book to the class shelf.",
+   "image": "u07-contribute.jpg"
+  },
+  {
+   "id": "difference",
+   "word": "difference",
+   "pos": "noun",
+   "meaning": "the way two things are not the same",
+   "example": "I can see the difference between the two pictures.",
+   "cloze": "I can see the ____ between the two pictures.",
+   "image": "u07-difference.jpg"
+  },
+  {
+   "id": "divide",
+   "word": "divide",
+   "pos": "verb",
+   "meaning": "to separate something into parts",
+   "example": "We divide the cake into eight pieces.",
+   "cloze": "We ____ the cake into eight pieces.",
+   "image": "u07-divide.jpg"
+  },
+  {
+   "id": "expert",
+   "word": "expert",
+   "pos": "noun",
+   "meaning": "a person who knows a lot about one thing",
+   "example": "Our neighbour is an expert on birds.",
+   "cloze": "Our neighbour is an ____ on birds.",
+   "image": "u07-expert.jpg"
+  },
+  {
+   "id": "famous",
+   "word": "famous",
+   "pos": "adjective",
+   "meaning": "known by many people",
+   "example": "This town is famous for its old bridge.",
+   "cloze": "This town is ____ for its old bridge.",
+   "image": "u07-famous.jpg"
+  },
+  {
+   "id": "force",
+   "word": "force",
+   "pos": "noun",
+   "meaning": "strength or power that moves something",
+   "example": "The force of the wind pushed the door open.",
+   "cloze": "The ____ of the wind pushed the door open.",
+   "image": "u07-force.jpg"
+  },
+  {
+   "id": "harm",
+   "word": "harm",
+   "pos": "verb",
+   "meaning": "to hurt or damage someone or something",
+   "example": "Too much sun can harm your skin.",
+   "cloze": "Too much sun can ____ your skin.",
+   "image": "u07-harm.jpg"
+  },
+  {
+   "id": "lay",
+   "word": "lay",
+   "pos": "verb",
+   "meaning": "to put something down flat",
+   "example": "Please lay the towel on the sand.",
+   "cloze": "Please ____ the towel on the sand.",
+   "image": "u07-lay.jpg"
+  },
+  {
+   "id": "peace",
+   "word": "peace",
+   "pos": "noun",
+   "meaning": "a time with no war or fighting",
+   "example": "Everyone hopes for peace in the world.",
+   "cloze": "Everyone hopes for ____ in the world.",
+   "image": "u07-peace.jpg"
+  },
+  {
+   "id": "prince",
+   "word": "prince",
+   "pos": "noun",
+   "meaning": "the son of a king or queen",
+   "example": "The prince rode through the town on a white horse.",
+   "cloze": "The ____ rode through the town on a white horse.",
+   "image": "u07-prince.jpg"
+  },
+  {
+   "id": "protect",
+   "word": "protect",
+   "pos": "verb",
+   "meaning": "to keep someone or something safe",
+   "example": "A hat can protect your head from the sun.",
+   "cloze": "A hat can ____ your head from the sun.",
+   "image": "u07-protect.jpg"
+  },
+  {
+   "id": "sense",
+   "word": "sense",
+   "pos": "noun",
+   "meaning": "a feeling that something is true",
+   "example": "I had a sense that it would rain.",
+   "cloze": "I had a ____ that it would rain.",
+   "image": "u07-sense.jpg"
+  },
+  {
+   "id": "sudden",
+   "word": "sudden",
+   "pos": "adjective",
+   "meaning": "happening quickly and without warning",
+   "example": "A sudden noise woke the baby.",
+   "cloze": "A ____ noise woke the baby.",
+   "image": "u07-sudden.jpg"
+  },
+  {
+   "id": "therefore",
+   "word": "therefore",
+   "pos": "adverb",
+   "meaning": "for that reason",
+   "example": "It was raining; therefore we stayed inside.",
+   "cloze": "It was raining; ____ we stayed inside.",
+   "image": "u07-therefore.jpg"
+  }
+ ],
+ "story": {
+  "text": "The school announced a {challenge}: each class had to {contribute} one new tree to the garden. Our teacher did not {allow} us to plant it in the hot sun, so we chose a spot beside the wall to {protect} it. The {difference} between our tree and the others was easy to see after one month. It grew the most; {therefore}, our class won the prize.",
+  "extra": [
+   "famous",
+   "peace"
+  ]
+ }
+}
