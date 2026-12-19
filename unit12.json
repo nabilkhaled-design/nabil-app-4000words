@@ -1,0 +1,197 @@
+{
+ "n": 12,
+ "title": {
+  "ar": "الوحدة الثانية عشرة",
+  "fr": "Unité 12",
+  "en": "Unit 12"
+ },
+ "words": [
+  {
+   "id": "alone",
+   "word": "alone",
+   "pos": "adjective",
+   "meaning": "with no other person",
+   "example": "I do not like to walk home alone.",
+   "cloze": "I do not like to walk home ____.",
+   "image": "u12-alone.jpg"
+  },
+  {
+   "id": "apartment",
+   "word": "apartment",
+   "pos": "noun",
+   "meaning": "a set of rooms to live in inside a bigger building",
+   "example": "Their apartment is on the third floor.",
+   "cloze": "Their ____ is on the third floor.",
+   "image": "u12-apartment.jpg"
+  },
+  {
+   "id": "article",
+   "word": "article",
+   "pos": "noun",
+   "meaning": "a piece of writing in a newspaper or magazine",
+   "example": "She read an article about bees.",
+   "cloze": "She read an ____ about bees.",
+   "image": "u12-article.jpg"
+  },
+  {
+   "id": "artist",
+   "word": "artist",
+   "pos": "noun",
+   "meaning": "a person who makes pictures or other art",
+   "example": "The artist painted the sea.",
+   "cloze": "The ____ painted the sea.",
+   "image": "u12-artist.jpg"
+  },
+  {
+   "id": "attitude",
+   "word": "attitude",
+   "pos": "noun",
+   "meaning": "the way someone thinks and feels about something",
+   "example": "He has a good attitude to his work.",
+   "cloze": "He has a good ____ to his work.",
+   "image": "u12-attitude.jpg"
+  },
+  {
+   "id": "beauty",
+   "word": "beauty",
+   "pos": "noun",
+   "meaning": "the quality of being beautiful",
+   "example": "We stopped to look at the beauty of the mountains.",
+   "cloze": "We stopped to look at the ____ of the mountains.",
+   "image": "u12-beauty.jpg"
+  },
+  {
+   "id": "compare",
+   "word": "compare",
+   "pos": "verb",
+   "meaning": "to look at two things to see how they are alike",
+   "example": "Compare the two shirts before you buy one.",
+   "cloze": "____ the two shirts before you buy one.",
+   "image": "u12-compare.jpg"
+  },
+  {
+   "id": "judge",
+   "word": "judge",
+   "pos": "verb",
+   "meaning": "to decide what you think about something",
+   "example": "Do not judge a book by its cover.",
+   "cloze": "Do not ____ a book by its cover.",
+   "image": "u12-judge.jpg"
+  },
+  {
+   "id": "magazine",
+   "word": "magazine",
+   "pos": "noun",
+   "meaning": "a thin book with pictures and articles sold every week or month",
+   "example": "My mother buys a cooking magazine every month.",
+   "cloze": "My mother buys a cooking ____ every month.",
+   "image": "u12-magazine.jpg"
+  },
+  {
+   "id": "material",
+   "word": "material",
+   "pos": "noun",
+   "meaning": "what something is made of",
+   "example": "This bag is made of soft material.",
+   "cloze": "This bag is made of soft ____.",
+   "image": "u12-material.jpg"
+  },
+  {
+   "id": "meal",
+   "word": "meal",
+   "pos": "noun",
+   "meaning": "the food that you eat at one time",
+   "example": "We had a hot meal after the walk.",
+   "cloze": "We had a hot ____ after the walk.",
+   "image": "u12-meal.jpg"
+  },
+  {
+   "id": "method",
+   "word": "method",
+   "pos": "noun",
+   "meaning": "a way of doing something",
+   "example": "This is the best method for washing wool.",
+   "cloze": "This is the best ____ for washing wool.",
+   "image": "u12-method.jpg"
+  },
+  {
+   "id": "neighbor",
+   "word": "neighbor",
+   "pos": "noun",
+   "meaning": "a person who lives near you",
+   "example": "Our neighbor has a small garden.",
+   "cloze": "Our ____ has a small garden.",
+   "image": "u12-neighbor.jpg"
+  },
+  {
+   "id": "professional",
+   "word": "professional",
+   "pos": "adjective",
+   "meaning": "doing something as a job, not only for fun",
+   "example": "He is a professional photographer.",
+   "cloze": "He is a ____ photographer.",
+   "image": "u12-professional.jpg"
+  },
+  {
+   "id": "profit",
+   "word": "profit",
+   "pos": "noun",
+   "meaning": "the money you keep after paying costs",
+   "example": "The shop made a small profit this month.",
+   "cloze": "The shop made a small ____ this month.",
+   "image": "u12-profit.jpg"
+  },
+  {
+   "id": "quality",
+   "word": "quality",
+   "pos": "noun",
+   "meaning": "how good or bad something is",
+   "example": "The quality of this cloth is very good.",
+   "cloze": "The ____ of this cloth is very good.",
+   "image": "u12-quality.jpg"
+  },
+  {
+   "id": "space",
+   "word": "space",
+   "pos": "noun",
+   "meaning": "an empty place or area",
+   "example": "There is space for one more chair.",
+   "cloze": "There is ____ for one more chair.",
+   "image": "u12-space.jpg"
+  },
+  {
+   "id": "stair",
+   "word": "stair",
+   "pos": "noun",
+   "meaning": "one step in a set of steps",
+   "example": "Be careful: the last stair is broken.",
+   "cloze": "Be careful: the last ____ is broken.",
+   "image": "u12-stair.jpg"
+  },
+  {
+   "id": "symbol",
+   "word": "symbol",
+   "pos": "noun",
+   "meaning": "a sign or shape that means something",
+   "example": "A heart is a symbol of love.",
+   "cloze": "A heart is a ____ of love.",
+   "image": "u12-symbol.jpg"
+  },
+  {
+   "id": "thin",
+   "word": "thin",
+   "pos": "adjective",
+   "meaning": "not thick; narrow",
+   "example": "Cut the bread into thin slices.",
+   "cloze": "Cut the bread into ____ slices.",
+   "image": "u12-thin.jpg"
+  }
+ ],
+ "story": {
+  "text": "My aunt is an {artist}. She buys rolls of {material} from a small shop and checks the {quality} of each one with her fingers. Her {method} is simple: she draws first, then cuts. When two pieces look the same, she will {compare} them in the light. Next year she wants to become a {professional} and sell her work in the market.",
+  "extra": [
+   "alone",
+   "neighbor"
+  ]
+ }
+}
