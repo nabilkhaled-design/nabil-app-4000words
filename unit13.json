@@ -1,0 +1,197 @@
+{
+ "n": 13,
+ "title": {
+  "ar": "الوحدة الثالثة عشرة",
+  "fr": "Unité 13",
+  "en": "Unit 13"
+ },
+ "words": [
+  {
+   "id": "accounting",
+   "word": "accounting",
+   "pos": "noun",
+   "meaning": "the work of keeping and checking money records",
+   "example": "My sister studies accounting at college.",
+   "cloze": "My sister studies ____ at college.",
+   "image": "u13-accounting.jpg"
+  },
+  {
+   "id": "appeal",
+   "word": "appeal",
+   "pos": "verb",
+   "meaning": "to seem attractive or interesting to someone",
+   "example": "The old market will appeal to visitors.",
+   "cloze": "The old market will ____ to visitors.",
+   "image": "u13-appeal.jpg"
+  },
+  {
+   "id": "assume",
+   "word": "assume",
+   "pos": "verb",
+   "meaning": "to think something is true without checking",
+   "example": "I assume the shop is open because the door is open.",
+   "cloze": "I ____ the shop is open because the door is open.",
+   "image": "u13-assume.jpg"
+  },
+  {
+   "id": "borrow",
+   "word": "borrow",
+   "pos": "verb",
+   "meaning": "to take something for a time and give it back later",
+   "example": "May I borrow your pen for a minute?",
+   "cloze": "May I ____ your pen for a minute?",
+   "image": "u13-borrow.jpg"
+  },
+  {
+   "id": "client",
+   "word": "client",
+   "pos": "noun",
+   "meaning": "a person who pays for a service",
+   "example": "The tailor met a new client this morning.",
+   "cloze": "The tailor met a new ____ this morning.",
+   "image": "u13-client.jpg"
+  },
+  {
+   "id": "downtown",
+   "word": "downtown",
+   "pos": "noun",
+   "meaning": "the centre of a city",
+   "example": "The big shops are downtown.",
+   "cloze": "The big shops are ____.",
+   "image": "u13-downtown.jpg"
+  },
+  {
+   "id": "dull",
+   "word": "dull",
+   "pos": "adjective",
+   "meaning": "not interesting",
+   "example": "The film was dull, so we turned it off.",
+   "cloze": "The film was ____, so we turned it off.",
+   "image": "u13-dull.jpg"
+  },
+  {
+   "id": "embarrass",
+   "word": "embarrass",
+   "pos": "verb",
+   "meaning": "to make someone feel shy or uncomfortable",
+   "example": "My little brother can embarrass me in front of my friends.",
+   "cloze": "My little brother can ____ me in front of my friends.",
+   "image": "u13-embarrass.jpg"
+  },
+  {
+   "id": "fare",
+   "word": "fare",
+   "pos": "noun",
+   "meaning": "the money you pay to travel",
+   "example": "The bus fare is three dirhams.",
+   "cloze": "The bus ____ is three dirhams.",
+   "image": "u13-fare.jpg"
+  },
+  {
+   "id": "former",
+   "word": "former",
+   "pos": "adjective",
+   "meaning": "belonging to the past; before now",
+   "example": "She met her former teacher in the market.",
+   "cloze": "She met her ____ teacher in the market.",
+   "image": "u13-former.jpg"
+  },
+  {
+   "id": "found",
+   "word": "found",
+   "pos": "verb",
+   "meaning": "to start something new, like a school or a club",
+   "example": "They will found a new reading club at school.",
+   "cloze": "They will ____ a new reading club at school.",
+   "image": "u13-found.jpg"
+  },
+  {
+   "id": "invest",
+   "word": "invest",
+   "pos": "verb",
+   "meaning": "to put money into something to get more later",
+   "example": "My uncle will invest his savings in a small shop.",
+   "cloze": "My uncle will ____ his savings in a small shop.",
+   "image": "u13-invest.jpg"
+  },
+  {
+   "id": "loan",
+   "word": "loan",
+   "pos": "noun",
+   "meaning": "money that you borrow and must pay back",
+   "example": "He took a loan to buy a van.",
+   "cloze": "He took a ____ to buy a van.",
+   "image": "u13-loan.jpg"
+  },
+  {
+   "id": "practical",
+   "word": "practical",
+   "pos": "adjective",
+   "meaning": "useful and sensible in real life",
+   "example": "A strong bag is practical for shopping.",
+   "cloze": "A strong bag is ____ for shopping.",
+   "image": "u13-practical.jpg"
+  },
+  {
+   "id": "quarter",
+   "word": "quarter",
+   "pos": "noun",
+   "meaning": "one of four equal parts",
+   "example": "I ate a quarter of the cake.",
+   "cloze": "I ate a ____ of the cake.",
+   "image": "u13-quarter.jpg"
+  },
+  {
+   "id": "salary",
+   "word": "salary",
+   "pos": "noun",
+   "meaning": "the money someone is paid for their job",
+   "example": "His salary pays for the rent and the food.",
+   "cloze": "His ____ pays for the rent and the food.",
+   "image": "u13-salary.jpg"
+  },
+  {
+   "id": "scholarship",
+   "word": "scholarship",
+   "pos": "noun",
+   "meaning": "money given to a student to help them study",
+   "example": "She won a scholarship to study in another city.",
+   "cloze": "She won a ____ to study in another city.",
+   "image": "u13-scholarship.jpg"
+  },
+  {
+   "id": "temporary",
+   "word": "temporary",
+   "pos": "adjective",
+   "meaning": "lasting for a short time only",
+   "example": "We put a temporary cover over the bike.",
+   "cloze": "We put a ____ cover over the bike.",
+   "image": "u13-temporary.jpg"
+  },
+  {
+   "id": "treasure",
+   "word": "treasure",
+   "pos": "noun",
+   "meaning": "valuable things like gold and jewels",
+   "example": "The story is about a treasure hidden on an island.",
+   "cloze": "The story is about a ____ hidden on an island.",
+   "image": "u13-treasure.jpg"
+  },
+  {
+   "id": "urge",
+   "word": "urge",
+   "pos": "verb",
+   "meaning": "to tell someone strongly that they should do something",
+   "example": "The coach will urge us to run faster.",
+   "cloze": "The coach will ____ us to run faster.",
+   "image": "u13-urge.jpg"
+  }
+ ],
+ "story": {
+  "text": "My uncle wanted to open a small shop, so he had to {borrow} money from the bank. I {assume} he was nervous, because he talked about it all week. He said the shop would be {practical} for the neighbourhood, and he would {invest} every dirham carefully. His old books were his {treasure}, and he put them on the shelves himself. He would {urge} every young person who came in to read one.",
+  "extra": [
+   "dull",
+   "salary"
+  ]
+ }
+}
