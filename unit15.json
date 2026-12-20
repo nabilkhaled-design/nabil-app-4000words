@@ -1,0 +1,197 @@
+{
+ "n": 15,
+ "title": {
+  "ar": "الوحدة الخامسة عشرة",
+  "fr": "Unité 15",
+  "en": "Unit 15"
+ },
+ "words": [
+  {
+   "id": "across",
+   "word": "across",
+   "pos": "preposition",
+   "meaning": "from one side of something to the other",
+   "example": "We walked across the bridge.",
+   "cloze": "We walked ____ the bridge.",
+   "image": "u15-across.jpg"
+  },
+  {
+   "id": "breathe",
+   "word": "breathe",
+   "pos": "verb",
+   "meaning": "to take air in and out of your body",
+   "example": "It is hard to breathe when you run fast.",
+   "cloze": "It is hard to ____ when you run fast.",
+   "image": "u15-breathe.jpg"
+  },
+  {
+   "id": "characteristic",
+   "word": "characteristic",
+   "pos": "noun",
+   "meaning": "something that is typical of a person or thing",
+   "example": "Being kind is his best characteristic.",
+   "cloze": "Being kind is his best ____.",
+   "image": "u15-characteristic.jpg"
+  },
+  {
+   "id": "consume",
+   "word": "consume",
+   "pos": "verb",
+   "meaning": "to eat or drink something, or to use it up",
+   "example": "Small cars consume less fuel.",
+   "cloze": "Small cars ____ less fuel.",
+   "image": "u15-consume.jpg"
+  },
+  {
+   "id": "excite",
+   "word": "excite",
+   "pos": "verb",
+   "meaning": "to make someone feel happy and full of energy",
+   "example": "The good news will excite the whole class.",
+   "cloze": "The good news will ____ the whole class.",
+   "image": "u15-excite.jpg"
+  },
+  {
+   "id": "extremely",
+   "word": "extremely",
+   "pos": "adverb",
+   "meaning": "very, to a great degree",
+   "example": "It is extremely cold outside today.",
+   "cloze": "It is ____ cold outside today.",
+   "image": "u15-extremely.jpg"
+  },
+  {
+   "id": "fear",
+   "word": "fear",
+   "pos": "noun",
+   "meaning": "the feeling you get when you are afraid",
+   "example": "She felt fear when the door banged.",
+   "cloze": "She felt ____ when the door banged.",
+   "image": "u15-fear.jpg"
+  },
+  {
+   "id": "fortunate",
+   "word": "fortunate",
+   "pos": "adjective",
+   "meaning": "lucky",
+   "example": "We were fortunate to find seats on the bus.",
+   "cloze": "We were ____ to find seats on the bus.",
+   "image": "u15-fortunate.jpg"
+  },
+  {
+   "id": "happen",
+   "word": "happen",
+   "pos": "verb",
+   "meaning": "to take place",
+   "example": "We never know what will happen next.",
+   "cloze": "We never know what will ____ next.",
+   "image": "u15-happen.jpg"
+  },
+  {
+   "id": "length",
+   "word": "length",
+   "pos": "noun",
+   "meaning": "how long something is",
+   "example": "The length of the table is two metres.",
+   "cloze": "The ____ of the table is two metres.",
+   "image": "u15-length.jpg"
+  },
+  {
+   "id": "mistake",
+   "word": "mistake",
+   "pos": "noun",
+   "meaning": "something done in the wrong way",
+   "example": "I made a mistake in the sum.",
+   "cloze": "I made a ____ in the sum.",
+   "image": "u15-mistake.jpg"
+  },
+  {
+   "id": "observe",
+   "word": "observe",
+   "pos": "verb",
+   "meaning": "to watch something carefully",
+   "example": "We observe the birds from the window.",
+   "cloze": "We ____ the birds from the window.",
+   "image": "u15-observe.jpg"
+  },
+  {
+   "id": "opportunity",
+   "word": "opportunity",
+   "pos": "noun",
+   "meaning": "a chance to do something good",
+   "example": "The trip is a good opportunity to learn.",
+   "cloze": "The trip is a good ____ to learn.",
+   "image": "u15-opportunity.jpg"
+  },
+  {
+   "id": "prize",
+   "word": "prize",
+   "pos": "noun",
+   "meaning": "something you win",
+   "example": "She won first prize in the drawing contest.",
+   "cloze": "She won first ____ in the drawing contest.",
+   "image": "u15-prize.jpg"
+  },
+  {
+   "id": "race",
+   "word": "race",
+   "pos": "noun",
+   "meaning": "a competition to see who is fastest",
+   "example": "He came second in the race.",
+   "cloze": "He came second in the ____.",
+   "image": "u15-race.jpg"
+  },
+  {
+   "id": "realize",
+   "word": "realize",
+   "pos": "verb",
+   "meaning": "to understand something you did not see before",
+   "example": "I did not realize how late it was.",
+   "cloze": "I did not ____ how late it was.",
+   "image": "u15-realize.jpg"
+  },
+  {
+   "id": "respond",
+   "word": "respond",
+   "pos": "verb",
+   "meaning": "to answer",
+   "example": "She did not respond to my letter.",
+   "cloze": "She did not ____ to my letter.",
+   "image": "u15-respond.jpg"
+  },
+  {
+   "id": "risk",
+   "word": "risk",
+   "pos": "noun",
+   "meaning": "the chance that something bad may happen",
+   "example": "Driving fast is a big risk.",
+   "cloze": "Driving fast is a big ____.",
+   "image": "u15-risk.jpg"
+  },
+  {
+   "id": "wonder",
+   "word": "wonder",
+   "pos": "verb",
+   "meaning": "to want to know about something",
+   "example": "I wonder where my keys are.",
+   "cloze": "I ____ where my keys are.",
+   "image": "u15-wonder.jpg"
+  },
+  {
+   "id": "yet",
+   "word": "yet",
+   "pos": "adverb",
+   "meaning": "up to now; still",
+   "example": "The bus has not come yet.",
+   "cloze": "The bus has not come ____.",
+   "image": "u15-yet.jpg"
+  }
+ ],
+ "story": {
+  "text": "Last week our school held a running {race}. I was nervous, and I could feel my {fear} before the start. My friend told me to {breathe} slowly. I ran as fast as I could, and at the end I could not {realize} that I had come second. I stood there and began to {wonder} if I would ever win. Then the teacher gave me a small {prize} and said I should try again next year.",
+  "extra": [
+   "yet",
+   "observe"
+  ]
+ }
+}
