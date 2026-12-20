@@ -1,0 +1,197 @@
+{
+ "n": 14,
+ "title": {
+  "ar": "الوحدة الرابعة عشرة",
+  "fr": "Unité 14",
+  "en": "Unit 14"
+ },
+ "words": [
+  {
+   "id": "coach",
+   "word": "coach",
+   "pos": "noun",
+   "meaning": "a person who trains a sports team",
+   "example": "Our coach makes us run before every match.",
+   "cloze": "Our ____ makes us run before every match.",
+   "image": "u14-coach.jpg"
+  },
+  {
+   "id": "control",
+   "word": "control",
+   "pos": "verb",
+   "meaning": "to make something do what you want",
+   "example": "He can control the little boat with one hand.",
+   "cloze": "He can ____ the little boat with one hand.",
+   "image": "u14-control.jpg"
+  },
+  {
+   "id": "description",
+   "word": "description",
+   "pos": "noun",
+   "meaning": "words that tell what someone or something is like",
+   "example": "Her description of the market was very clear.",
+   "cloze": "Her ____ of the market was very clear.",
+   "image": "u14-description.jpg"
+  },
+  {
+   "id": "direct",
+   "word": "direct",
+   "pos": "adjective",
+   "meaning": "going straight, without turning or stopping",
+   "example": "This is the most direct road to the town.",
+   "cloze": "This is the most ____ road to the town.",
+   "image": "u14-direct.jpg"
+  },
+  {
+   "id": "exam",
+   "word": "exam",
+   "pos": "noun",
+   "meaning": "a test of what you know",
+   "example": "We have a maths exam on Monday.",
+   "cloze": "We have a maths ____ on Monday.",
+   "image": "u14-exam.jpg"
+  },
+  {
+   "id": "example",
+   "word": "example",
+   "pos": "noun",
+   "meaning": "one thing that shows what a group is like",
+   "example": "This painting is a good example of her work.",
+   "cloze": "This painting is a good ____ of her work.",
+   "image": "u14-example.jpg"
+  },
+  {
+   "id": "limit",
+   "word": "limit",
+   "pos": "noun",
+   "meaning": "the most that is allowed",
+   "example": "There is a limit to how many books I can carry.",
+   "cloze": "There is a ____ to how many books I can carry.",
+   "image": "u14-limit.jpg"
+  },
+  {
+   "id": "local",
+   "word": "local",
+   "pos": "adjective",
+   "meaning": "belonging to the area near you",
+   "example": "We buy bread from the local shop.",
+   "cloze": "We buy bread from the ____ shop.",
+   "image": "u14-local.jpg"
+  },
+  {
+   "id": "magical",
+   "word": "magical",
+   "pos": "adjective",
+   "meaning": "seeming to have magic power",
+   "example": "The garden looked magical in the snow.",
+   "cloze": "The garden looked ____ in the snow.",
+   "image": "u14-magical.jpg"
+  },
+  {
+   "id": "mail",
+   "word": "mail",
+   "pos": "noun",
+   "meaning": "letters and parcels that are sent",
+   "example": "The mail arrives before noon.",
+   "cloze": "The ____ arrives before noon.",
+   "image": "u14-mail.jpg"
+  },
+  {
+   "id": "novel",
+   "word": "novel",
+   "pos": "noun",
+   "meaning": "a long story in a book",
+   "example": "She is reading a novel about the sea.",
+   "cloze": "She is reading a ____ about the sea.",
+   "image": "u14-novel.jpg"
+  },
+  {
+   "id": "outline",
+   "word": "outline",
+   "pos": "noun",
+   "meaning": "the line around the shape of something",
+   "example": "Draw the outline of your hand.",
+   "cloze": "Draw the ____ of your hand.",
+   "image": "u14-outline.jpg"
+  },
+  {
+   "id": "poet",
+   "word": "poet",
+   "pos": "noun",
+   "meaning": "a person who writes poems",
+   "example": "The poet read her work to the class.",
+   "cloze": "The ____ read her work to the class.",
+   "image": "u14-poet.jpg"
+  },
+  {
+   "id": "print",
+   "word": "print",
+   "pos": "verb",
+   "meaning": "to put words or pictures on paper with a machine",
+   "example": "They print the school newspaper every month.",
+   "cloze": "They ____ the school newspaper every month.",
+   "image": "u14-print.jpg"
+  },
+  {
+   "id": "scene",
+   "word": "scene",
+   "pos": "noun",
+   "meaning": "a place where something happens, or a view",
+   "example": "The last scene of the film is at the beach.",
+   "cloze": "The last ____ of the film is at the beach.",
+   "image": "u14-scene.jpg"
+  },
+  {
+   "id": "sheet",
+   "word": "sheet",
+   "pos": "noun",
+   "meaning": "a large flat piece of paper or cloth",
+   "example": "Write your name at the top of the sheet.",
+   "cloze": "Write your name at the top of the ____.",
+   "image": "u14-sheet.jpg"
+  },
+  {
+   "id": "silly",
+   "word": "silly",
+   "pos": "adjective",
+   "meaning": "not serious; a little foolish",
+   "example": "He made a silly face and we all laughed.",
+   "cloze": "He made a ____ face and we all laughed.",
+   "image": "u14-silly.jpg"
+  },
+  {
+   "id": "store",
+   "word": "store",
+   "pos": "noun",
+   "meaning": "a shop",
+   "example": "The store on the corner sells everything.",
+   "cloze": "The ____ on the corner sells everything.",
+   "image": "u14-store.jpg"
+  },
+  {
+   "id": "suffer",
+   "word": "suffer",
+   "pos": "verb",
+   "meaning": "to feel pain or trouble",
+   "example": "Plants suffer when they get no water.",
+   "cloze": "Plants ____ when they get no water.",
+   "image": "u14-suffer.jpg"
+  },
+  {
+   "id": "technology",
+   "word": "technology",
+   "pos": "noun",
+   "meaning": "machines and tools made by people using science",
+   "example": "Technology helps us talk to family far away.",
+   "cloze": "____ helps us talk to family far away.",
+   "image": "u14-technology.jpg"
+  }
+ ],
+ "story": {
+  "text": "Before the {exam}, our {coach} told us to {control} our breathing. He said there is a {limit} to how long anyone can study without a rest. So we walked to the {local} park and sat under the trees. We left our {technology} at home and just talked. It was the best rest of the week.",
+  "extra": [
+   "novel",
+   "silly"
+  ]
+ }
+}
