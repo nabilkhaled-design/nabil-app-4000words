@@ -1,4 +1,4 @@
-const CACHE = 'w4k-v15';
+const CACHE = 'w4k-v16';
 const CORE = [
   "./",
   "./index.html",
@@ -301,7 +301,28 @@ const CORE = [
   "./u14-silly.jpg",
   "./u14-store.jpg",
   "./u14-suffer.jpg",
-  "./u14-technology.jpg"
+  "./u14-technology.jpg",
+  "./unit15.json",
+  "./u15-across.jpg",
+  "./u15-breathe.jpg",
+  "./u15-characteristic.jpg",
+  "./u15-consume.jpg",
+  "./u15-excite.jpg",
+  "./u15-extremely.jpg",
+  "./u15-fear.jpg",
+  "./u15-fortunate.jpg",
+  "./u15-happen.jpg",
+  "./u15-length.jpg",
+  "./u15-mistake.jpg",
+  "./u15-observe.jpg",
+  "./u15-opportunity.jpg",
+  "./u15-prize.jpg",
+  "./u15-race.jpg",
+  "./u15-realize.jpg",
+  "./u15-respond.jpg",
+  "./u15-risk.jpg",
+  "./u15-wonder.jpg",
+  "./u15-yet.jpg"
 ];
 
 self.addEventListener('install', (e) => {
