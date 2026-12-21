@@ -1,0 +1,197 @@
+{
+ "n": 16,
+ "title": {
+  "ar": "الوحدة السادسة عشرة",
+  "fr": "Unité 16",
+  "en": "Unit 16"
+ },
+ "words": [
+  {
+   "id": "art",
+   "word": "art",
+   "pos": "noun",
+   "meaning": "paintings, drawings and other things people make to look at",
+   "example": "She studies art at school.",
+   "cloze": "She studies ____ at school.",
+   "image": "u16-art.jpg"
+  },
+  {
+   "id": "book",
+   "word": "book",
+   "pos": "noun",
+   "meaning": "pages with words joined together in a cover",
+   "example": "He reads a book every night.",
+   "cloze": "He reads a ____ every night.",
+   "image": "u16-book.jpg"
+  },
+  {
+   "id": "clothes",
+   "word": "clothes",
+   "pos": "noun",
+   "meaning": "the things people wear",
+   "example": "Put your clothes in the cupboard.",
+   "cloze": "Put your ____ in the cupboard.",
+   "image": "u16-clothes.jpg"
+  },
+  {
+   "id": "community",
+   "word": "community",
+   "pos": "noun",
+   "meaning": "the people who live in the same area",
+   "example": "Our community cleans the park every spring.",
+   "cloze": "Our ____ cleans the park every spring.",
+   "image": "u16-community.jpg"
+  },
+  {
+   "id": "december",
+   "word": "December",
+   "pos": "noun",
+   "meaning": "the twelfth month of the year",
+   "example": "December is the last month of the year.",
+   "cloze": "____ is the last month of the year.",
+   "image": "u16-december.jpg"
+  },
+  {
+   "id": "dinner",
+   "word": "dinner",
+   "pos": "noun",
+   "meaning": "the main meal of the day, eaten in the evening",
+   "example": "We had fish for dinner.",
+   "cloze": "We had fish for ____.",
+   "image": "u16-dinner.jpg"
+  },
+  {
+   "id": "end",
+   "word": "end",
+   "pos": "noun",
+   "meaning": "the last part of something",
+   "example": "The end of the film was sad.",
+   "cloze": "The ____ of the film was sad.",
+   "image": "u16-end.jpg"
+  },
+  {
+   "id": "exchange",
+   "word": "exchange",
+   "pos": "verb",
+   "meaning": "to give something and get something else",
+   "example": "They exchange gifts at the party.",
+   "cloze": "They ____ gifts at the party.",
+   "image": "u16-exchange.jpg"
+  },
+  {
+   "id": "family",
+   "word": "family",
+   "pos": "noun",
+   "meaning": "parents and their children",
+   "example": "My family eats together on Fridays.",
+   "cloze": "My ____ eats together on Fridays.",
+   "image": "u16-family.jpg"
+  },
+  {
+   "id": "from",
+   "word": "from",
+   "pos": "preposition",
+   "meaning": "starting at a place or time",
+   "example": "I come from a small town.",
+   "cloze": "I come ____ a small town.",
+   "image": "u16-from.jpg"
+  },
+  {
+   "id": "green",
+   "word": "green",
+   "pos": "adjective",
+   "meaning": "the colour of grass and leaves",
+   "example": "She wore a green dress.",
+   "cloze": "She wore a ____ dress.",
+   "image": "u16-green.jpg"
+  },
+  {
+   "id": "home",
+   "word": "home",
+   "pos": "noun",
+   "meaning": "the place where you live",
+   "example": "I go home after school.",
+   "cloze": "I go ____ after school.",
+   "image": "u16-home.jpg"
+  },
+  {
+   "id": "january",
+   "word": "January",
+   "pos": "noun",
+   "meaning": "the first month of the year",
+   "example": "January is cold and quiet.",
+   "cloze": "____ is cold and quiet.",
+   "image": "u16-january.jpg"
+  },
+  {
+   "id": "red",
+   "word": "red",
+   "pos": "adjective",
+   "meaning": "the colour of a tomato",
+   "example": "The car is red.",
+   "cloze": "The car is ____.",
+   "image": "u16-red.jpg"
+  },
+  {
+   "id": "seven",
+   "word": "seven",
+   "pos": "number",
+   "meaning": "the number after six",
+   "example": "There are seven days in a week.",
+   "cloze": "There are ____ days in a week.",
+   "image": "u16-seven.jpg"
+  },
+  {
+   "id": "start",
+   "word": "start",
+   "pos": "verb",
+   "meaning": "to begin",
+   "example": "We start the lesson at eight.",
+   "cloze": "We ____ the lesson at eight.",
+   "image": "u16-start.jpg"
+  },
+  {
+   "id": "together",
+   "word": "together",
+   "pos": "adverb",
+   "meaning": "with each other",
+   "example": "We study together every evening.",
+   "cloze": "We study ____ every evening.",
+   "image": "u16-together.jpg"
+  },
+  {
+   "id": "university",
+   "word": "university",
+   "pos": "noun",
+   "meaning": "a place where people study after school for a degree",
+   "example": "My sister goes to university in the city.",
+   "cloze": "My sister goes to ____ in the city.",
+   "image": "u16-university.jpg"
+  },
+  {
+   "id": "wear",
+   "word": "wear",
+   "pos": "verb",
+   "meaning": "to have clothes on your body",
+   "example": "I wear a warm coat in winter.",
+   "cloze": "I ____ a warm coat in winter.",
+   "image": "u16-wear.jpg"
+  },
+  {
+   "id": "year",
+   "word": "year",
+   "pos": "noun",
+   "meaning": "twelve months",
+   "example": "I have lived here for one year.",
+   "cloze": "I have lived here for one ____.",
+   "image": "u16-year.jpg"
+  }
+ ],
+ "story": {
+  "text": "In {December} my whole {family} came to our {home}. The house was small, but nobody minded. We cooked {dinner} in the kitchen {together}, and everyone had a story to tell. That evening I felt the {year} had ended well, and I hoped the next one would be as warm.",
+  "extra": [
+   "green",
+   "wear"
+  ]
+ }
+}
