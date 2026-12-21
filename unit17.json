@@ -1,0 +1,197 @@
+{
+ "n": 17,
+ "title": {
+  "ar": "الوحدة السابعة عشرة",
+  "fr": "Unité 17",
+  "en": "Unit 17"
+ },
+ "words": [
+  {
+   "id": "appreciate",
+   "word": "appreciate",
+   "pos": "verb",
+   "meaning": "to be thankful for something",
+   "example": "I appreciate your help with the bags.",
+   "cloze": "I ____ your help with the bags.",
+   "image": "u17-appreciate.jpg"
+  },
+  {
+   "id": "available",
+   "word": "available",
+   "pos": "adjective",
+   "meaning": "able to be used or bought",
+   "example": "The seats are still available.",
+   "cloze": "The seats are still ____.",
+   "image": "u17-available.jpg"
+  },
+  {
+   "id": "beat",
+   "word": "beat",
+   "pos": "verb",
+   "meaning": "to win against someone",
+   "example": "Our team will beat theirs.",
+   "cloze": "Our team will ____ theirs.",
+   "image": "u17-beat.jpg"
+  },
+  {
+   "id": "bright",
+   "word": "bright",
+   "pos": "adjective",
+   "meaning": "full of light, or a strong colour",
+   "example": "The room is bright in the morning.",
+   "cloze": "The room is ____ in the morning.",
+   "image": "u17-bright.jpg"
+  },
+  {
+   "id": "celebrate",
+   "word": "celebrate",
+   "pos": "verb",
+   "meaning": "to do something fun for a special day",
+   "example": "We celebrate the end of school with a picnic.",
+   "cloze": "We ____ the end of school with a picnic.",
+   "image": "u17-celebrate.jpg"
+  },
+  {
+   "id": "decide",
+   "word": "decide",
+   "pos": "verb",
+   "meaning": "to choose after thinking",
+   "example": "We must decide where to go.",
+   "cloze": "We must ____ where to go.",
+   "image": "u17-decide.jpg"
+  },
+  {
+   "id": "disappear",
+   "word": "disappear",
+   "pos": "verb",
+   "meaning": "to stop being seen",
+   "example": "Clouds can disappear by noon.",
+   "cloze": "Clouds can ____ by noon.",
+   "image": "u17-disappear.jpg"
+  },
+  {
+   "id": "else",
+   "word": "else",
+   "pos": "adverb",
+   "meaning": "other or different",
+   "example": "Do you want something else?",
+   "cloze": "Do you want something ____?",
+   "image": "u17-else.jpg"
+  },
+  {
+   "id": "fair",
+   "word": "fair",
+   "pos": "adjective",
+   "meaning": "treating people in a right and equal way",
+   "example": "The teacher is fair to every student.",
+   "cloze": "The teacher is ____ to every student.",
+   "image": "u17-fair.jpg"
+  },
+  {
+   "id": "flow",
+   "word": "flow",
+   "pos": "verb",
+   "meaning": "to move like water",
+   "example": "Rivers flow to the sea.",
+   "cloze": "Rivers ____ to the sea.",
+   "image": "u17-flow.jpg"
+  },
+  {
+   "id": "forward",
+   "word": "forward",
+   "pos": "adverb",
+   "meaning": "towards the front",
+   "example": "Take one step forward.",
+   "cloze": "Take one step ____.",
+   "image": "u17-forward.jpg"
+  },
+  {
+   "id": "hill",
+   "word": "hill",
+   "pos": "noun",
+   "meaning": "a raised piece of land, lower than a mountain",
+   "example": "We climbed the hill to see the town.",
+   "cloze": "We climbed the ____ to see the town.",
+   "image": "u17-hill.jpg"
+  },
+  {
+   "id": "level",
+   "word": "level",
+   "pos": "noun",
+   "meaning": "a height or stage in a series",
+   "example": "The water rose to the top level of the jug.",
+   "cloze": "The water rose to the top ____ of the jug.",
+   "image": "u17-level.jpg"
+  },
+  {
+   "id": "lone",
+   "word": "lone",
+   "pos": "adjective",
+   "meaning": "only one, with no others",
+   "example": "A lone tree stood in the field.",
+   "cloze": "A ____ tree stood in the field.",
+   "image": "u17-lone.jpg"
+  },
+  {
+   "id": "puddle",
+   "word": "puddle",
+   "pos": "noun",
+   "meaning": "a small pool of water on the ground",
+   "example": "He jumped over the puddle.",
+   "cloze": "He jumped over the ____.",
+   "image": "u17-puddle.jpg"
+  },
+  {
+   "id": "response",
+   "word": "response",
+   "pos": "noun",
+   "meaning": "an answer",
+   "example": "Her response was short but kind.",
+   "cloze": "Her ____ was short but kind.",
+   "image": "u17-response.jpg"
+  },
+  {
+   "id": "season",
+   "word": "season",
+   "pos": "noun",
+   "meaning": "one of the four parts of the year",
+   "example": "Autumn is my favourite season.",
+   "cloze": "Autumn is my favourite ____.",
+   "image": "u17-season.jpg"
+  },
+  {
+   "id": "solution",
+   "word": "solution",
+   "pos": "noun",
+   "meaning": "the answer to a problem",
+   "example": "We found a solution to the leak.",
+   "cloze": "We found a ____ to the leak.",
+   "image": "u17-solution.jpg"
+  },
+  {
+   "id": "waste",
+   "word": "waste",
+   "pos": "verb",
+   "meaning": "to use more than you need",
+   "example": "Do not waste water.",
+   "cloze": "Do not ____ water.",
+   "image": "u17-waste.jpg"
+  },
+  {
+   "id": "whether",
+   "word": "whether",
+   "pos": "conjunction",
+   "meaning": "used to talk about a choice between two things",
+   "example": "I do not know whether to go or stay.",
+   "cloze": "I do not know ____ to go or stay.",
+   "image": "u17-whether.jpg"
+  }
+ ],
+ "story": {
+  "text": "On Saturday we climbed the {hill} behind our village. The morning was {bright}, and the air smelled of cut grass. We wanted to {celebrate} the last day of school, but we could not {decide} where to sit. In the end we chose a flat rock and ate our bread there. I {appreciate} days like that, when the {season} is changing and nothing feels urgent.",
+  "extra": [
+   "lone",
+   "puddle"
+  ]
+ }
+}
