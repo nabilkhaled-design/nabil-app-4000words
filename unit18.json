@@ -1,0 +1,197 @@
+{
+ "n": 18,
+ "title": {
+  "ar": "الوحدة الثامنة عشرة",
+  "fr": "Unité 18",
+  "en": "Unit 18"
+ },
+ "words": [
+  {
+   "id": "always",
+   "word": "always",
+   "pos": "adverb",
+   "meaning": "every time",
+   "example": "I always eat breakfast.",
+   "cloze": "I ____ eat breakfast.",
+   "image": "u18-always.jpg"
+  },
+  {
+   "id": "ask",
+   "word": "ask",
+   "pos": "verb",
+   "meaning": "to say something in order to get an answer",
+   "example": "She will ask the shopkeeper for bread.",
+   "cloze": "She will ____ the shopkeeper for bread.",
+   "image": "u18-ask.jpg"
+  },
+  {
+   "id": "banana",
+   "word": "banana",
+   "pos": "noun",
+   "meaning": "a long yellow fruit",
+   "example": "He peeled a banana after lunch.",
+   "cloze": "He peeled a ____ after lunch.",
+   "image": "u18-banana.jpg"
+  },
+  {
+   "id": "bread",
+   "word": "bread",
+   "pos": "noun",
+   "meaning": "a food made from flour and baked",
+   "example": "We buy bread every morning.",
+   "cloze": "We buy ____ every morning.",
+   "image": "u18-bread.jpg"
+  },
+  {
+   "id": "cake",
+   "word": "cake",
+   "pos": "noun",
+   "meaning": "a sweet food baked in an oven",
+   "example": "She made a cake for her sister.",
+   "cloze": "She made a ____ for her sister.",
+   "image": "u18-cake.jpg"
+  },
+  {
+   "id": "carrot",
+   "word": "carrot",
+   "pos": "noun",
+   "meaning": "a long orange vegetable",
+   "example": "The soup has carrot in it.",
+   "cloze": "The soup has ____ in it.",
+   "image": "u18-carrot.jpg"
+  },
+  {
+   "id": "chicken",
+   "word": "chicken",
+   "pos": "noun",
+   "meaning": "a farm bird kept for its meat and eggs",
+   "example": "The chicken is in the yard.",
+   "cloze": "The ____ is in the yard.",
+   "image": "u18-chicken.jpg"
+  },
+  {
+   "id": "chocolate",
+   "word": "chocolate",
+   "pos": "noun",
+   "meaning": "a sweet brown food made from cocoa",
+   "example": "She gave me a bar of chocolate.",
+   "cloze": "She gave me a bar of ____.",
+   "image": "u18-chocolate.jpg"
+  },
+  {
+   "id": "contain",
+   "word": "contain",
+   "pos": "verb",
+   "meaning": "to have something inside",
+   "example": "These boxes contain old letters.",
+   "cloze": "These boxes ____ old letters.",
+   "image": "u18-contain.jpg"
+  },
+  {
+   "id": "delicious",
+   "word": "delicious",
+   "pos": "adjective",
+   "meaning": "tasting very good",
+   "example": "The soup was delicious.",
+   "cloze": "The soup was ____.",
+   "image": "u18-delicious.jpg"
+  },
+  {
+   "id": "diet",
+   "word": "diet",
+   "pos": "noun",
+   "meaning": "the food you usually eat",
+   "example": "A good diet has a lot of vegetables.",
+   "cloze": "A good ____ has a lot of vegetables.",
+   "image": "u18-diet.jpg"
+  },
+  {
+   "id": "eat",
+   "word": "eat",
+   "pos": "verb",
+   "meaning": "to put food in your mouth",
+   "example": "We eat lunch at school.",
+   "cloze": "We ____ lunch at school.",
+   "image": "u18-eat.jpg"
+  },
+  {
+   "id": "food",
+   "word": "food",
+   "pos": "noun",
+   "meaning": "what people and animals eat",
+   "example": "There is enough food for everyone.",
+   "cloze": "There is enough ____ for everyone.",
+   "image": "u18-food.jpg"
+  },
+  {
+   "id": "fruit",
+   "word": "fruit",
+   "pos": "noun",
+   "meaning": "the sweet part of a plant that you can eat",
+   "example": "We bought fruit at the market.",
+   "cloze": "We bought ____ at the market.",
+   "image": "u18-fruit.jpg"
+  },
+  {
+   "id": "great",
+   "word": "great",
+   "pos": "adjective",
+   "meaning": "very good",
+   "example": "That is a great idea.",
+   "cloze": "That is a ____ idea.",
+   "image": "u18-great.jpg"
+  },
+  {
+   "id": "health",
+   "word": "health",
+   "pos": "noun",
+   "meaning": "the state of your body",
+   "example": "Walking every day is good for your health.",
+   "cloze": "Walking every day is good for your ____.",
+   "image": "u18-health.jpg"
+  },
+  {
+   "id": "recipe",
+   "word": "recipe",
+   "pos": "noun",
+   "meaning": "a set of steps for cooking a dish",
+   "example": "My mother has a recipe for soup.",
+   "cloze": "My mother has a ____ for soup.",
+   "image": "u18-recipe.jpg"
+  },
+  {
+   "id": "restaurant",
+   "word": "restaurant",
+   "pos": "noun",
+   "meaning": "a place where you buy and eat meals",
+   "example": "We ate at a small restaurant.",
+   "cloze": "We ate at a small ____.",
+   "image": "u18-restaurant.jpg"
+  },
+  {
+   "id": "special",
+   "word": "special",
+   "pos": "adjective",
+   "meaning": "better or different from usual",
+   "example": "Today is a special day.",
+   "cloze": "Today is a ____ day.",
+   "image": "u18-special.jpg"
+  },
+  {
+   "id": "water",
+   "word": "water",
+   "pos": "noun",
+   "meaning": "the clear liquid we drink",
+   "example": "Drink water after you run.",
+   "cloze": "Drink ____ after you run.",
+   "image": "u18-water.jpg"
+  }
+ ],
+ "story": {
+  "text": "My grandmother says good {food} starts with simple things. Every morning she makes {bread} in the old oven, and the smell fills the house. She tells me to {eat} slowly and think about what is on my plate. Her soup is {delicious}, and she never uses a {recipe}; she keeps it in her head. She says this is the best way to keep my {health}.",
+  "extra": [
+   "always",
+   "water"
+  ]
+ }
+}
