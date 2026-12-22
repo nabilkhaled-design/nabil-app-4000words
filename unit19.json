@@ -1,0 +1,197 @@
+{
+ "n": 19,
+ "title": {
+  "ar": "الوحدة التاسعة عشرة",
+  "fr": "Unité 19",
+  "en": "Unit 19"
+ },
+ "words": [
+  {
+   "id": "alive",
+   "word": "alive",
+   "pos": "adjective",
+   "meaning": "living, not dead",
+   "example": "The old tree is still alive.",
+   "cloze": "The old tree is still ____.",
+   "image": "u19-alive.jpg"
+  },
+  {
+   "id": "bone",
+   "word": "bone",
+   "pos": "noun",
+   "meaning": "a hard white part inside the body",
+   "example": "The dog carried a bone in its mouth.",
+   "cloze": "The dog carried a ____ in its mouth.",
+   "image": "u19-bone.jpg"
+  },
+  {
+   "id": "bother",
+   "word": "bother",
+   "pos": "verb",
+   "meaning": "to make someone feel worried or annoyed",
+   "example": "The noise did not bother her.",
+   "cloze": "The noise did not ____ her.",
+   "image": "u19-bother.jpg"
+  },
+  {
+   "id": "captain",
+   "word": "captain",
+   "pos": "noun",
+   "meaning": "the person in charge of a boat or team",
+   "example": "The captain steered the boat into the harbour.",
+   "cloze": "The ____ steered the boat into the harbour.",
+   "image": "u19-captain.jpg"
+  },
+  {
+   "id": "conclusion",
+   "word": "conclusion",
+   "pos": "noun",
+   "meaning": "a decision you reach after thinking",
+   "example": "We came to the same conclusion.",
+   "cloze": "We came to the same ____.",
+   "image": "u19-conclusion.jpg"
+  },
+  {
+   "id": "doubt",
+   "word": "doubt",
+   "pos": "noun",
+   "meaning": "a feeling that something may not be true",
+   "example": "I have no doubt that she will come.",
+   "cloze": "I have no ____ that she will come.",
+   "image": "u19-doubt.jpg"
+  },
+  {
+   "id": "explore",
+   "word": "explore",
+   "pos": "verb",
+   "meaning": "to travel around a place to learn about it",
+   "example": "We explore the old streets on foot.",
+   "cloze": "We ____ the old streets on foot.",
+   "image": "u19-explore.jpg"
+  },
+  {
+   "id": "glad",
+   "word": "glad",
+   "pos": "adjective",
+   "meaning": "pleased and happy",
+   "example": "I am glad you came.",
+   "cloze": "I am ____ you came.",
+   "image": "u19-glad.jpg"
+  },
+  {
+   "id": "however",
+   "word": "however",
+   "pos": "adverb",
+   "meaning": "but, in spite of that",
+   "example": "It was late; however, we kept walking.",
+   "cloze": "It was late; ____, we kept walking.",
+   "image": "u19-however.jpg"
+  },
+  {
+   "id": "injustice",
+   "word": "injustice",
+   "pos": "noun",
+   "meaning": "a situation that is not fair",
+   "example": "She spoke out against the injustice.",
+   "cloze": "She spoke out against the ____.",
+   "image": "u19-injustice.jpg"
+  },
+  {
+   "id": "international",
+   "word": "international",
+   "pos": "adjective",
+   "meaning": "involving more than one country",
+   "example": "The school joined an international competition.",
+   "cloze": "The school joined an ____ competition.",
+   "image": "u19-international.jpg"
+  },
+  {
+   "id": "lawyer",
+   "word": "lawyer",
+   "pos": "noun",
+   "meaning": "a person whose job is to help people with the law",
+   "example": "Our neighbour is a lawyer.",
+   "cloze": "Our neighbour is a ____.",
+   "image": "u19-lawyer.jpg"
+  },
+  {
+   "id": "mention",
+   "word": "mention",
+   "pos": "verb",
+   "meaning": "to say something briefly",
+   "example": "She did not mention the letter.",
+   "cloze": "She did not ____ the letter.",
+   "image": "u19-mention.jpg"
+  },
+  {
+   "id": "old",
+   "word": "old",
+   "pos": "adjective",
+   "meaning": "having lived or existed for a long time",
+   "example": "This is an old house.",
+   "cloze": "This is an ____ house.",
+   "image": "u19-old.jpg"
+  },
+  {
+   "id": "policy",
+   "word": "policy",
+   "pos": "noun",
+   "meaning": "a plan or set of rules of an organisation",
+   "example": "The school has a new policy on phones.",
+   "cloze": "The school has a new ____ on phones.",
+   "image": "u19-policy.jpg"
+  },
+  {
+   "id": "social",
+   "word": "social",
+   "pos": "adjective",
+   "meaning": "about meeting and being with other people",
+   "example": "She enjoys social evenings with friends.",
+   "cloze": "She enjoys ____ evenings with friends.",
+   "image": "u19-social.jpg"
+  },
+  {
+   "id": "speech",
+   "word": "speech",
+   "pos": "noun",
+   "meaning": "a talk given to a group of people",
+   "example": "He gave a short speech at the party.",
+   "cloze": "He gave a short ____ at the party.",
+   "image": "u19-speech.jpg"
+  },
+  {
+   "id": "staff",
+   "word": "staff",
+   "pos": "noun",
+   "meaning": "the people who work in a place",
+   "example": "The staff of the shop are friendly.",
+   "cloze": "The ____ of the shop are friendly.",
+   "image": "u19-staff.jpg"
+  },
+  {
+   "id": "toward",
+   "word": "toward",
+   "pos": "preposition",
+   "meaning": "in the direction of",
+   "example": "She walked toward the door.",
+   "cloze": "She walked ____ the door.",
+   "image": "u19-toward.jpg"
+  },
+  {
+   "id": "wood",
+   "word": "wood",
+   "pos": "noun",
+   "meaning": "the hard material from trees",
+   "example": "The table is made of wood.",
+   "cloze": "The table is made of ____.",
+   "image": "u19-wood.jpg"
+  }
+ ],
+ "story": {
+  "text": "Our teacher told us to {explore} the old part of town for a school project. I went with two friends, and {however} tired we were, we kept walking. A {captain} of a small boat took us along the river and told us about the town's history. At the end he did not {mention} the wood workshop where chairs are still made by hand, so we found it ourselves. We wrote everything down and reached a clear {conclusion} by the evening. We were {glad} to show the work to our class.",
+  "extra": [
+   "policy",
+   "toward"
+  ]
+ }
+}
