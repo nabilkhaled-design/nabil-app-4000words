@@ -1,0 +1,197 @@
+{
+ "n": 21,
+ "title": {
+  "ar": "الوحدة الحادية والعشرون",
+  "fr": "Unité 21",
+  "en": "Unit 21"
+ },
+ "words": [
+  {
+   "id": "appear",
+   "word": "appear",
+   "pos": "verb",
+   "meaning": "to come into view",
+   "example": "A boat will appear on the horizon.",
+   "cloze": "A boat will ____ on the horizon.",
+   "image": "u21-appear.jpg"
+  },
+  {
+   "id": "base",
+   "word": "base",
+   "pos": "noun",
+   "meaning": "the bottom part of something",
+   "example": "The lamp has a heavy base.",
+   "cloze": "The lamp has a heavy ____.",
+   "image": "u21-base.jpg"
+  },
+  {
+   "id": "brain",
+   "word": "brain",
+   "pos": "noun",
+   "meaning": "the organ in your head that lets you think",
+   "example": "Sleep helps your brain work well.",
+   "cloze": "Sleep helps your ____ work well.",
+   "image": "u21-brain.jpg"
+  },
+  {
+   "id": "career",
+   "word": "career",
+   "pos": "noun",
+   "meaning": "the work you do for many years",
+   "example": "She wants a career in medicine.",
+   "cloze": "She wants a ____ in medicine.",
+   "image": "u21-career.jpg"
+  },
+  {
+   "id": "clerk",
+   "word": "clerk",
+   "pos": "noun",
+   "meaning": "a person who works at a desk in a shop or office",
+   "example": "The clerk gave me a receipt.",
+   "cloze": "The ____ gave me a receipt.",
+   "image": "u21-clerk.jpg"
+  },
+  {
+   "id": "effort",
+   "word": "effort",
+   "pos": "noun",
+   "meaning": "hard work you put into something",
+   "example": "She made an effort to finish on time.",
+   "cloze": "She made an ____ to finish on time.",
+   "image": "u21-effort.jpg"
+  },
+  {
+   "id": "enter",
+   "word": "enter",
+   "pos": "verb",
+   "meaning": "to go into a place",
+   "example": "We enter the hall through the side door.",
+   "cloze": "We ____ the hall through the side door.",
+   "image": "u21-enter.jpg"
+  },
+  {
+   "id": "excellent",
+   "word": "excellent",
+   "pos": "adjective",
+   "meaning": "very good",
+   "example": "Her work was excellent.",
+   "cloze": "Her work was ____.",
+   "image": "u21-excellent.jpg"
+  },
+  {
+   "id": "hero",
+   "word": "hero",
+   "pos": "noun",
+   "meaning": "a person who does something brave or good",
+   "example": "The firefighter was a hero that day.",
+   "cloze": "The firefighter was a ____ that day.",
+   "image": "u21-hero.jpg"
+  },
+  {
+   "id": "hurry",
+   "word": "hurry",
+   "pos": "verb",
+   "meaning": "to move quickly because there is little time",
+   "example": "We must hurry to catch the bus.",
+   "cloze": "We must ____ to catch the bus.",
+   "image": "u21-hurry.jpg"
+  },
+  {
+   "id": "inform",
+   "word": "inform",
+   "pos": "verb",
+   "meaning": "to tell someone something",
+   "example": "Please inform the office of your new address.",
+   "cloze": "Please ____ the office of your new address.",
+   "image": "u21-inform.jpg"
+  },
+  {
+   "id": "later",
+   "word": "later",
+   "pos": "adverb",
+   "meaning": "after some time",
+   "example": "We will eat later.",
+   "cloze": "We will eat ____.",
+   "image": "u21-later.jpg"
+  },
+  {
+   "id": "leave",
+   "word": "leave",
+   "pos": "verb",
+   "meaning": "to go away from a place",
+   "example": "We leave the house at seven.",
+   "cloze": "We ____ the house at seven.",
+   "image": "u21-leave.jpg"
+  },
+  {
+   "id": "locate",
+   "word": "locate",
+   "pos": "verb",
+   "meaning": "to find where something is",
+   "example": "Can you locate the key on the map?",
+   "cloze": "Can you ____ the key on the map?",
+   "image": "u21-locate.jpg"
+  },
+  {
+   "id": "nurse",
+   "word": "nurse",
+   "pos": "noun",
+   "meaning": "a person who cares for sick people",
+   "example": "The nurse checked my bandage.",
+   "cloze": "The ____ checked my bandage.",
+   "image": "u21-nurse.jpg"
+  },
+  {
+   "id": "operation",
+   "word": "operation",
+   "pos": "noun",
+   "meaning": "a medical treatment where a doctor cuts into the body",
+   "example": "She had an operation on her knee.",
+   "cloze": "She had an ____ on her knee.",
+   "image": "u21-operation.jpg"
+  },
+  {
+   "id": "pain",
+   "word": "pain",
+   "pos": "noun",
+   "meaning": "the feeling when part of your body hurts",
+   "example": "I have a pain in my back.",
+   "cloze": "I have a ____ in my back.",
+   "image": "u21-pain.jpg"
+  },
+  {
+   "id": "refuse",
+   "word": "refuse",
+   "pos": "verb",
+   "meaning": "to say you will not do something",
+   "example": "She will refuse the offer.",
+   "cloze": "She will ____ the offer.",
+   "image": "u21-refuse.jpg"
+  },
+  {
+   "id": "though",
+   "word": "though",
+   "pos": "conjunction",
+   "meaning": "but; in spite of that",
+   "example": "It was cold, though we still went out.",
+   "cloze": "It was cold, ____ we still went out.",
+   "image": "u21-though.jpg"
+  },
+  {
+   "id": "various",
+   "word": "various",
+   "pos": "adjective",
+   "meaning": "of several different kinds",
+   "example": "The shop sells various kinds of bread.",
+   "cloze": "The shop sells ____ kinds of bread.",
+   "image": "u21-various.jpg"
+  }
+ ],
+ "story": {
+  "text": "The new {nurse} arrived at the small clinic on a rainy morning. She had {excellent} training and a lot of {effort} in her work, and she did not {refuse} any task, {though} the hours were long. She learned to {locate} every room quickly. By evening the doctor said her first day had gone well.",
+  "extra": [
+   "clerk",
+   "various"
+  ]
+ }
+}
