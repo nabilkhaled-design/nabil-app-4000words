@@ -1,0 +1,197 @@
+{
+ "n": 20,
+ "title": {
+  "ar": "الوحدة العشرون",
+  "fr": "Unité 20",
+  "en": "Unit 20"
+ },
+ "words": [
+  {
+   "id": "achieve",
+   "word": "achieve",
+   "pos": "verb",
+   "meaning": "to succeed in doing something you worked for",
+   "example": "He worked all year to achieve good marks.",
+   "cloze": "He worked all year to ____ good marks.",
+   "image": "u20-achieve.jpg"
+  },
+  {
+   "id": "advise",
+   "word": "advise",
+   "pos": "verb",
+   "meaning": "to tell someone what you think they should do",
+   "example": "I advise you to take a coat.",
+   "cloze": "I ____ you to take a coat.",
+   "image": "u20-advise.jpg"
+  },
+  {
+   "id": "already",
+   "word": "already",
+   "pos": "adverb",
+   "meaning": "before now, or sooner than expected",
+   "example": "The bus has already left.",
+   "cloze": "The bus has ____ left.",
+   "image": "u20-already.jpg"
+  },
+  {
+   "id": "basic",
+   "word": "basic",
+   "pos": "adjective",
+   "meaning": "simple and needed first",
+   "example": "He learned the basic rules of the game.",
+   "cloze": "He learned the ____ rules of the game.",
+   "image": "u20-basic.jpg"
+  },
+  {
+   "id": "bit",
+   "word": "bit",
+   "pos": "noun",
+   "meaning": "a small piece or amount",
+   "example": "Add a bit of salt.",
+   "cloze": "Add a ____ of salt.",
+   "image": "u20-bit.jpg"
+  },
+  {
+   "id": "consider",
+   "word": "consider",
+   "pos": "verb",
+   "meaning": "to think about carefully before deciding",
+   "example": "We should consider the other plan.",
+   "cloze": "We should ____ the other plan.",
+   "image": "u20-consider.jpg"
+  },
+  {
+   "id": "destroy",
+   "word": "destroy",
+   "pos": "verb",
+   "meaning": "to break something completely",
+   "example": "Storms can destroy a weak fence.",
+   "cloze": "Storms can ____ a weak fence.",
+   "image": "u20-destroy.jpg"
+  },
+  {
+   "id": "entertain",
+   "word": "entertain",
+   "pos": "verb",
+   "meaning": "to make people enjoy themselves",
+   "example": "Clowns entertain children at parties.",
+   "cloze": "Clowns ____ children at parties.",
+   "image": "u20-entertain.jpg"
+  },
+  {
+   "id": "extra",
+   "word": "extra",
+   "pos": "adjective",
+   "meaning": "more than usual",
+   "example": "We need an extra chair.",
+   "cloze": "We need an ____ chair.",
+   "image": "u20-extra.jpg"
+  },
+  {
+   "id": "goal",
+   "word": "goal",
+   "pos": "noun",
+   "meaning": "something you want to reach",
+   "example": "My goal is to read ten books this year.",
+   "cloze": "My ____ is to read ten books this year.",
+   "image": "u20-goal.jpg"
+  },
+  {
+   "id": "lie",
+   "word": "lie",
+   "pos": "verb",
+   "meaning": "to say something that is not true",
+   "example": "Do not lie about the broken window.",
+   "cloze": "Do not ____ about the broken window.",
+   "image": "u20-lie.jpg"
+  },
+  {
+   "id": "meat",
+   "word": "meat",
+   "pos": "noun",
+   "meaning": "the flesh of animals eaten as food",
+   "example": "The soup has meat and beans in it.",
+   "cloze": "The soup has ____ and beans in it.",
+   "image": "u20-meat.jpg"
+  },
+  {
+   "id": "opinion",
+   "word": "opinion",
+   "pos": "noun",
+   "meaning": "what you think about something",
+   "example": "In my opinion, the film was slow.",
+   "cloze": "In my ____, the film was slow.",
+   "image": "u20-opinion.jpg"
+  },
+  {
+   "id": "real",
+   "word": "real",
+   "pos": "adjective",
+   "meaning": "true, not imagined",
+   "example": "The story is about a real place.",
+   "cloze": "The story is about a ____ place.",
+   "image": "u20-real.jpg"
+  },
+  {
+   "id": "reflect",
+   "word": "reflect",
+   "pos": "verb",
+   "meaning": "to send back light",
+   "example": "Lakes reflect the hills around them.",
+   "cloze": "Lakes ____ the hills around them.",
+   "image": "u20-reflect.jpg"
+  },
+  {
+   "id": "regard",
+   "word": "regard",
+   "pos": "verb",
+   "meaning": "to think of someone in a certain way",
+   "example": "We regard her as a friend.",
+   "cloze": "We ____ her as a friend.",
+   "image": "u20-regard.jpg"
+  },
+  {
+   "id": "serve",
+   "word": "serve",
+   "pos": "verb",
+   "meaning": "to give food or drink to someone",
+   "example": "They serve tea at four o'clock.",
+   "cloze": "They ____ tea at four o'clock.",
+   "image": "u20-serve.jpg"
+  },
+  {
+   "id": "vegetable",
+   "word": "vegetable",
+   "pos": "noun",
+   "meaning": "a plant used as food",
+   "example": "Carrot is my favourite vegetable.",
+   "cloze": "Carrot is my favourite ____.",
+   "image": "u20-vegetable.jpg"
+  },
+  {
+   "id": "war",
+   "word": "war",
+   "pos": "noun",
+   "meaning": "fighting between countries or groups",
+   "example": "The museum tells the story of the war.",
+   "cloze": "The museum tells the story of the ____.",
+   "image": "u20-war.jpg"
+  },
+  {
+   "id": "worth",
+   "word": "worth",
+   "pos": "adjective",
+   "meaning": "having a certain value",
+   "example": "The old coin is worth a lot.",
+   "cloze": "The old coin is ____ a lot.",
+   "image": "u20-worth.jpg"
+  }
+ ],
+ "story": {
+  "text": "My sister has one {goal} this year: to run five kilometres without stopping. She has {already} finished three, and she says the last one was hard. Now she wants to {consider} a longer race next spring. Every morning she adds a {bit} more distance, and she says it is {worth} the early mornings. Watching her, I know her effort is {real}.",
+  "extra": [
+   "advise",
+   "extra"
+  ]
+ }
+}
