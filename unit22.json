@@ -1,0 +1,197 @@
+{
+ "n": 22,
+ "title": {
+  "ar": "الوحدة الثانية والعشرون",
+  "fr": "Unité 22",
+  "en": "Unit 22"
+ },
+ "words": [
+  {
+   "id": "actual",
+   "word": "actual",
+   "pos": "adjective",
+   "meaning": "real, not guessed",
+   "example": "The actual cost was lower than we thought.",
+   "cloze": "The ____ cost was lower than we thought.",
+   "image": "u22-actual.jpg"
+  },
+  {
+   "id": "amaze",
+   "word": "amaze",
+   "pos": "verb",
+   "meaning": "to surprise someone very much",
+   "example": "Magic tricks amaze children.",
+   "cloze": "Magic tricks ____ children.",
+   "image": "u22-amaze.jpg"
+  },
+  {
+   "id": "charge",
+   "word": "charge",
+   "pos": "verb",
+   "meaning": "to ask money for something",
+   "example": "The shop will charge you for the bag.",
+   "cloze": "The shop will ____ you for the bag.",
+   "image": "u22-charge.jpg"
+  },
+  {
+   "id": "comfort",
+   "word": "comfort",
+   "pos": "noun",
+   "meaning": "a feeling of ease and no pain",
+   "example": "The soft chair gave him comfort.",
+   "cloze": "The soft chair gave him ____.",
+   "image": "u22-comfort.jpg"
+  },
+  {
+   "id": "contact",
+   "word": "contact",
+   "pos": "verb",
+   "meaning": "to get in touch with someone",
+   "example": "Please contact me next week.",
+   "cloze": "Please ____ me next week.",
+   "image": "u22-contact.jpg"
+  },
+  {
+   "id": "customer",
+   "word": "customer",
+   "pos": "noun",
+   "meaning": "a person who buys something",
+   "example": "The customer paid for two loaves.",
+   "cloze": "The ____ paid for two loaves.",
+   "image": "u22-customer.jpg"
+  },
+  {
+   "id": "deliver",
+   "word": "deliver",
+   "pos": "verb",
+   "meaning": "to take something to a place",
+   "example": "They deliver bread every morning.",
+   "cloze": "They ____ bread every morning.",
+   "image": "u22-deliver.jpg"
+  },
+  {
+   "id": "earn",
+   "word": "earn",
+   "pos": "verb",
+   "meaning": "to get money for work you do",
+   "example": "You earn money by teaching.",
+   "cloze": "You ____ money by teaching.",
+   "image": "u22-earn.jpg"
+  },
+  {
+   "id": "gate",
+   "word": "gate",
+   "pos": "noun",
+   "meaning": "a door in a fence or wall",
+   "example": "The gate was open.",
+   "cloze": "The ____ was open.",
+   "image": "u22-gate.jpg"
+  },
+  {
+   "id": "include",
+   "word": "include",
+   "pos": "verb",
+   "meaning": "to have something as a part",
+   "example": "These boxes include a small gift.",
+   "cloze": "These boxes ____ a small gift.",
+   "image": "u22-include.jpg"
+  },
+  {
+   "id": "manage",
+   "word": "manage",
+   "pos": "verb",
+   "meaning": "to be in charge of something, or to succeed with difficulty",
+   "example": "Can you manage the shop alone?",
+   "cloze": "Can you ____ the shop alone?",
+   "image": "u22-manage.jpg"
+  },
+  {
+   "id": "mystery",
+   "word": "mystery",
+   "pos": "noun",
+   "meaning": "something you cannot explain",
+   "example": "The missing key is a mystery.",
+   "cloze": "The missing key is a ____.",
+   "image": "u22-mystery.jpg"
+  },
+  {
+   "id": "occur",
+   "word": "occur",
+   "pos": "verb",
+   "meaning": "to happen",
+   "example": "Accidents occur when people hurry.",
+   "cloze": "Accidents ____ when people hurry.",
+   "image": "u22-occur.jpg"
+  },
+  {
+   "id": "opposite",
+   "word": "opposite",
+   "pos": "adjective",
+   "meaning": "completely different, or facing something",
+   "example": "The bank is opposite the school.",
+   "cloze": "The bank is ____ the school.",
+   "image": "u22-opposite.jpg"
+  },
+  {
+   "id": "plate",
+   "word": "plate",
+   "pos": "noun",
+   "meaning": "a flat dish for food",
+   "example": "Put the bread on the plate.",
+   "cloze": "Put the bread on the ____.",
+   "image": "u22-plate.jpg"
+  },
+  {
+   "id": "receive",
+   "word": "receive",
+   "pos": "verb",
+   "meaning": "to get something that is given to you",
+   "example": "I receive a letter every month.",
+   "cloze": "I ____ a letter every month.",
+   "image": "u22-receive.jpg"
+  },
+  {
+   "id": "reward",
+   "word": "reward",
+   "pos": "noun",
+   "meaning": "something good you get for doing something",
+   "example": "She got a reward for finding the bag.",
+   "cloze": "She got a ____ for finding the bag.",
+   "image": "u22-reward.jpg"
+  },
+  {
+   "id": "set",
+   "word": "set",
+   "pos": "verb",
+   "meaning": "to put something in a place, or to make ready",
+   "example": "Please set the table for four.",
+   "cloze": "Please ____ the table for four.",
+   "image": "u22-set.jpg"
+  },
+  {
+   "id": "steal",
+   "word": "steal",
+   "pos": "verb",
+   "meaning": "to take something that is not yours",
+   "example": "Do not steal from the shop.",
+   "cloze": "Do not ____ from the shop.",
+   "image": "u22-steal.jpg"
+  },
+  {
+   "id": "thief",
+   "word": "thief",
+   "pos": "noun",
+   "meaning": "a person who steals",
+   "example": "The thief ran away with the bag.",
+   "cloze": "The ____ ran away with the bag.",
+   "image": "u22-thief.jpg"
+  }
+ ],
+ "story": {
+  "text": "Last week a {mystery} started at our corner shop. A {customer} left a small bag on the counter and walked out. The shopkeeper asked me to {contact} the owner, but the bag had no name. Inside there was a wallet, and we found a phone number. When the owner came back, she was so pleased that she asked the baker to {deliver} a {reward} to the shop: a box of sweets. The {actual} owner had thought the bag was lost for good.",
+  "extra": [
+   "plate",
+   "gate"
+  ]
+ }
+}
