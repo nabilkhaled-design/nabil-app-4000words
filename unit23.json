@@ -1,0 +1,197 @@
+{
+ "n": 23,
+ "title": {
+  "ar": "الوحدة الثالثة والعشرون",
+  "fr": "Unité 23",
+  "en": "Unit 23"
+ },
+ "words": [
+  {
+   "id": "advance",
+   "word": "advance",
+   "pos": "verb",
+   "meaning": "to move forward",
+   "example": "The team will advance to the next round.",
+   "cloze": "The team will ____ to the next round.",
+   "image": "u23-advance.jpg"
+  },
+  {
+   "id": "athlete",
+   "word": "athlete",
+   "pos": "noun",
+   "meaning": "a person who is good at sport",
+   "example": "The athlete trains every morning.",
+   "cloze": "The ____ trains every morning.",
+   "image": "u23-athlete.jpg"
+  },
+  {
+   "id": "average",
+   "word": "average",
+   "pos": "adjective",
+   "meaning": "usual or middle in amount",
+   "example": "The average class has thirty pupils.",
+   "cloze": "The ____ class has thirty pupils.",
+   "image": "u23-average.jpg"
+  },
+  {
+   "id": "behavior",
+   "word": "behavior",
+   "pos": "noun",
+   "meaning": "the way a person acts",
+   "example": "His behavior in class was polite.",
+   "cloze": "His ____ in class was polite.",
+   "image": "u23-behavior.jpg"
+  },
+  {
+   "id": "behind",
+   "word": "behind",
+   "pos": "preposition",
+   "meaning": "at the back of something",
+   "example": "The garden is behind the house.",
+   "cloze": "The garden is ____ the house.",
+   "image": "u23-behind.jpg"
+  },
+  {
+   "id": "course",
+   "word": "course",
+   "pos": "noun",
+   "meaning": "a set of lessons, or a direction to travel",
+   "example": "She took a course in drawing.",
+   "cloze": "She took a ____ in drawing.",
+   "image": "u23-course.jpg"
+  },
+  {
+   "id": "lower",
+   "word": "lower",
+   "pos": "adjective",
+   "meaning": "closer to the bottom",
+   "example": "Put the books on the lower shelf.",
+   "cloze": "Put the books on the ____ shelf.",
+   "image": "u23-lower.jpg"
+  },
+  {
+   "id": "match",
+   "word": "match",
+   "pos": "noun",
+   "meaning": "a game between two teams or players",
+   "example": "We watched the match from the front row.",
+   "cloze": "We watched the ____ from the front row.",
+   "image": "u23-match.jpg"
+  },
+  {
+   "id": "member",
+   "word": "member",
+   "pos": "noun",
+   "meaning": "a person who belongs to a group",
+   "example": "Every member of the club pays a small fee.",
+   "cloze": "Every ____ of the club pays a small fee.",
+   "image": "u23-member.jpg"
+  },
+  {
+   "id": "mental",
+   "word": "mental",
+   "pos": "adjective",
+   "meaning": "about the mind",
+   "example": "Reading is good mental exercise.",
+   "cloze": "Reading is good ____ exercise.",
+   "image": "u23-mental.jpg"
+  },
+  {
+   "id": "passenger",
+   "word": "passenger",
+   "pos": "noun",
+   "meaning": "a person travelling in a vehicle",
+   "example": "The passenger showed her ticket.",
+   "cloze": "The ____ showed her ticket.",
+   "image": "u23-passenger.jpg"
+  },
+  {
+   "id": "personality",
+   "word": "personality",
+   "pos": "noun",
+   "meaning": "the way a person thinks and acts",
+   "example": "She has a warm personality.",
+   "cloze": "She has a warm ____.",
+   "image": "u23-personality.jpg"
+  },
+  {
+   "id": "poem",
+   "word": "poem",
+   "pos": "noun",
+   "meaning": "writing with rhythm, often in short lines",
+   "example": "He wrote a poem about the sea.",
+   "cloze": "He wrote a ____ about the sea.",
+   "image": "u23-poem.jpg"
+  },
+  {
+   "id": "pole",
+   "word": "pole",
+   "pos": "noun",
+   "meaning": "a long thin piece of wood or metal",
+   "example": "The lamp hangs from a tall pole.",
+   "cloze": "The lamp hangs from a tall ____.",
+   "image": "u23-pole.jpg"
+  },
+  {
+   "id": "remove",
+   "word": "remove",
+   "pos": "verb",
+   "meaning": "to take something away",
+   "example": "Please remove your shoes at the door.",
+   "cloze": "Please ____ your shoes at the door.",
+   "image": "u23-remove.jpg"
+  },
+  {
+   "id": "safety",
+   "word": "safety",
+   "pos": "noun",
+   "meaning": "being free from danger",
+   "example": "Safety comes first on the road.",
+   "cloze": "____ comes first on the road.",
+   "image": "u23-safety.jpg"
+  },
+  {
+   "id": "shoot",
+   "word": "shoot",
+   "pos": "verb",
+   "meaning": "to send something forward quickly",
+   "example": "Players shoot the ball at the goal.",
+   "cloze": "Players ____ the ball at the goal.",
+   "image": "u23-shoot.jpg"
+  },
+  {
+   "id": "sound",
+   "word": "sound",
+   "pos": "noun",
+   "meaning": "something you can hear",
+   "example": "I heard the sound of rain.",
+   "cloze": "I heard the ____ of rain.",
+   "image": "u23-sound.jpg"
+  },
+  {
+   "id": "swim",
+   "word": "swim",
+   "pos": "verb",
+   "meaning": "to move through water",
+   "example": "We swim in the sea in summer.",
+   "cloze": "We ____ in the sea in summer.",
+   "image": "u23-swim.jpg"
+  },
+  {
+   "id": "web",
+   "word": "web",
+   "pos": "noun",
+   "meaning": "a net of thin threads, or the internet",
+   "example": "A spider made a web in the corner.",
+   "cloze": "A spider made a ____ in the corner.",
+   "image": "u23-web.jpg"
+  }
+ ],
+ "story": {
+  "text": "Our swimming club chose a new {member} last month. She is an {athlete} who trains before school, and her {behavior} in the pool is calm and careful. The coach says {safety} comes before speed, so she learns to {shoot} forward only when the water is clear. In the next {course} she will swim two lengths without stopping.",
+  "extra": [
+   "pole",
+   "web"
+  ]
+ }
+}
