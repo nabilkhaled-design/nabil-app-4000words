@@ -1,0 +1,197 @@
+{
+ "n": 24,
+ "title": {
+  "ar": "الوحدة الرابعة والعشرون",
+  "fr": "Unité 24",
+  "en": "Unit 24"
+ },
+ "words": [
+  {
+   "id": "block",
+   "word": "block",
+   "pos": "verb",
+   "meaning": "to stop something from moving past",
+   "example": "A fallen tree can block the road.",
+   "cloze": "A fallen tree can ____ the road.",
+   "image": "u24-block.jpg"
+  },
+  {
+   "id": "bury",
+   "word": "bury",
+   "pos": "verb",
+   "meaning": "to put something in the ground and cover it",
+   "example": "They bury the seeds in spring.",
+   "cloze": "They ____ the seeds in spring.",
+   "image": "u24-bury.jpg"
+  },
+  {
+   "id": "cheer",
+   "word": "cheer",
+   "pos": "verb",
+   "meaning": "to shout to show you are happy or to encourage",
+   "example": "The class will cheer for the team.",
+   "cloze": "The class will ____ for the team.",
+   "image": "u24-cheer.jpg"
+  },
+  {
+   "id": "complex",
+   "word": "complex",
+   "pos": "adjective",
+   "meaning": "having many parts and hard to understand",
+   "example": "The machine is complex.",
+   "cloze": "The machine is ____.",
+   "image": "u24-complex.jpg"
+  },
+  {
+   "id": "critic",
+   "word": "critic",
+   "pos": "noun",
+   "meaning": "a person who says what they think about books, films or art",
+   "example": "The critic liked the new play.",
+   "cloze": "The ____ liked the new play.",
+   "image": "u24-critic.jpg"
+  },
+  {
+   "id": "direction",
+   "word": "direction",
+   "pos": "noun",
+   "meaning": "the way something goes or faces",
+   "example": "We walked in the direction of the sea.",
+   "cloze": "We walked in the ____ of the sea.",
+   "image": "u24-direction.jpg"
+  },
+  {
+   "id": "event",
+   "word": "event",
+   "pos": "noun",
+   "meaning": "something that happens, often planned",
+   "example": "The school event starts at noon.",
+   "cloze": "The school ____ starts at noon.",
+   "image": "u24-event.jpg"
+  },
+  {
+   "id": "exercise",
+   "word": "exercise",
+   "pos": "noun",
+   "meaning": "activity that makes your body strong",
+   "example": "Walking is good exercise.",
+   "cloze": "Walking is good ____.",
+   "image": "u24-exercise.jpg"
+  },
+  {
+   "id": "friendship",
+   "word": "friendship",
+   "pos": "noun",
+   "meaning": "the relationship between friends",
+   "example": "Their friendship started at school.",
+   "cloze": "Their ____ started at school.",
+   "image": "u24-friendship.jpg"
+  },
+  {
+   "id": "guide",
+   "word": "guide",
+   "pos": "verb",
+   "meaning": "to show someone the way",
+   "example": "She will guide us through the old town.",
+   "cloze": "She will ____ us through the old town.",
+   "image": "u24-guide.jpg"
+  },
+  {
+   "id": "lack",
+   "word": "lack",
+   "pos": "noun",
+   "meaning": "the state of not having enough of something",
+   "example": "The lack of rain hurt the crops.",
+   "cloze": "The ____ of rain hurt the crops.",
+   "image": "u24-lack.jpg"
+  },
+  {
+   "id": "perform",
+   "word": "perform",
+   "pos": "verb",
+   "meaning": "to do something for other people to watch",
+   "example": "They perform on the school stage.",
+   "cloze": "They ____ on the school stage.",
+   "image": "u24-perform.jpg"
+  },
+  {
+   "id": "pressure",
+   "word": "pressure",
+   "pos": "noun",
+   "meaning": "a force pushing on something, or a feeling of stress",
+   "example": "The pressure of the water broke the pipe.",
+   "cloze": "The ____ of the water broke the pipe.",
+   "image": "u24-pressure.jpg"
+  },
+  {
+   "id": "probably",
+   "word": "probably",
+   "pos": "adverb",
+   "meaning": "very likely",
+   "example": "It will probably rain later.",
+   "cloze": "It will ____ rain later.",
+   "image": "u24-probably.jpg"
+  },
+  {
+   "id": "public",
+   "word": "public",
+   "pos": "adjective",
+   "meaning": "for everyone to use or see",
+   "example": "The library is a public place.",
+   "cloze": "The library is a ____ place.",
+   "image": "u24-public.jpg"
+  },
+  {
+   "id": "smart",
+   "word": "smart",
+   "pos": "adjective",
+   "meaning": "clever, or neat and well dressed",
+   "example": "That was a smart answer.",
+   "cloze": "That was a ____ answer.",
+   "image": "u24-smart.jpg"
+  },
+  {
+   "id": "strike",
+   "word": "strike",
+   "pos": "verb",
+   "meaning": "to hit something",
+   "example": "Lightning can strike a tall tree.",
+   "cloze": "Lightning can ____ a tall tree.",
+   "image": "u24-strike.jpg"
+  },
+  {
+   "id": "support",
+   "word": "support",
+   "pos": "verb",
+   "meaning": "to help someone or hold something up",
+   "example": "Friends support each other.",
+   "cloze": "Friends ____ each other.",
+   "image": "u24-support.jpg"
+  },
+  {
+   "id": "term",
+   "word": "term",
+   "pos": "noun",
+   "meaning": "a fixed period of time, or a word for something",
+   "example": "The school term ends in June.",
+   "cloze": "The school ____ ends in June.",
+   "image": "u24-term.jpg"
+  },
+  {
+   "id": "unite",
+   "word": "unite",
+   "pos": "verb",
+   "meaning": "to join together as one",
+   "example": "The two clubs unite for the summer.",
+   "cloze": "The two clubs ____ for the summer.",
+   "image": "u24-unite.jpg"
+  }
+ ],
+ "story": {
+  "text": "Every year our school holds a small {event} in the garden. This year the older children will {perform} a short play, and the younger ones will {cheer} from the grass. My {friendship} with Sara began at that event three years ago, when she asked me to {guide} her to the stage door. Now we always {support} each other before we go on.",
+  "extra": [
+   "smart",
+   "public"
+  ]
+ }
+}
