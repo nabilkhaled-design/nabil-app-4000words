@@ -1,0 +1,197 @@
+{
+ "n": 25,
+ "title": {
+  "ar": "الوحدة الخامسة والعشرون",
+  "fr": "Unité 25",
+  "en": "Unit 25"
+ },
+ "words": [
+  {
+   "id": "associate",
+   "word": "associate",
+   "pos": "verb",
+   "meaning": "to connect one thing with another in your mind",
+   "example": "We associate the smell of bread with home.",
+   "cloze": "We ____ the smell of bread with home.",
+   "image": "u25-associate.jpg"
+  },
+  {
+   "id": "environment",
+   "word": "environment",
+   "pos": "noun",
+   "meaning": "the world around us",
+   "example": "We must keep the environment clean.",
+   "cloze": "We must keep the ____ clean.",
+   "image": "u25-environment.jpg"
+  },
+  {
+   "id": "factory",
+   "word": "factory",
+   "pos": "noun",
+   "meaning": "a building where goods are made",
+   "example": "The factory makes glass bottles.",
+   "cloze": "The ____ makes glass bottles.",
+   "image": "u25-factory.jpg"
+  },
+  {
+   "id": "feature",
+   "word": "feature",
+   "pos": "noun",
+   "meaning": "an important part of something",
+   "example": "The best feature of the house is the garden.",
+   "cloze": "The best ____ of the house is the garden.",
+   "image": "u25-feature.jpg"
+  },
+  {
+   "id": "instance",
+   "word": "instance",
+   "pos": "noun",
+   "meaning": "a single example or time",
+   "example": "I remember one instance when he helped me.",
+   "cloze": "I remember one ____ when he helped me.",
+   "image": "u25-instance.jpg"
+  },
+  {
+   "id": "involve",
+   "word": "involve",
+   "pos": "verb",
+   "meaning": "to include someone or something",
+   "example": "The job will involve a lot of walking.",
+   "cloze": "The job will ____ a lot of walking.",
+   "image": "u25-involve.jpg"
+  },
+  {
+   "id": "medicine",
+   "word": "medicine",
+   "pos": "noun",
+   "meaning": "something you take when you are ill",
+   "example": "The doctor gave me medicine for the cough.",
+   "cloze": "The doctor gave me ____ for the cough.",
+   "image": "u25-medicine.jpg"
+  },
+  {
+   "id": "mix",
+   "word": "mix",
+   "pos": "verb",
+   "meaning": "to put things together so they become one",
+   "example": "Mix the flour and the water.",
+   "cloze": "____ the flour and the water.",
+   "image": "u25-mix.jpg"
+  },
+  {
+   "id": "organize",
+   "word": "organize",
+   "pos": "verb",
+   "meaning": "to arrange things in order",
+   "example": "We organize the books by size.",
+   "cloze": "We ____ the books by size.",
+   "image": "u25-organize.jpg"
+  },
+  {
+   "id": "period",
+   "word": "period",
+   "pos": "noun",
+   "meaning": "a length of time",
+   "example": "We stayed for a short period.",
+   "cloze": "We stayed for a short ____.",
+   "image": "u25-period.jpg"
+  },
+  {
+   "id": "populate",
+   "word": "populate",
+   "pos": "verb",
+   "meaning": "to fill a place with people or things",
+   "example": "They populate the garden with young trees.",
+   "cloze": "They ____ the garden with young trees.",
+   "image": "u25-populate.jpg"
+  },
+  {
+   "id": "produce",
+   "word": "produce",
+   "pos": "verb",
+   "meaning": "to make or grow something",
+   "example": "These farms produce olive oil.",
+   "cloze": "These farms ____ olive oil.",
+   "image": "u25-produce.jpg"
+  },
+  {
+   "id": "range",
+   "word": "range",
+   "pos": "noun",
+   "meaning": "a set of different things of the same kind",
+   "example": "The shop sells a wide range of bread.",
+   "cloze": "The shop sells a wide ____ of bread.",
+   "image": "u25-range.jpg"
+  },
+  {
+   "id": "recognize",
+   "word": "recognize",
+   "pos": "verb",
+   "meaning": "to know someone or something because you have seen it before",
+   "example": "I did not recognize you in that coat.",
+   "cloze": "I did not ____ you in that coat.",
+   "image": "u25-recognize.jpg"
+  },
+  {
+   "id": "regular",
+   "word": "regular",
+   "pos": "adjective",
+   "meaning": "happening at the same times, or usual",
+   "example": "She has a regular walk every morning.",
+   "cloze": "She has a ____ walk every morning.",
+   "image": "u25-regular.jpg"
+  },
+  {
+   "id": "sign",
+   "word": "sign",
+   "pos": "noun",
+   "meaning": "a board or mark that gives information",
+   "example": "The sign shows the way to the market.",
+   "cloze": "The ____ shows the way to the market.",
+   "image": "u25-sign.jpg"
+  },
+  {
+   "id": "tip",
+   "word": "tip",
+   "pos": "noun",
+   "meaning": "a small piece of advice, or the end of something",
+   "example": "Her best tip was to read every day.",
+   "cloze": "Her best ____ was to read every day.",
+   "image": "u25-tip.jpg"
+  },
+  {
+   "id": "tradition",
+   "word": "tradition",
+   "pos": "noun",
+   "meaning": "something people do the same way for many years",
+   "example": "Tea after dinner is a family tradition.",
+   "cloze": "Tea after dinner is a family ____.",
+   "image": "u25-tradition.jpg"
+  },
+  {
+   "id": "trash",
+   "word": "trash",
+   "pos": "noun",
+   "meaning": "things you throw away",
+   "example": "Put the trash in the bin.",
+   "cloze": "Put the ____ in the bin.",
+   "image": "u25-trash.jpg"
+  },
+  {
+   "id": "wide",
+   "word": "wide",
+   "pos": "adjective",
+   "meaning": "large from side to side",
+   "example": "The room is wide and bright.",
+   "cloze": "The room is ____ and bright.",
+   "image": "u25-wide.jpg"
+  }
+ ],
+ "story": {
+  "text": "Our class visited a small {factory} on the edge of town. A man there told us how they {produce} jars of olives, and he showed us the {wide} room where the work happens. He said every worker must {recognize} the sign of a bad olive, and that {regular} checks keep the food safe. At the end we each got a small jar and a card with a {tradition} of the town inside.",
+  "extra": [
+   "range",
+   "tip"
+  ]
+ }
+}
