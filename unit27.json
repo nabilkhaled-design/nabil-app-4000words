@@ -1,0 +1,197 @@
+{
+ "n": 27,
+ "title": {
+  "ar": "الوحدة السابعة والعشرون",
+  "fr": "Unité 27",
+  "en": "Unit 27"
+ },
+ "words": [
+  {
+   "id": "actually",
+   "word": "actually",
+   "pos": "adverb",
+   "meaning": "in fact, really",
+   "example": "It is actually colder than it looks.",
+   "cloze": "It is ____ colder than it looks.",
+   "image": "u27-actually.jpg"
+  },
+  {
+   "id": "bite",
+   "word": "bite",
+   "pos": "verb",
+   "meaning": "to cut something with your teeth",
+   "example": "Take one bite of the apple.",
+   "cloze": "Take one ____ of the apple.",
+   "image": "u27-bite.jpg"
+  },
+  {
+   "id": "coast",
+   "word": "coast",
+   "pos": "noun",
+   "meaning": "the land beside the sea",
+   "example": "We drove along the coast.",
+   "cloze": "We drove along the ____.",
+   "image": "u27-coast.jpg"
+  },
+  {
+   "id": "deal",
+   "word": "deal",
+   "pos": "verb",
+   "meaning": "to give out cards in a game, or to handle something",
+   "example": "It is your turn to deal the cards.",
+   "cloze": "It is your turn to ____ the cards.",
+   "image": "u27-deal.jpg"
+  },
+  {
+   "id": "desert",
+   "word": "desert",
+   "pos": "noun",
+   "meaning": "a very dry place with little rain",
+   "example": "Few plants grow in the desert.",
+   "cloze": "Few plants grow in the ____.",
+   "image": "u27-desert.jpg"
+  },
+  {
+   "id": "effective",
+   "word": "effective",
+   "pos": "adjective",
+   "meaning": "working well and giving the result you want",
+   "example": "This soap is very effective.",
+   "cloze": "This soap is very ____.",
+   "image": "u27-effective.jpg"
+  },
+  {
+   "id": "examine",
+   "word": "examine",
+   "pos": "verb",
+   "meaning": "to look at something very carefully",
+   "example": "The doctor will examine your throat.",
+   "cloze": "The doctor will ____ your throat.",
+   "image": "u27-examine.jpg"
+  },
+  {
+   "id": "false",
+   "word": "false",
+   "pos": "adjective",
+   "meaning": "not true, or not real",
+   "example": "That story is false.",
+   "cloze": "That story is ____.",
+   "image": "u27-false.jpg"
+  },
+  {
+   "id": "figure-out",
+   "word": "figure out",
+   "pos": "verb",
+   "meaning": "to find the answer by thinking",
+   "example": "I cannot figure out this puzzle.",
+   "cloze": "I cannot ____ this puzzle.",
+   "image": "u27-figure-out.jpg"
+  },
+  {
+   "id": "gift",
+   "word": "gift",
+   "pos": "noun",
+   "meaning": "something you give to someone",
+   "example": "She gave me a gift for my birthday.",
+   "cloze": "She gave me a ____ for my birthday.",
+   "image": "u27-gift.jpg"
+  },
+  {
+   "id": "hunger",
+   "word": "hunger",
+   "pos": "noun",
+   "meaning": "the feeling of needing food",
+   "example": "After the long walk, hunger woke me up.",
+   "cloze": "After the long walk, ____ woke me up.",
+   "image": "u27-hunger.jpg"
+  },
+  {
+   "id": "imagine",
+   "word": "imagine",
+   "pos": "verb",
+   "meaning": "to make a picture in your mind",
+   "example": "Imagine a house beside the sea.",
+   "cloze": "____ a house beside the sea.",
+   "image": "u27-imagine.jpg"
+  },
+  {
+   "id": "journey",
+   "word": "journey",
+   "pos": "noun",
+   "meaning": "a long trip",
+   "example": "The journey took three days.",
+   "cloze": "The ____ took three days.",
+   "image": "u27-journey.jpg"
+  },
+  {
+   "id": "puzzle",
+   "word": "puzzle",
+   "pos": "noun",
+   "meaning": "a game or question that makes you think",
+   "example": "We finished the puzzle together.",
+   "cloze": "We finished the ____ together.",
+   "image": "u27-puzzle.jpg"
+  },
+  {
+   "id": "quite",
+   "word": "quite",
+   "pos": "adverb",
+   "meaning": "a little, or very, used to soften what you say",
+   "example": "The room is quite small.",
+   "cloze": "The room is ____ small.",
+   "image": "u27-quite.jpg"
+  },
+  {
+   "id": "rather",
+   "word": "rather",
+   "pos": "adverb",
+   "meaning": "more willingly, or fairly",
+   "example": "I would rather walk than drive.",
+   "cloze": "I would ____ walk than drive.",
+   "image": "u27-rather.jpg"
+  },
+  {
+   "id": "specific",
+   "word": "specific",
+   "pos": "adjective",
+   "meaning": "exact and clear",
+   "example": "Give me a specific example.",
+   "cloze": "Give me a ____ example.",
+   "image": "u27-specific.jpg"
+  },
+  {
+   "id": "spider",
+   "word": "spider",
+   "pos": "noun",
+   "meaning": "a small animal with eight legs that makes webs",
+   "example": "A spider built a web in the corner.",
+   "cloze": "A ____ built a web in the corner.",
+   "image": "u27-spider.jpg"
+  },
+  {
+   "id": "tour",
+   "word": "tour",
+   "pos": "noun",
+   "meaning": "a short visit around a place",
+   "example": "We took a tour of the old city.",
+   "cloze": "We took a ____ of the old city.",
+   "image": "u27-tour.jpg"
+  },
+  {
+   "id": "trip",
+   "word": "trip",
+   "pos": "noun",
+   "meaning": "a journey to a place and back",
+   "example": "Our trip to the mountains was short.",
+   "cloze": "Our ____ to the mountains was short.",
+   "image": "u27-trip.jpg"
+  }
+ ],
+ "story": {
+  "text": "My aunt loves to {imagine} faraway places. Last spring she made a long {journey} across the {desert} with two friends. They carried water and dates, because {hunger} is a real danger on such a road. On the last evening they reached the {coast} and slept beside the sea. She brought back a small {gift} for me: a shell from the beach.",
+  "extra": [
+   "quite",
+   "tour"
+  ]
+ }
+}
