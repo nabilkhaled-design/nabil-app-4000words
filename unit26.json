@@ -1,0 +1,197 @@
+{
+ "n": 26,
+ "title": {
+  "ar": "الوحدة السادسة والعشرون",
+  "fr": "Unité 26",
+  "en": "Unit 26"
+ },
+ "words": [
+  {
+   "id": "advice",
+   "word": "advice",
+   "pos": "noun",
+   "meaning": "an opinion you give someone about what to do",
+   "example": "My uncle gave me good advice about the job.",
+   "cloze": "My uncle gave me good ____ about the job.",
+   "image": "u26-advice.jpg"
+  },
+  {
+   "id": "along",
+   "word": "along",
+   "pos": "preposition",
+   "meaning": "from one end of something to the other",
+   "example": "We walked along the river.",
+   "cloze": "We walked ____ the river.",
+   "image": "u26-along.jpg"
+  },
+  {
+   "id": "attention",
+   "word": "attention",
+   "pos": "noun",
+   "meaning": "the act of watching or listening carefully",
+   "example": "Please pay attention to the road.",
+   "cloze": "Please pay ____ to the road.",
+   "image": "u26-attention.jpg"
+  },
+  {
+   "id": "attract",
+   "word": "attract",
+   "pos": "verb",
+   "meaning": "to make someone or something come closer",
+   "example": "Bright colours attract bees.",
+   "cloze": "Bright colours ____ bees.",
+   "image": "u26-attract.jpg"
+  },
+  {
+   "id": "climb",
+   "word": "climb",
+   "pos": "verb",
+   "meaning": "to go up something using your hands and feet",
+   "example": "They climb the hill every Friday.",
+   "cloze": "They ____ the hill every Friday.",
+   "image": "u26-climb.jpg"
+  },
+  {
+   "id": "drop",
+   "word": "drop",
+   "pos": "verb",
+   "meaning": "to let something fall",
+   "example": "Do not drop the glass.",
+   "cloze": "Do not ____ the glass.",
+   "image": "u26-drop.jpg"
+  },
+  {
+   "id": "final",
+   "word": "final",
+   "pos": "adjective",
+   "meaning": "last",
+   "example": "This is the final lesson.",
+   "cloze": "This is the ____ lesson.",
+   "image": "u26-final.jpg"
+  },
+  {
+   "id": "further",
+   "word": "further",
+   "pos": "adverb",
+   "meaning": "at a greater distance",
+   "example": "We walked further than yesterday.",
+   "cloze": "We walked ____ than yesterday.",
+   "image": "u26-further.jpg"
+  },
+  {
+   "id": "imply",
+   "word": "imply",
+   "pos": "verb",
+   "meaning": "to suggest something without saying it directly",
+   "example": "I do not mean to imply that you are wrong.",
+   "cloze": "I do not mean to ____ that you are wrong.",
+   "image": "u26-imply.jpg"
+  },
+  {
+   "id": "maintain",
+   "word": "maintain",
+   "pos": "verb",
+   "meaning": "to keep something in good condition",
+   "example": "They maintain the school garden.",
+   "cloze": "They ____ the school garden.",
+   "image": "u26-maintain.jpg"
+  },
+  {
+   "id": "neither",
+   "word": "neither",
+   "pos": "pronoun",
+   "meaning": "not one and not the other",
+   "example": "Neither of the two answers was right.",
+   "cloze": "____ of the two answers was right.",
+   "image": "u26-neither.jpg"
+  },
+  {
+   "id": "otherwise",
+   "word": "otherwise",
+   "pos": "adverb",
+   "meaning": "if not, or in a different way",
+   "example": "Write it down, otherwise you will forget.",
+   "cloze": "Write it down, ____ you will forget.",
+   "image": "u26-otherwise.jpg"
+  },
+  {
+   "id": "physical",
+   "word": "physical",
+   "pos": "adjective",
+   "meaning": "relating to the body",
+   "example": "Swimming is good physical exercise.",
+   "cloze": "Swimming is good ____ exercise.",
+   "image": "u26-physical.jpg"
+  },
+  {
+   "id": "prove",
+   "word": "prove",
+   "pos": "verb",
+   "meaning": "to show that something is true",
+   "example": "He had to prove that the machine worked.",
+   "cloze": "He had to ____ that the machine worked.",
+   "image": "u26-prove.jpg"
+  },
+  {
+   "id": "react",
+   "word": "react",
+   "pos": "verb",
+   "meaning": "to act because of something that happened",
+   "example": "How did she react to the news?",
+   "cloze": "How did she ____ to the news?",
+   "image": "u26-react.jpg"
+  },
+  {
+   "id": "ride",
+   "word": "ride",
+   "pos": "verb",
+   "meaning": "to travel on a horse, bike or bus",
+   "example": "I ride my bicycle to work.",
+   "cloze": "I ____ my bicycle to work.",
+   "image": "u26-ride.jpg"
+  },
+  {
+   "id": "situated",
+   "word": "situated",
+   "pos": "adjective",
+   "meaning": "placed in a particular spot",
+   "example": "The school is situated near the market.",
+   "cloze": "The school is ____ near the market.",
+   "image": "u26-situated.jpg"
+  },
+  {
+   "id": "society",
+   "word": "society",
+   "pos": "noun",
+   "meaning": "all the people living together in a place",
+   "example": "Every person in society needs clean water.",
+   "cloze": "Every person in ____ needs clean water.",
+   "image": "u26-society.jpg"
+  },
+  {
+   "id": "standard",
+   "word": "standard",
+   "pos": "noun",
+   "meaning": "a level of quality that people expect",
+   "example": "The food here is of a high standard.",
+   "cloze": "The food here is of a high ____.",
+   "image": "u26-standard.jpg"
+  },
+  {
+   "id": "suggest",
+   "word": "suggest",
+   "pos": "verb",
+   "meaning": "to say an idea for someone to think about",
+   "example": "I suggest we leave at six.",
+   "cloze": "I ____ we leave at six.",
+   "image": "u26-suggest.jpg"
+  }
+ ],
+ "story": {
+  "text": "Last summer my cousin gave me good {advice}: start early and pay {attention} to the weather. We began to {climb} the small mountain behind the village before sunrise. Halfway up I had to {drop} my heavy bag on a rock to rest. My cousin wanted to turn back, but I wanted to {prove} that we could reach the top. A shepherd passed us and did not {suggest} stopping; he only smiled and pointed up.",
+  "extra": [
+   "final",
+   "physical"
+  ]
+ }
+}
