@@ -1,0 +1,197 @@
+{
+ "n": 29,
+ "title": {
+  "ar": "الوحدة التاسعة والعشرون",
+  "fr": "Unité 29",
+  "en": "Unit 29"
+ },
+ "words": [
+  {
+   "id": "burden",
+   "word": "burden",
+   "pos": "noun",
+   "meaning": "a heavy load or a hard duty",
+   "example": "The long walk was a burden for him.",
+   "cloze": "The long walk was a ____ for him.",
+   "image": "u29-burden.jpg"
+  },
+  {
+   "id": "compromise",
+   "word": "compromise",
+   "pos": "noun",
+   "meaning": "an agreement where each side gives up something",
+   "example": "They reached a compromise about the price.",
+   "cloze": "They reached a ____ about the price.",
+   "image": "u29-compromise.jpg"
+  },
+  {
+   "id": "craft",
+   "word": "craft",
+   "pos": "noun",
+   "meaning": "an activity of making things by hand",
+   "example": "Weaving is a traditional craft.",
+   "cloze": "Weaving is a traditional ____.",
+   "image": "u29-craft.jpg"
+  },
+  {
+   "id": "dive",
+   "word": "dive",
+   "pos": "verb",
+   "meaning": "to jump into water head first",
+   "example": "He will dive into the pool.",
+   "cloze": "He will ____ into the pool.",
+   "image": "u29-dive.jpg"
+  },
+  {
+   "id": "fragile",
+   "word": "fragile",
+   "pos": "adjective",
+   "meaning": "easily broken",
+   "example": "This glass is fragile.",
+   "cloze": "This glass is ____.",
+   "image": "u29-fragile.jpg"
+  },
+  {
+   "id": "half",
+   "word": "half",
+   "pos": "noun",
+   "meaning": "one of two equal parts",
+   "example": "I ate half of the bread.",
+   "cloze": "I ate ____ of the bread.",
+   "image": "u29-half.jpg"
+  },
+  {
+   "id": "innocence",
+   "word": "innocence",
+   "pos": "noun",
+   "meaning": "the state of being pure and knowing no wrong",
+   "example": "The child looked at me with innocence.",
+   "cloze": "The child looked at me with ____.",
+   "image": "u29-innocence.jpg"
+  },
+  {
+   "id": "lead",
+   "word": "lead",
+   "pos": "verb",
+   "meaning": "to go first and show the way",
+   "example": "She will lead the group to the well.",
+   "cloze": "She will ____ the group to the well.",
+   "image": "u29-lead.jpg"
+  },
+  {
+   "id": "meeting",
+   "word": "meeting",
+   "pos": "noun",
+   "meaning": "a time when people come together to talk",
+   "example": "The meeting starts at nine.",
+   "cloze": "The ____ starts at nine.",
+   "image": "u29-meeting.jpg"
+  },
+  {
+   "id": "merge",
+   "word": "merge",
+   "pos": "verb",
+   "meaning": "to join together into one",
+   "example": "The two roads merge near the bridge.",
+   "cloze": "The two roads ____ near the bridge.",
+   "image": "u29-merge.jpg"
+  },
+  {
+   "id": "moderate",
+   "word": "moderate",
+   "pos": "adjective",
+   "meaning": "not too much and not too little",
+   "example": "The weather is moderate today.",
+   "cloze": "The weather is ____ today.",
+   "image": "u29-moderate.jpg"
+  },
+  {
+   "id": "overwhelm",
+   "word": "overwhelm",
+   "pos": "verb",
+   "meaning": "to be too much to deal with",
+   "example": "The noise began to overwhelm her.",
+   "cloze": "The noise began to ____ her.",
+   "image": "u29-overwhelm.jpg"
+  },
+  {
+   "id": "payment",
+   "word": "payment",
+   "pos": "noun",
+   "meaning": "money you give for something",
+   "example": "The payment is due on Friday.",
+   "cloze": "The ____ is due on Friday.",
+   "image": "u29-payment.jpg"
+  },
+  {
+   "id": "perception",
+   "word": "perception",
+   "pos": "noun",
+   "meaning": "the way you understand or see something",
+   "example": "My perception of the town changed after the visit.",
+   "cloze": "My ____ of the town changed after the visit.",
+   "image": "u29-perception.jpg"
+  },
+  {
+   "id": "settle",
+   "word": "settle",
+   "pos": "verb",
+   "meaning": "to end an argument or decide something",
+   "example": "We need to settle this today.",
+   "cloze": "We need to ____ this today.",
+   "image": "u29-settle.jpg"
+  },
+  {
+   "id": "shiver",
+   "word": "shiver",
+   "pos": "verb",
+   "meaning": "to shake because you are cold",
+   "example": "I shiver when the wind blows.",
+   "cloze": "I ____ when the wind blows.",
+   "image": "u29-shiver.jpg"
+  },
+  {
+   "id": "sociable",
+   "word": "sociable",
+   "pos": "adjective",
+   "meaning": "liking to be with other people",
+   "example": "He is sociable and makes friends easily.",
+   "cloze": "He is ____ and makes friends easily.",
+   "image": "u29-sociable.jpg"
+  },
+  {
+   "id": "speed",
+   "word": "speed",
+   "pos": "noun",
+   "meaning": "how fast something moves",
+   "example": "The train picked up speed.",
+   "cloze": "The train picked up ____.",
+   "image": "u29-speed.jpg"
+  },
+  {
+   "id": "talkative",
+   "word": "talkative",
+   "pos": "adjective",
+   "meaning": "talking a lot",
+   "example": "My little cousin is very talkative.",
+   "cloze": "My little cousin is very ____.",
+   "image": "u29-talkative.jpg"
+  },
+  {
+   "id": "usual",
+   "word": "usual",
+   "pos": "adjective",
+   "meaning": "happening most often, normal",
+   "example": "We met at the usual place.",
+   "cloze": "We met at the ____ place.",
+   "image": "u29-usual.jpg"
+  }
+ ],
+ "story": {
+  "text": "The {meeting} about the new road lasted two hours. Each family had to {compromise}, because nobody could get everything they wanted. My aunt carried the {burden} of speaking for us all. She is {sociable} and calm, so the room listened. In the end they agreed to {settle} the matter with a smaller plan. Walking home in the cold, I began to {shiver} in my thin coat.",
+  "extra": [
+   "usual",
+   "half"
+  ]
+ }
+}
