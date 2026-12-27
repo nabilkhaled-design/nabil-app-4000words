@@ -1,0 +1,197 @@
+{
+ "n": 28,
+ "title": {
+  "ar": "الوحدة الثامنة والعشرون",
+  "fr": "Unité 28",
+  "en": "Unit 28"
+ },
+ "words": [
+  {
+   "id": "band",
+   "word": "band",
+   "pos": "noun",
+   "meaning": "a group of people who play music together",
+   "example": "My brother plays in a band.",
+   "cloze": "My brother plays in a ____.",
+   "image": "u28-band.jpg"
+  },
+  {
+   "id": "barely",
+   "word": "barely",
+   "pos": "adverb",
+   "meaning": "only just, almost not",
+   "example": "I could barely hear him.",
+   "cloze": "I could ____ hear him.",
+   "image": "u28-barely.jpg"
+  },
+  {
+   "id": "boring",
+   "word": "boring",
+   "pos": "adjective",
+   "meaning": "not interesting",
+   "example": "The film was long and boring.",
+   "cloze": "The film was long and ____.",
+   "image": "u28-boring.jpg"
+  },
+  {
+   "id": "cancel",
+   "word": "cancel",
+   "pos": "verb",
+   "meaning": "to say that something will not happen",
+   "example": "They had to cancel the match because of rain.",
+   "cloze": "They had to ____ the match because of rain.",
+   "image": "u28-cancel.jpg"
+  },
+  {
+   "id": "driveway",
+   "word": "driveway",
+   "pos": "noun",
+   "meaning": "the short road from the street to a house",
+   "example": "The car is in the driveway.",
+   "cloze": "The car is in the ____.",
+   "image": "u28-driveway.jpg"
+  },
+  {
+   "id": "garbage",
+   "word": "garbage",
+   "pos": "noun",
+   "meaning": "things you throw away, and the bin for them",
+   "example": "Take the garbage out tonight.",
+   "cloze": "Take the ____ out tonight.",
+   "image": "u28-garbage.jpg"
+  },
+  {
+   "id": "instrument",
+   "word": "instrument",
+   "pos": "noun",
+   "meaning": "a thing used to make music",
+   "example": "The oud is a beautiful instrument.",
+   "cloze": "The oud is a beautiful ____.",
+   "image": "u28-instrument.jpg"
+  },
+  {
+   "id": "list",
+   "word": "list",
+   "pos": "noun",
+   "meaning": "words written one under another",
+   "example": "I wrote a list for the market.",
+   "cloze": "I wrote a ____ for the market.",
+   "image": "u28-list.jpg"
+  },
+  {
+   "id": "magic",
+   "word": "magic",
+   "pos": "noun",
+   "meaning": "a special power that seems impossible",
+   "example": "The children loved the magic show.",
+   "cloze": "The children loved the ____ show.",
+   "image": "u28-magic.jpg"
+  },
+  {
+   "id": "message",
+   "word": "message",
+   "pos": "noun",
+   "meaning": "words you send to someone",
+   "example": "I left a message on her phone.",
+   "cloze": "I left a ____ on her phone.",
+   "image": "u28-message.jpg"
+  },
+  {
+   "id": "notice",
+   "word": "notice",
+   "pos": "verb",
+   "meaning": "to see or become aware of something",
+   "example": "Did you notice the new door?",
+   "cloze": "Did you ____ the new door?",
+   "image": "u28-notice.jpg"
+  },
+  {
+   "id": "own",
+   "word": "own",
+   "pos": "adjective",
+   "meaning": "belonging to a particular person",
+   "example": "She has her own room now.",
+   "cloze": "She has her ____ room now.",
+   "image": "u28-own.jpg"
+  },
+  {
+   "id": "predict",
+   "word": "predict",
+   "pos": "verb",
+   "meaning": "to say what you think will happen",
+   "example": "Nobody can predict the weather.",
+   "cloze": "Nobody can ____ the weather.",
+   "image": "u28-predict.jpg"
+  },
+  {
+   "id": "professor",
+   "word": "professor",
+   "pos": "noun",
+   "meaning": "a teacher at a university",
+   "example": "The professor explained the lesson slowly.",
+   "cloze": "The ____ explained the lesson slowly.",
+   "image": "u28-professor.jpg"
+  },
+  {
+   "id": "rush",
+   "word": "rush",
+   "pos": "verb",
+   "meaning": "to move or do something very fast",
+   "example": "Do not rush your food.",
+   "cloze": "Do not ____ your food.",
+   "image": "u28-rush.jpg"
+  },
+  {
+   "id": "schedule",
+   "word": "schedule",
+   "pos": "noun",
+   "meaning": "a plan of times for things to happen",
+   "example": "The bus schedule is on the wall.",
+   "cloze": "The bus ____ is on the wall.",
+   "image": "u28-schedule.jpg"
+  },
+  {
+   "id": "share",
+   "word": "share",
+   "pos": "verb",
+   "meaning": "to give part of something to others",
+   "example": "I share my lunch with my sister.",
+   "cloze": "I ____ my lunch with my sister.",
+   "image": "u28-share.jpg"
+  },
+  {
+   "id": "stage",
+   "word": "stage",
+   "pos": "noun",
+   "meaning": "a raised floor where people perform",
+   "example": "The children sang on the stage.",
+   "cloze": "The children sang on the ____.",
+   "image": "u28-stage.jpg"
+  },
+  {
+   "id": "storm",
+   "word": "storm",
+   "pos": "noun",
+   "meaning": "very bad weather with wind and rain",
+   "example": "The storm broke two windows.",
+   "cloze": "The ____ broke two windows.",
+   "image": "u28-storm.jpg"
+  },
+  {
+   "id": "within",
+   "word": "within",
+   "pos": "preposition",
+   "meaning": "inside a time or place",
+   "example": "Please answer within two days.",
+   "cloze": "Please answer ____ two days.",
+   "image": "u28-within.jpg"
+  }
+ ],
+ "story": {
+  "text": "The weather report warned of a big {storm} coming on Friday. Our teacher had to {cancel} the school trip, and she sent a short {message} to every family. My father looked at the {schedule} on the wall and said we should {rush} home before the rain. On the way I did not {notice} that my bag was open, and my notebook fell in a puddle.",
+  "extra": [
+   "list",
+   "magic"
+  ]
+ }
+}
