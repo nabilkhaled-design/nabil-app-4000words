@@ -1,0 +1,197 @@
+{
+ "n": 30,
+ "title": {
+  "ar": "الوحدة الثلاثون",
+  "fr": "Unité 30",
+  "en": "Unit 30"
+ },
+ "words": [
+  {
+   "id": "above",
+   "word": "above",
+   "pos": "preposition",
+   "meaning": "higher than something",
+   "example": "The lamp hangs above the table.",
+   "cloze": "The lamp hangs ____ the table.",
+   "image": "u30-above.jpg"
+  },
+  {
+   "id": "ahead",
+   "word": "ahead",
+   "pos": "adverb",
+   "meaning": "in front, or before now",
+   "example": "The road ahead was empty.",
+   "cloze": "The road ____ was empty.",
+   "image": "u30-ahead.jpg"
+  },
+  {
+   "id": "amount",
+   "word": "amount",
+   "pos": "noun",
+   "meaning": "how much of something there is",
+   "example": "Add a small amount of salt.",
+   "cloze": "Add a small ____ of salt.",
+   "image": "u30-amount.jpg"
+  },
+  {
+   "id": "belief",
+   "word": "belief",
+   "pos": "noun",
+   "meaning": "something you think is true",
+   "example": "It is my belief that practice helps.",
+   "cloze": "It is my ____ that practice helps.",
+   "image": "u30-belief.jpg"
+  },
+  {
+   "id": "center",
+   "word": "center",
+   "pos": "noun",
+   "meaning": "the middle part of something",
+   "example": "The well is in the center of the square.",
+   "cloze": "The well is in the ____ of the square.",
+   "image": "u30-center.jpg"
+  },
+  {
+   "id": "common",
+   "word": "common",
+   "pos": "adjective",
+   "meaning": "happening often, or shared by many",
+   "example": "Rain is common in winter.",
+   "cloze": "Rain is ____ in winter.",
+   "image": "u30-common.jpg"
+  },
+  {
+   "id": "cost",
+   "word": "cost",
+   "pos": "noun",
+   "meaning": "the money you must pay for something",
+   "example": "The cost of the trip is high.",
+   "cloze": "The ____ of the trip is high.",
+   "image": "u30-cost.jpg"
+  },
+  {
+   "id": "demonstrate",
+   "word": "demonstrate",
+   "pos": "verb",
+   "meaning": "to show how something works",
+   "example": "Let me demonstrate the machine.",
+   "cloze": "Let me ____ the machine.",
+   "image": "u30-demonstrate.jpg"
+  },
+  {
+   "id": "different",
+   "word": "different",
+   "pos": "adjective",
+   "meaning": "not the same",
+   "example": "These two jars are different.",
+   "cloze": "These two jars are ____.",
+   "image": "u30-different.jpg"
+  },
+  {
+   "id": "evidence",
+   "word": "evidence",
+   "pos": "noun",
+   "meaning": "facts that show something is true",
+   "example": "There is no evidence for that story.",
+   "cloze": "There is no ____ for that story.",
+   "image": "u30-evidence.jpg"
+  },
+  {
+   "id": "honesty",
+   "word": "honesty",
+   "pos": "noun",
+   "meaning": "the habit of telling the truth",
+   "example": "Her honesty surprised everyone.",
+   "cloze": "Her ____ surprised everyone.",
+   "image": "u30-honesty.jpg"
+  },
+  {
+   "id": "idiom",
+   "word": "idiom",
+   "pos": "noun",
+   "meaning": "a group of words with a special meaning",
+   "example": "Learning an idiom takes time.",
+   "cloze": "Learning an ____ takes time.",
+   "image": "u30-idiom.jpg"
+  },
+  {
+   "id": "independent",
+   "word": "independent",
+   "pos": "adjective",
+   "meaning": "not controlled by another person",
+   "example": "She runs an independent shop.",
+   "cloze": "She runs an ____ shop.",
+   "image": "u30-independent.jpg"
+  },
+  {
+   "id": "inside",
+   "word": "inside",
+   "pos": "preposition",
+   "meaning": "in something",
+   "example": "The cat is inside the box.",
+   "cloze": "The cat is ____ the box.",
+   "image": "u30-inside.jpg"
+  },
+  {
+   "id": "jail",
+   "word": "jail",
+   "pos": "noun",
+   "meaning": "a place where people are kept by the law",
+   "example": "He spent a year in jail.",
+   "cloze": "He spent a year in ____.",
+   "image": "u30-jail.jpg"
+  },
+  {
+   "id": "master",
+   "word": "master",
+   "pos": "verb",
+   "meaning": "to learn something very well",
+   "example": "It takes years to master the craft.",
+   "cloze": "It takes years to ____ the craft.",
+   "image": "u30-master.jpg"
+  },
+  {
+   "id": "memory",
+   "word": "memory",
+   "pos": "noun",
+   "meaning": "the ability to remember, or something remembered",
+   "example": "I have a clear memory of that day.",
+   "cloze": "I have a clear ____ of that day.",
+   "image": "u30-memory.jpg"
+  },
+  {
+   "id": "pocket",
+   "word": "pocket",
+   "pos": "noun",
+   "meaning": "a small bag sewn into clothes",
+   "example": "He put the key in his pocket.",
+   "cloze": "He put the key in his ____.",
+   "image": "u30-pocket.jpg"
+  },
+  {
+   "id": "proper",
+   "word": "proper",
+   "pos": "adjective",
+   "meaning": "right and correct",
+   "example": "Wear proper shoes for the walk.",
+   "cloze": "Wear ____ shoes for the walk.",
+   "image": "u30-proper.jpg"
+  },
+  {
+   "id": "sale",
+   "word": "sale",
+   "pos": "noun",
+   "meaning": "a time when shops lower their prices",
+   "example": "The shop has a sale this week.",
+   "cloze": "The shop has a ____ this week.",
+   "image": "u30-sale.jpg"
+  }
+ ],
+ "story": {
+  "text": "The old market sits in the {center} of town. My grandfather keeps a small shop {inside} its walls, and he has a good {memory} for names. He says {honesty} is why people come back to him. Last week a boy asked the {cost} of a small lamp and then counted his coins. He was short by a small {amount}, so my grandfather let him pay the rest next week.",
+  "extra": [
+   "common",
+   "sale"
+  ]
+ }
+}
